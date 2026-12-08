@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Benchmark harness for the Multilingual Humanizer.
+"""Benchmark harness for the Naturalizer.
 
 The rewrites themselves are produced by a model (in this project: Claude
 Code subagents, see docs/BENCHMARK_REPORT.md). This script handles every
@@ -24,7 +24,7 @@ Layout of one run (iteration):
   benchmarks/results/<run>/scores.json
 
 Standard library only. No network access.
-Part of the Multilingual Humanizer skill (AzurHOSTS). MIT licence.
+Part of the Naturalizer skill (AzurHOSTS). MIT licence.
 """
 
 from __future__ import annotations
@@ -51,7 +51,7 @@ import protect  # noqa: E402
 CONDITIONS = {
     "baseline": "No skill. The executor receives only the user's request and the text.",
     "upstream": "blader/humanizer SKILL.md (commit a32f244) read from research/upstream-humanizer/SKILL.md.",
-    "mh": "This project's skill: multilingual-humanizer/SKILL.md plus the references it asks for.",
+    "mh": "This project's skill: naturalizer/SKILL.md plus the references it asks for.",
 }
 DIMENSIONS = ["naturalness", "meaning_fidelity", "idiomaticity", "register_fit", "voice_preservation", "regional_correctness", "proportionality"]
 
@@ -118,7 +118,7 @@ def cmd_export_evals(args) -> int:
                       "files": [f"benchmarks/corpus/texts/{it['id']}.txt"], "expectations": exp})
     out = ROOT / "evals" / "evals.json"
     out.parent.mkdir(exist_ok=True)
-    out.write_text(json.dumps({"skill_name": "multilingual-humanizer", "evals": evals}, indent=1, ensure_ascii=False), encoding="utf-8")
+    out.write_text(json.dumps({"skill_name": "naturalizer", "evals": evals}, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"wrote {len(evals)} evals to evals/evals.json")
     return 0
 
@@ -173,7 +173,7 @@ def cmd_prepare(args) -> int:
     conditions = args.conditions.split(",")
     batches = [items[i:i + args.batch_size] for i in range(0, len(items), args.batch_size)]
     upstream = (ROOT.parent / "research" / "upstream-humanizer" / "SKILL.md").as_posix()
-    snap = run / "skill_snapshot" / "multilingual-humanizer"
+    snap = run / "skill_snapshot" / "naturalizer"
     if "mh" in conditions:
         if snap.exists():
             print(f"snapshot already exists: {snap}")

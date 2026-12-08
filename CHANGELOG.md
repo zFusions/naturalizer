@@ -4,6 +4,7 @@ Newest first. Benchmark numbers refer to `docs/BENCHMARK_REPORT.md`.
 
 ## Unreleased
 
+- Renamed: `multilingual-humanizer` -> `naturalizer` (skill `name`, install target, README, scripts, evals). Repo cleanup for public release: removed `benchmarks/results/*/skill_snapshot/` duplicates and the stale process docs `TASKS.md` / `NEXT_STEPS.md`.
 - School-essay scaffold protection: the connective structure and the concluding restatement of a school or exam essay are required genre moves, not patterns (P02 keep-case, genre-ceilings essay row, `patterns.md` "not patterns", calibration table and adjust-down rule in `rewriting-process.md`, SKILL.md level rules).
 - Anti-genericness guard in SKILL.md Step 5: a rewrite that gives every paragraph the same polished shape is the model default, not a person; keep the plain, specific sentence.
 - New benchmark item `fr-fr-essay-school` (user-reported failure: a school essay rewritten into smoother generic prose scored worse on an AI detector). Corpus is now 45 items. Not yet run through a benchmark iteration.

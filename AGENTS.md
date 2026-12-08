@@ -1,11 +1,11 @@
 # Guide for agents and contributors
 
-How to change the Multilingual Humanizer without breaking it.
+How to change the Naturalizer without breaking it.
 
 ## What is the product
 
 - `SKILL.md` + `references/` + runtime scripts (`scripts/protect.py`, `scripts/analyze.py`, `scripts/validate.py`, `scripts/data/`) are what users install (`scripts/install.py` copies exactly these).
-- `docs/`, `benchmarks/`, `evals/`, `tests/`, `WORKLOG.md`, `TASKS.md` are development material. They are never loaded at run time.
+- `docs/`, `benchmarks/`, `evals/`, `tests/`, `WORKLOG.md` are development material. They are never loaded at run time.
 
 ## Rules
 

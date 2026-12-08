@@ -14,7 +14,7 @@ Usage:
 Exit codes: 0 = no error-level problem, 1 = error-level loss or addition,
 2 = usage error. Warnings (names, short quotes) never change the exit code.
 
-Part of the Multilingual Humanizer skill (AzurHOSTS). MIT licence.
+Part of the Naturalizer skill (AzurHOSTS). MIT licence.
 """
 
 from __future__ import annotations

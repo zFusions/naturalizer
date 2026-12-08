@@ -12,7 +12,7 @@ Usage:
   python scripts/analyze.py --compare original.txt rewrite.txt [--lang fr-FR] [--json]
 
 Standard library only, no network access, writes nothing to disk.
-Part of the Multilingual Humanizer skill (AzurHOSTS). MIT licence.
+Part of the Naturalizer skill (AzurHOSTS). MIT licence.
 """
 
 from __future__ import annotations

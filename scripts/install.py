@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Install the runtime files of the Multilingual Humanizer skill.
+"""Install the runtime files of the Naturalizer skill.
 
 Copies only what an agent needs at run time (SKILL.md, LICENSE, references/,
-and the runtime helper scripts) into <target>/multilingual-humanizer/.
+and the runtime helper scripts) into <target>/naturalizer/.
 Research documents, the benchmark corpus and results stay in the repository.
 
 Usage:
@@ -13,7 +13,7 @@ Usage:
 
 Refuses to overwrite an existing folder unless --force is given; with --force
 the previous copy is moved to <name>.bak-<timestamp> first (nothing is deleted).
-Part of the Multilingual Humanizer skill (AzurHOSTS). MIT licence.
+Part of the Naturalizer skill (AzurHOSTS). MIT licence.
 """
 
 from __future__ import annotations
@@ -25,7 +25,7 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-NAME = "multilingual-humanizer"
+NAME = "naturalizer"
 RUNTIME = ["SKILL.md", "LICENSE", "references", "scripts/protect.py", "scripts/analyze.py", "scripts/validate.py", "scripts/data"]
 
 
