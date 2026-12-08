@@ -116,3 +116,11 @@ Chronological log. Newest entries at the bottom. Each entry: date, phase, what w
 - Detector it3: 8 texts + regression re-humanized with the final skill, scored on ZeroGPT. Mean 72.7% (it2 was 59.6%) but per-item variance is huge (fr-blog 0->37, fr-linkedin 10->74 on near-identical edits): deltas <~30 points are noise at this sample size.
 - Post-it3 patch: LinkedIn genre row + P31 keep-case clarified (preserve announcement content, not the "thrilled to announce" wrapper). fr-FR stacked-courtesy fix confirmed working (fr-email 87.2->80.8).
 - Conclusion: skill behaviour verified end-to-end; remaining detector variance is noise/ceiling, not skill defect. validate.py 7/7, 18 tests, quick_validate OK.
+
+## 2026-10-08 - Rename to naturalizer + slop benchmark (12 texts, 8 languages)
+
+- Renamed multilingual-humanizer -> naturalizer (SKILL.md name, install.py NAME, README, scripts, evals). Local dir renamed by copy+delete (IDE held a lock on rename). Repo cleaned: benchmarks/results/*/skill_snapshot removed, TASKS.md/NEXT_STEPS.md removed.
+- benchmarks/slop/: 12 generator agents wrote maximal-AI-slop texts (em-dashes, inflation, triads, staged contrasts, echo closers, emoji bullets, stacked courtesies) across fr/en/es/de/pt-BR/it/ru in email/blog/linkedin/social/essay/product genres. 12 executor agents ran the full skill. ZeroGPT scores: mean flat 74.2 -> 74.1.
+- Key finding: fr-essay got WORSE after humanizing (53->93) — the cleaned essay is smoother/more generic and ZeroGPT flags genericness, not patterns. pt-br social improved 53->0, it-blog 84->70. en/es generic blogs and product stayed 100 (ceiling).
+- Conclusion: no patch justified. Detector score and writing quality are different objectives; the skill optimizes the second by design. See benchmarks/slop/REPORT.md.
+- Validation after rename: validate.py 7/7, 18 tests, quick_validate OK.
