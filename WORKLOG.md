@@ -124,3 +124,11 @@ Chronological log. Newest entries at the bottom. Each entry: date, phase, what w
 - Key finding: fr-essay got WORSE after humanizing (53->93) — the cleaned essay is smoother/more generic and ZeroGPT flags genericness, not patterns. pt-br social improved 53->0, it-blog 84->70. en/es generic blogs and product stayed 100 (ceiling).
 - Conclusion: no patch justified. Detector score and writing quality are different objectives; the skill optimizes the second by design. See benchmarks/slop/REPORT.md.
 - Validation after rename: validate.py 7/7, 18 tests, quick_validate OK.
+
+## 2026-10-08 - "Human texture" patch + slop it2 (3 texts)
+
+- User feedback: outputs must read super-human, not merely less-AI. Diagnosis: level 2-3 rewrites produced uniformly polished prose — the model default the skill warns about, but nothing told executors how to *add* texture.
+- Patch: SKILL.md Step 5 +4 craft rules (uneven effort, concrete over abstract, honest moments at full strength, never manufacture texture), Step 6 +texture check; rewriting-process.md new §8 "Human texture" (techniques + no-fake-slop guard).
+- Re-ran 3 slop texts (fr-essay, en-blog, fr-blog) with fresh executors -> benchmarks/slop/humanized2/. Qualitative diff is clear: blunt short lines, contractions, concrete phrasing, uneven rhythm, honest judgements kept. Detector: essay 93->72, fr-blog 38->64, en-blog 100->100 — still noise/ceiling bound.
+- Watch item: en-blog executor softened unsourced "Studies show" into "Studies on people who keep routines report..." — slight P15 drift; monitor in future runs.
+- validate.py 7/7, 18 tests OK.

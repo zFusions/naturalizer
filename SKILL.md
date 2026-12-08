@@ -140,6 +140,10 @@ Then rewrite at the chosen level:
 - Prefer the language's natural idiom over literal structures; prefer plain verbs (is, has, does, and their equivalents) over inflated ones.
 - Match the genre's formatting: prose in emails and chat; lists only where the content is a list; headings only in documents that have sections.
 - Keep the text's unevenness. If every paragraph ends up with the same polished, could-be-about-anything shape, the rewrite is the model default, not a person: prefer the plain, specific sentence over the improved one. A full rewrite that polishes what was not a pattern is a failure, not a success.
+- Let effort follow importance. The sentence that carries the point gets the cleanest wording; the minor ones stay plain, even blunt. Do not upgrade every sentence to the same polish — a text where nothing is ever slightly awkward reads assembled.
+- Prefer the concrete over the elegant: plain nouns, the numbers and names the author gave, plain verbs. An odd but clear word the author chose is voice, not error — keep it.
+- Keep the author's honest moments at full strength: a real judgement, a mild complaint, an enthusiasm, a doubt. Do not soften them into balanced, hedged prose. One honest moment beats ten evenly polite ones.
+- Never manufacture texture: no injected errors, odd punctuation, random lowercase or fake slang. Texture comes from choosing among the author's own words, not from adding noise.
 - With a voice sample: match its sentence length, vocabulary level, punctuation, paragraphing, openings, transitions, humour and quirks. The sample beats generic preferences (including this skill's punctuation advice) whenever it shows a deliberate habit. It never beats the ground rules. Details: `references/voice-matching.md`.
 - Do not copy content from the voice sample into the text.
 
@@ -153,6 +157,7 @@ Before returning, check the rewrite against the source:
 4. **Proportionality**: the amount changed matches the level you chose. If a level 1 edit changed half the text, undo the extra changes.
 5. **Survivors**: re-scan for the strong patterns that most often survive a rewrite (staged contrasts, echo closers, triads, inflated significance, chatbot residue) and for new ones the rewrite introduced.
 6. **Read it as the reader**: does it sound like this author, writing in this genre, in this language? If a sentence still sounds assembled, rewrite its paragraph around its main point.
+7. **Texture**: does the text still have unevenness — varied rhythm, at least one plain or blunt sentence, no passage where every sentence hums at the same polish? If it reads uniformly smooth, loosen the over-polished passages back toward the author's level.
 
 ## What to return
 

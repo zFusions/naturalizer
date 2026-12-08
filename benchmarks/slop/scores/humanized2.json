@@ -1,0 +1,20 @@
+{
+ "02-fr-blog.txt": {
+  "ai_pct": 63.6,
+  "label": "AI/GPT Generated",
+  "raw": "Your Text is AI/GPT Generated |  | 63.6% | AI GPT* | # Les bienfaits de la méditation au travail : un guide pratique |  | La méditation n'appartient plus aux monastères ni aux retraites spirituelles :",
+  "pct_raw": "63.6%\nAI GPT*"
+ },
+ "04-en-blog.txt": {
+  "ai_pct": 100.0,
+  "label": "AI/GPT Generated",
+  "raw": "Your Text is AI/GPT Generated |  | 100% | AI GPT* | # The Power of Morning Routines |  | People who start their day on purpose seem to do better through it — steadier, less frazzled, more in control o",
+  "pct_raw": "100%\nAI GPT*"
+ },
+ "11-fr-essay.txt": {
+  "ai_pct": 71.8,
+  "label": "AI/GPT Generated",
+  "raw": "Most of Your Text is AI/GPT Generated |  | 71.8% | AI GPT* | Le sport occupe une place importante dans la vie scolaire, et il n'est pas seulement un cours comme un autre : il aide réellement les élève",
+  "pct_raw": "71.8%\nAI GPT*"
+ }
+}
