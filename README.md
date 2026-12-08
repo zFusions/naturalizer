@@ -1,4 +1,4 @@
-# Multilingual Humanizer
+# Naturalizer
 
 An Agent Skill that edits text so it reads as natural, idiomatic writing by a person, **in the text's own language and regional variety**, while keeping its meaning, its facts and the author's voice.
 
@@ -28,9 +28,9 @@ Profile status (`evaluated` / `partial`) is stated at the top of each file in `r
 ### Claude Code (personal skill)
 
 ```bash
-git clone <this repository> multilingual-humanizer
-cd multilingual-humanizer
-python scripts/install.py                 # copies runtime files to ~/.claude/skills/multilingual-humanizer
+git clone <this repository> naturalizer
+cd naturalizer
+python scripts/install.py                 # copies runtime files to ~/.claude/skills/naturalizer
 ```
 
 Project-level instead: `python scripts/install.py --target .claude/skills` from your project root.
@@ -40,15 +40,15 @@ Only runtime files are installed: `SKILL.md`, `LICENSE`, `references/`, `scripts
 
 ### Other Agent Skills clients
 
-Copy the same runtime files into the client's skills directory (for example `~/.agents/skills/multilingual-humanizer/`), or run `python scripts/install.py --target <skills dir>`. The frontmatter follows the Agent Skills specification (agentskills.io): `name`, `description`, `license`, `compatibility`, `metadata` only.
+Copy the same runtime files into the client's skills directory (for example `~/.agents/skills/naturalizer/`), or run `python scripts/install.py --target <skills dir>`. The frontmatter follows the Agent Skills specification (agentskills.io): `name`, `description`, `license`, `compatibility`, `metadata` only.
 
 ### Claude.ai / Claude Desktop
 
-Zip the installed `multilingual-humanizer/` folder (runtime files only) and upload it as a skill.
+Zip the installed `naturalizer/` folder (runtime files only) and upload it as a skill.
 
 ## Use
 
-The skill triggers on requests such as "humanize this", "make this sound natural", "rends ce texte plus naturel", "humaniza este texto", "klingt zu sehr nach KI", "自然な日本語にして". You can also invoke it by name (`/multilingual-humanizer` in Claude Code).
+The skill triggers on requests such as "humanize this", "make this sound natural", "rends ce texte plus naturel", "humaniza este texto", "klingt zu sehr nach KI", "自然な日本語にして". You can also invoke it by name (`/naturalizer` in Claude Code).
 
 ```
 Humanise ce mail, garde le vouvoiement :

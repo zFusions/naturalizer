@@ -1,5 +1,5 @@
 ---
-name: multilingual-humanizer
+name: naturalizer
 description: Edits text so it reads as natural, idiomatic writing by a person, in its own language and regional variety, while keeping its meaning, facts and the author's voice. Use when asked to humanize text, make it sound natural, less robotic or less like AI/ChatGPT, remove AI writing patterns, polish or de-template prose, or match a writing sample; also for requests such as "humaniser", "rendre plus naturel", "humanizar", "natürlicher klingen", "umanizzare", "自然な文章に", "更自然", "자연스럽게". Diagnoses first and leaves already-natural text alone. Covers chat, email, social posts, articles, academic, technical, product and creative text. Not for translation or for beating AI detectors.
 license: MIT
 compatibility: Works offline from bundled references. Optional helper scripts need Python 3.9+ (standard library only).
@@ -8,7 +8,7 @@ metadata:
   author: "AzurHOSTS"
 ---
 
-# Multilingual Humanizer
+# Naturalizer
 
 Make text read like a careful person wrote it for a specific reader, in the text's own language and variety. Keep everything the text says. Change as little as the text needs.
 

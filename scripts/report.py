@@ -8,7 +8,7 @@ Usage:
   python scripts/report.py --run it1
   python scripts/report.py --run it2 --compare it1   # adds a delta table for shared conditions
 
-Standard library only. Part of the Multilingual Humanizer skill (AzurHOSTS). MIT licence.
+Standard library only. Part of the Naturalizer skill (AzurHOSTS). MIT licence.
 """
 
 from __future__ import annotations

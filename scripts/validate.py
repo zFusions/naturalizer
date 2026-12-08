@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate the Multilingual Humanizer package.
+"""Validate the Naturalizer package.
 
 Checks (all local, standard library only; PyYAML used if installed):
   1. SKILL.md frontmatter against the Agent Skills specification
@@ -16,7 +16,7 @@ Checks (all local, standard library only; PyYAML used if installed):
 
 Usage: python scripts/validate.py [skill_dir]
 Exit code 0 when everything passes, 1 otherwise.
-Part of the Multilingual Humanizer skill (AzurHOSTS). MIT licence.
+Part of the Naturalizer skill (AzurHOSTS). MIT licence.
 """
 
 from __future__ import annotations
