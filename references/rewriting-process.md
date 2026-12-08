@@ -99,7 +99,19 @@ After:  Rest is a luxury and a necessity. I slept 7 hours last night. Start toni
 
 The number, the address, both halves of the contrast and the invitation are still there. "Nestled", "true haven", "fast-paced world" and "in conclusion" are not.
 
-## 8. Self-check list (Step 6)
+## 8. Human texture: what makes a rewrite read like a person
+
+Removing patterns is half the job. The other half is leaving — or restoring — the unevenness that machines iron out. In a level 2-3 rewrite, check each paragraph against these:
+
+- **Uneven effort.** Not every sentence deserves the best wording. If your rewrite gives a throwaway line the same care as the thesis, it reads generated. Let minor sentences stay plain.
+- **Concrete over abstract.** Prefer the noun the author could point at, the verb that does something, the number they gave. Abstract elevation ("plays a crucial role", "contributes significantly") is inflation even when grammatically fine — see P13/P16.
+- **Keep odd-but-clear choices.** A repeated word that is not a pattern, an unusual but correct collocation, a sentence that starts mid-thought, a blunt short sentence after a long one: these are voice. Do not normalize them.
+- **Rhythm follows meaning.** A complicated point earns a longer sentence; a hard truth earns a short one. Uniform cadence is a tell (P08) — vary it where meaning allows, not mechanically.
+- **Honest moments stay honest.** A judgement, a complaint, an enthusiasm, a doubt: keep it at the author's strength. Balancing everything into polite neutrality is itself a generated register.
+- **No manufactured texture.** Never add errors, weird punctuation, fake slang or random informality to "seem human" — that is detector gaming and it makes writing worse. Texture comes from the author's own words and choices.
+- **Without a sample**, infer the voice from the text's best sentences and keep those sentences as they are (see `voice-matching.md` §4). Do not import jokes, rhetorical questions or asides the author never used.
+
+## 9. Self-check list (Step 6)
 
 - [ ] Protected inventory intact (run `scripts/protect.py` for long or factual text)
 - [ ] Claim inventory walked: every point, evaluation, contrast half, closing point and courtesy move survived (in plainer words). Each line of the inventory points at a sentence in the rewrite. An evaluation is a claim: a milestone, a closing judgement, a second role ("a shop and a refuge"), a feeling and a call to action stay even after the staging around them is removed

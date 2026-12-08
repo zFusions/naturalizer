@@ -84,6 +84,29 @@ Date: 2026-10-08. Skill: `naturalizer` (post-rename, post-audit state).
    "Making text pass ZeroGPT" is not achievable without inventing specifics
    (banned) or degrading the text (banned).
 
+## Iteration 2 — "human texture" guidance (3 texts re-run)
+
+After adding texture rules to SKILL.md Step 5/Step 6 and a new
+`rewriting-process.md` §8 (uneven effort, concrete over abstract, honest
+moments, no manufactured texture), three executors re-ran the most telling
+cases. Outputs in `humanized2/`, scores in `scores/humanized2.json`.
+
+| id | original | humanized (v1) | humanized2 (texture) |
+|---|---|---|---|
+| 02-fr-blog | 40.4 | 38.5 | 63.6 |
+| 04-en-blog | 100.0 | 100.0 | 100.0 |
+| 11-fr-essay | 53.4 | 93.1 | 71.8 |
+
+Detector deltas remain inside the established noise band (±30 pts); the
+fr-essay move (93→72) is directionally good but still above its 53.4
+original. **The qualitative difference is the point**: the texture versions
+read visibly more human — uneven sentence effort, blunt short lines
+("None of it is complicated, and that's roughly the point"), contractions,
+concrete phrasing ("settles your head before the inbox does"), honest
+judgements kept at full strength. One borderline case noted: 04-en-blog
+softened the unsourced "Studies show" into "Studies on people who keep
+morning routines report...", a slight P15 drift worth watching.
+
 ## Reproduce
 
 ```bash
