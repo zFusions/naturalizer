@@ -4,7 +4,10 @@ An Agent Skill that edits text so it reads as natural, idiomatic writing by a pe
 
 MIT licence.
 
-- Diagnoses first, then picks an intervention level from 0 (leave it alone) to 4 (voice-matched rewrite). Already-natural text comes back unchanged.
+Give it text that sounds generated — `/naturalizer` + your text — and get back text that sounds like a person wrote it. Same language, same meaning, same facts.
+
+- Rewrites generated prose end to end: stock openers, staged contrasts ("not just X, but Y"), inflated words ("delve", "véritable", "incontournable"), rule-of-three lists, uniform rhythm, "In conclusion" closers, chatbot residue ("I hope this helps!"), English calques in other languages.
+- Knows when **not** to touch: already-natural text, informal chat, dialect, slang, typos and quirks come back unchanged or barely edited.
 - Never invents facts, anecdotes, sources or numbers. A deterministic checker (`scripts/protect.py`) catches lost or added numbers, dates, URLs, code, quotes and citations.
 - Locks the language variety: pt-BR stays pt-BR, es-MX stays es-MX, en-GB spelling stays British. Typography follows the language (French « » and spacing, German „ “, CJK full-width punctuation, grammatical dashes in Russian and French dialogue).
 - Matches a writing sample when you give one; the sample's deliberate habits win over generic style advice.
@@ -45,6 +48,18 @@ Copy the same runtime files into the client's skills directory (for example `~/.
 ### Claude.ai / Claude Desktop
 
 Zip the installed `naturalizer/` folder (runtime files only) and upload it as a skill.
+
+## Example
+
+**In** (fr-FR, LinkedIn post):
+
+> Dans un monde en constante évolution, il est important de souligner que notre entreprise accompagne les professionnels dans leur transformation digitale. Nous sommes ravis d'annoncer le lancement de notre nouvelle solution, un véritable tournant qui marque un moment charnière dans notre histoire. N'hésitez pas à nous contacter pour en savoir plus.
+
+**Out:**
+
+> Notre nouvelle solution pour la transformation digitale des professionnels est en ligne. Si vous voulez la tester ou poser des questions, écrivez-nous.
+
+Same announcement, same facts, zero confetti.
 
 ## Use
 
