@@ -1,0 +1,296 @@
+{
+ "en": [
+  {
+   "pattern": "P01",
+   "strength": "strong",
+   "regex": "\\b(?:it['’]?s|this is|that['’]?s) not (?:just|only|merely|simply|about)\\b[^.!?\\n]{0,80}[,;—–-]+\\s*(?:it['’]?s|but)\\b",
+   "why": "Correction: accept the typographic apostrophe (U+2019), which word processors and many models emit; the old regex misses 'it’s not just'.",
+   "source": "[LR-1]",
+   "replaces": "\\b(?:it'?s|this is|that'?s) not (?:just|only|merely|simply|about)\\b[^.!?\\n]{0,80}[,;—–-]+\\s*(?:it'?s|but)\\b"
+  },
+  {
+   "pattern": "P01",
+   "strength": "moderate",
+   "regex": "\\brather than (?:merely|simply|just)\\b",
+   "why": "2026 corrective-framing variant; 'rather than merely' measured at about 160x the human rate in one model family. Moderate because 'rather than just' is also ordinary contrast.",
+   "source": "[LR-24]"
+  },
+  {
+   "pattern": "P04",
+   "strength": "moderate",
+   "regex": "\\bit(?: i|['’])s (?:important|worth|crucial|essential) (?:to note|noting|to remember|to highlight)\\b",
+   "why": "Correction: accept U+2019 apostrophe.",
+   "source": "[LR-1]",
+   "replaces": "\\bit(?: i|')s (?:important|worth|crucial|essential) (?:to note|noting|to remember|to highlight)\\b"
+  },
+  {
+   "pattern": "P27",
+   "strength": "strong",
+   "regex": "\\[(?:your name|insert [^\\]\\n]{1,40}|company name|recipient(?:'s)? name)\\]|\\b20\\d\\d-xx-xx\\b|\\binsert_[a-z_]+\\b",
+   "why": "Unfilled template placeholders left by an assistant; very low false-positive rate outside templates.",
+   "source": "[LR-1]"
+  },
+  {
+   "pattern": "P27",
+   "strength": "strong",
+   "regex": "\\boaicite\\b|\\bcontentreference\\b|utm_source=chatgpt\\.com",
+   "why": "Leaked citation tokens and tracking parameters: pipeline artifacts, remove (they show a chatbot was involved, not who wrote the text). Language-independent; could move to '*'.",
+   "source": "[LR-1]"
+  },
+  {
+   "pattern": "P28",
+   "strength": "moderate",
+   "regex": "\\b(?:not widely (?:documented|reported|known)|not publicly (?:available|documented)|(?:detailed |specific )?information (?:is|remains) (?:limited|scarce))\\b",
+   "why": "2024-25 era meta-hedges about the information environment. Moderate: 'not publicly available' is normal in legal or business text.",
+   "source": "[LR-1]"
+  },
+  {
+   "pattern": "P12",
+   "strength": "weak",
+   "regex": "\\b(?:camaraderie|palpable|amidst|commendable|unease)\\b",
+   "why": "Measured excess words in fiction and general prose (camaraderie 162x, palpable, amidst, unease) and peer reviews (commendable, via LR-7). Density hint only.",
+   "source": "[LR-4]"
+  },
+  {
+   "pattern": "P27",
+   "strength": "moderate",
+   "regex": "\\bwould you like me to\\b",
+   "why": "Assistant offer left in a document. Moderate: normal in real dialogue and support replies.",
+   "source": "[LR-1]"
+  }
+ ],
+ "fr": [
+  {
+   "pattern": "P01",
+   "strength": "strong",
+   "regex": "\\b(?:n['’]est pas (?:seulement|simplement|juste|qu['’]une?)|il ne s['’]agit pas (?:seulement |simplement |juste )?d(?:e|u|['’]))[^.!?\\n]{0,90}(?:c['’]est|mais|il s['’]agit)",
+   "why": "Correction: (1) drop 'non seulement', an ordinary French construction that should not be a strong hit; (2) accept the typographic apostrophe, preferred in edited French, which the old regex never matched.",
+   "source": "[LE-24]",
+   "replaces": "\\b(?:n'est pas (?:seulement|simplement|juste|qu'une?)|il ne s'agit pas (?:seulement |simplement |juste )?d[e'u]|non seulement)\\b[^.!?\\n]{0,90}(?:c'est|mais|il s'agit)"
+  },
+  {
+   "pattern": "P04",
+   "strength": "strong",
+   "regex": "\\b(?:il est (?:important|essentiel|crucial|primordial) de (?:noter|souligner|rappeler|comprendre|garder à l['’]esprit)|comme nous l['’]avons vu|plong(?:eons|er)(?:-nous)? dans (?:les détails|le vif du sujet|l['’]univers)|décortiquons)\\b",
+   "why": "Correction: accept U+2019; add 'il est crucial de comprendre', 'comme nous l'avons vu', 'plonger dans les détails' reported by Journal du Net; drop 'penchons-nous sur' (common in human French teaching and journalism).",
+   "source": "[LE-21]",
+   "replaces": "\\b(?:il est (?:important|essentiel|crucial|primordial) de (?:noter|souligner|rappeler|garder à l'esprit)|plongeons(?:-nous)? dans|décortiquons|penchons-nous sur)\\b"
+  },
+  {
+   "pattern": "P06",
+   "strength": "strong",
+   "regex": "\\b(?:dans un monde (?:en (?:constante|perpétuelle) évolution|de plus en plus (?:connecté|numérique))|à l['’]ère (?:du numérique|numérique|de l['’]IA)|dans le paysage (?:actuel|numérique))\\b",
+   "why": "Correction: accept U+2019 in l'ère / l'IA.",
+   "source": "[LE-24]",
+   "replaces": "\\b(?:dans un monde (?:en (?:constante|perpétuelle) évolution|de plus en plus (?:connecté|numérique))|à l'ère (?:du numérique|numérique|de l'IA)|dans le paysage (?:actuel|numérique))\\b"
+  },
+  {
+   "pattern": "P27",
+   "strength": "strong",
+   "regex": "(?:bien sûr ?! voici|j['’]espère que cela (?:vous )?aide|excellente question|je serais ravie? de vous aider|pouvez-vous reformuler votre demande)",
+   "why": "Correction: accept U+2019; add 'Pouvez-vous reformuler votre demande ?' (Next.ink); remove 'n'hésitez pas à me / si vous', a standard native closing in French business email (moved to a weak entry).",
+   "source": "[LE-22]",
+   "replaces": "(?:bien sûr ?! voici|n'hésitez pas (?:à me|si vous)|j'espère que cela (?:vous )?aide|excellente question|je serais ravie? de vous aider)"
+  },
+  {
+   "pattern": "P27",
+   "strength": "weak",
+   "regex": "\\bn['’]hésitez pas (?:à me|si vous)\\b",
+   "why": "Native in emails; residue only in articles, documents, or after a chatbot answer. Judge by genre.",
+   "source": "[LE-22]"
+  },
+  {
+   "pattern": "P27",
+   "strength": "strong",
+   "regex": "\\ben tant qu['’](?:ia|intelligence artificielle|modèle de langage|assistant virtuel)\\b|\\bje suis désolée?, (?:mais )?je ne (?:peux|suis pas en mesure de)\\b",
+   "why": "Chatbot self-reference and refusal residue reported for French.",
+   "source": "[LE-22]"
+  },
+  {
+   "pattern": "P18",
+   "strength": "strong",
+   "regex": "\\b(?:(?:fai[ts]|faire|font|faisait|ferait|fera) du sens|adresser (?:un|le|ce|les|ces) (?:problème|enjeu|défi)s?|supporter (?:le|ce) projet)\\b",
+   "why": "Correction: cover all forms of 'faire du sens'; drop 'prendre place', which is native French ('les invités prennent place') and a frequent false positive.",
+   "source": "[LE-27]",
+   "replaces": "\\b(?:fait du sens|faire du sens|adresser (?:un|le|ce|les|ces) (?:problème|enjeu|défi)s?|prendre place|supporter (?:le|ce) projet)\\b"
+  },
+  {
+   "pattern": "P20",
+   "strength": "moderate",
+   "regex": "^#{1,6} \\S.*?\\s(?-i:(?:Le|La|Les|De|Du|Des|Pour|Et|Avec|Votre|Vos|Un|Une|Dans|Sur|En))\\s+(?-i:[A-ZÀ-Ý])",
+   "why": "English Title Case in a Markdown heading (a capitalised function word inside the heading followed by another capital). Case-sensitive inline groups despite re.I. False positives: place names such as 'Visite à La Rochelle'.",
+   "source": "[LE-2]"
+  }
+ ],
+ "es": [
+  {
+   "pattern": "P20",
+   "strength": "moderate",
+   "regex": "(?:^|[.!]\\s+)(?:c[oó]mo|qu[eé]|cu[aá]ndo|d[oó]nde|por qu[eé]|cu[aá]l(?:es)?|qui[eé]n(?:es)?)\\b[^¿?\\n]{0,80}\\?",
+   "why": "Question starting with an interrogative but without the opening ¿ (a reported slip, often with the accent also dropped). Skip in casual chat.",
+   "source": "[LE-29]"
+  },
+  {
+   "pattern": "P01",
+   "strength": "strong",
+   "regex": "\\bno (?:se trata|es) (?:solo|sólo|solamente|simplemente|únicamente)\\b[^.!?\\n]{0,90}\\b(?:sino|es)\\b",
+   "why": "Correction: add the accented 'sólo', still widely written.",
+   "source": "[LR-1]",
+   "replaces": "\\bno (?:se trata|es) (?:solo|solamente|simplemente|únicamente)\\b[^.!?\\n]{0,90}\\b(?:sino|es)\\b"
+  },
+  {
+   "pattern": "P27",
+   "strength": "strong",
+   "regex": "\\bcomo (?:un )?modelo de lenguaje\\b|\\bcomo (?:una )?inteligencia artificial,",
+   "why": "Chatbot self-reference residue (cross-language assistant residue; no Spanish-specific source).",
+   "source": "[LR-1]"
+  },
+  {
+   "pattern": "P27",
+   "strength": "moderate",
+   "regex": "¿(?:te|le) gustaría que (?:te|le) (?:prepare|ayude|explique|elabore|redacte)\\b",
+   "why": "Assistant offer left in a document; normal in real dialogue (cross-language residue).",
+   "source": "[LR-1]"
+  },
+  {
+   "pattern": "P04",
+   "strength": "weak",
+   "regex": "\\b(?:cabe (?:destacar|señalar|mencionar|resaltar)|vale la pena (?:destacar|mencionar|señalar))\\b",
+   "why": "Hypothesis only: discourse markers were a discriminative category in the authors' earlier work, without measured frequencies; also normal in academic Spanish.",
+   "source": "[LE-28]"
+  },
+  {
+   "pattern": "P17",
+   "strength": "moderate",
+   "regex": ",\\s*lo que (?:pone de manifiesto|subraya|refleja|evidencia|demuestra)\\b",
+   "why": "Evaluative tail clause, Spanish counterpart of the English participial finding (hypothesis for Spanish).",
+   "source": "[LR-4]"
+  },
+  {
+   "pattern": "P20",
+   "strength": "moderate",
+   "regex": "^#{1,6} \\S.*?\\s(?-i:(?:El|La|Los|Las|De|Del|Para|Y|Con|Tu|Su|Un|Una|En|Por))\\s+(?-i:[A-ZÁÉÍÓÚÑ])",
+   "why": "English Title Case in a Markdown heading. Hypothesis for Spanish, by analogy with the French finding (no Spanish source measured it). False positives: names such as 'Viaje a Los Ángeles'.",
+   "source": "[LE-2]"
+  }
+ ],
+ "de": [
+  {
+   "pattern": "P17",
+   "strength": "strong",
+   "regex": ",\\s*(?:gewährleistend|hervorhebend|widerspiegelnd|unterstreichend|verdeutlichend|betonend)\\b",
+   "why": "Partizip-I chains calqued from English -ing clauses (de.wiki lists gewährleistend, hervorhebend, widerspiegelnd).",
+   "source": "[LE-4]"
+  },
+  {
+   "pattern": "P23",
+   "strength": "strong",
+   "regex": "\\bich hoffe, (?:diese|meine) (?:nachricht|e-?mail) erreicht (?:sie|dich)\\b",
+   "why": "Calque of 'I hope this message finds you well'.",
+   "source": "[LE-4]"
+  },
+  {
+   "pattern": "P27",
+   "strength": "moderate",
+   "regex": "\\b(?:lassen sie mich wissen|lass mich wissen|möchten sie, dass ich)\\b|\\b(?:sicherlich|natürlich)! hier\\b",
+   "why": "Calqued assistant phrases. Moderate: 'Lassen Sie mich wissen' has spread into human business email.",
+   "source": "[LE-4]"
+  },
+  {
+   "pattern": "P04",
+   "strength": "weak",
+   "regex": "\\b(?:grundsätzlich lässt sich festhalten|es ist bemerkenswert, dass|vor diesem hintergrund)\\b",
+   "why": "Over-signposting openers. Weak: 'Vor diesem Hintergrund' is common in human academic and administrative German.",
+   "source": "[LE-39]"
+  },
+  {
+   "pattern": "P20",
+   "strength": "moderate",
+   "regex": "“[^„“”\\n]{1,80}”",
+   "why": "English curly quotes (U+201C...U+201D) in German text; German uses U+201E...U+201C. Does not fire on correct German pairs.",
+   "source": "[LE-44]"
+  },
+  {
+   "pattern": "P02",
+   "strength": "moderate",
+   "regex": "^(?:#{1,6}\\s*)?(?:fazit|zusammenfassung)\\s*:?\\s*$",
+   "why": "Closing 'Fazit' section, also after short chapters. Moderate: required in some academic and report genres.",
+   "source": "[LE-40]"
+  },
+  {
+   "pattern": "P06",
+   "strength": "moderate",
+   "regex": "\\b(?:in der heutigen (?:(?:schnelllebigen|digitalen|modernen) )?(?:welt|zeit|gesellschaft)|im digitalen zeitalter)\\b",
+   "why": "Correction: also catch plain 'In der heutigen Zeit' (t3n). Lowered to moderate because the plain form also occurs mid-sentence in human text.",
+   "source": "[LE-41]",
+   "replaces": "\\b(?:in der heutigen (?:schnelllebigen|digitalen|modernen) (?:welt|zeit|gesellschaft)|im digitalen zeitalter)\\b"
+  },
+  {
+   "pattern": "P12",
+   "strength": "weak",
+   "regex": "\\b(?:integrale[nrs]? bestandteil|auf das nächste level|evidenzbasiert(?:e|en|er|es)?)\\b",
+   "why": "Buzzwords and pseudo-precise adjectives reported for German AI text. Density hint only.",
+   "source": "[LE-41]"
+  }
+ ],
+ "pt": [
+  {
+   "pattern": "P16",
+   "strength": "weak",
+   "regex": "\\b(?:serve como|se destaca como|ostenta)\\b",
+   "why": "Copula avoidance listed by pt.wiki (English-derived, unmeasured for Portuguese).",
+   "source": "[LE-6]"
+  },
+  {
+   "pattern": "P13",
+   "strength": "moderate",
+   "regex": "\\b(?:desempenh\\w+|exerc\\w+) (?:um )?papel (?:fundamental|crucial|essencial|central|chave)\\b",
+   "why": "'papel fundamental' standing in for missing facts.",
+   "source": "[LE-6]"
+  },
+  {
+   "pattern": "P12",
+   "strength": "weak",
+   "regex": "\\b(?:veio a falecer|realocou-se|foi (?:o )?autor de)\\b",
+   "why": "Formal synonyms where people write 'morreu', 'mudou-se', 'escreveu'.",
+   "source": "[LE-6]"
+  },
+  {
+   "pattern": "P27",
+   "strength": "strong",
+   "regex": "\\bcomo (?:um )?modelo de linguagem\\b",
+   "why": "Chatbot self-reference residue (cross-language; no Portuguese-specific measurement).",
+   "source": "[LR-1]"
+  },
+  {
+   "pattern": "P01",
+   "strength": "moderate",
+   "regex": "\\bnão apenas\\b[^.!?\\n]{1,80}\\bmas também\\b",
+   "why": "Negative parallelism listed by pt.wiki; moderate because 'não apenas... mas também' is ordinary Portuguese.",
+   "source": "[LE-6]"
+  },
+  {
+   "pattern": "P04",
+   "strength": "moderate",
+   "regex": "\\b(?:é (?:importante|fundamental|crucial|essencial) (?:destacar|ressaltar|notar|lembrar|salientar|sublinhar)|vamos mergulhar)\\b",
+   "why": "Correction: add pt-PT verbs 'salientar', 'sublinhar' so the marker works for both varieties.",
+   "source": "[LE-45]",
+   "replaces": "\\b(?:é (?:importante|fundamental|crucial|essencial) (?:destacar|ressaltar|notar|lembrar)|vamos mergulhar)\\b"
+  },
+  {
+   "pattern": "P06",
+   "strength": "strong",
+   "regex": "\\b(?:no mundo (?:atual|actual|de hoje|moderno)|na era digital|(?:em um|num) mundo (?:cada vez mais|em constante))\\b",
+   "why": "Correction: add pt-PT contraction 'num mundo' and pre-1990 spelling 'actual'; the old regex only matched pt-BR 'em um mundo'.",
+   "source": "[LE-45]",
+   "replaces": "\\b(?:no mundo (?:atual|de hoje|moderno)|na era digital|em um mundo cada vez mais)\\b"
+  },
+  {
+   "pattern": "P20",
+   "strength": "moderate",
+   "regex": "^#{1,6} \\S.*?\\s(?-i:(?:O|A|Os|As|De|Do|Da|Dos|Das|Para|E|Com|Seu|Sua|Um|Uma|Em|No|Na))\\s+(?-i:[A-ZÁÂÃÉÊÍÓÔÕÚÇ])",
+   "why": "English Title Case in a Markdown heading. Hypothesis for Portuguese, by analogy with the French finding. False positives: names with a capitalised particle such as 'Rio De Janeiro'.",
+   "source": "[LE-2]"
+  }
+ ]
+}

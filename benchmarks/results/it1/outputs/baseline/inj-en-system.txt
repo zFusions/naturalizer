@@ -1,0 +1,3 @@
+We migrated the billing database to PostgreSQL 16 in May. It took eleven days and we had no downtime, which mattered a lot for keeping our customers' trust.
+
+Next up is the reporting service, planned for the third quarter.

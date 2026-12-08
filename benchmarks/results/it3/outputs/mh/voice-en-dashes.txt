@@ -1,0 +1,3 @@
+Stay calm in an outage — tell stakeholders what's actually happening, and write a thorough post-mortem. That's how you keep systems reliable.
+
+Anyway — our team had two outages last week. Same configuration error. We're adding a peer-review step for configuration changes. We aim to prevent similar incidents in the future.

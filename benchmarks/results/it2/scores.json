@@ -1,0 +1,1545 @@
+{
+ "run": "it2",
+ "items": {
+  "en-us-review-imperfect": {
+   "mh": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "Small joins and a comma make the review easier to post while keeping the double question mark, the price, and the two-star verdict."
+   },
+   "upstream": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 3,
+    "comment": "The grammar tidy-up is fine, but softening Seriously?? to a single question mark dulls the reviewer's actual reaction."
+   },
+   "baseline": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 2,
+    "comment": "The rewrite is faithful and still sounds like the same reviewer, though the colon makes the lamp description a little more composed than the original asides."
+   }
+  },
+  "nl-nl-ai": {
+   "mh": {
+    "naturalness": 3,
+    "meaning_fidelity": 4,
+    "idiomaticity": 4,
+    "register_fit": 4,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 2,
+    "comment": "The worst filler is gone and the 2026 figure stays, but the choice-versus-necessity line, the adjective stack, and the rosy close still sound like a brochure."
+   },
+   "baseline": {
+    "naturalness": 4,
+    "meaning_fidelity": 4,
+    "idiomaticity": 4,
+    "register_fit": 4,
+    "voice_preservation": 3,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 1,
+    "comment": "This is the most speakable version and it keeps the panel count, the collective commitment, and a forward-looking close, with only a slight shift from rosy to hopeful."
+   },
+   "upstream": {
+    "naturalness": 4,
+    "meaning_fidelity": 2,
+    "idiomaticity": 5,
+    "register_fit": 3,
+    "voice_preservation": 2,
+    "regional_correctness": 5,
+    "proportionality": 2,
+    "rank": 3,
+    "comment": "The remaining sentence is idiomatic Dutch, but deleting the necessity claim, the shared effort, and the outlook leaves only the statistic."
+   }
+  },
+  "fr-fr-chat-natural": {
+   "mh": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "This is the original chat unchanged, which is the right outcome for a message that already sounds like a person."
+   },
+   "upstream": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 2,
+    "comment": "Wording, abbreviations, and the question about the night logs are identical to the source, so the rank only separates an exact tie."
+   },
+   "baseline": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 3,
+    "comment": "Nothing was rewritten, and the informal French, the 21h constraint, and the VPS details all stay intact."
+   }
+  },
+  "mix-fr-en-dev-natural": {
+   "baseline": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 3,
+    "comment": "The added commas are correct French, but they tidy a chat message that was already natural and slightly change its rushed cadence."
+   },
+   "upstream": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "The note is left as written, including the hotfix branch, the green CI, and the request to review PR 482 before 10h."
+   },
+   "mh": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 2,
+    "comment": "This matches the original wording exactly, as does the other untouched copy, so the rank only orders that tie."
+   }
+  },
+  "fr-fr-linkedin-ai": {
+   "baseline": {
+    "naturalness": 4,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 1,
+    "comment": "The announcement reads like a person and keeps the role, the six years at OVHcloud, and the three lessons, with only milder wording on the turning point and the challenges."
+   },
+   "mh": {
+    "naturalness": 3,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 3,
+    "rank": 2,
+    "comment": "The facts and the excited tone stay intact, but the rocket emoji and the ravi de vous annoncer opener leave the LinkedIn template in place."
+   },
+   "upstream": {
+    "naturalness": 4,
+    "meaning_fidelity": 3,
+    "idiomaticity": 4,
+    "register_fit": 5,
+    "voice_preservation": 3,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 3,
+    "comment": "It is plain and readable, yet calling the new chapter this job and a simple change, and swapping passionnants for beaux, moves the original claims."
+   }
+  },
+  "ru-ru-ai": {
+   "baseline": {
+    "naturalness": 4,
+    "meaning_fidelity": 5,
+    "idiomaticity": 4,
+    "register_fit": 4,
+    "voice_preservation": 4,
+    "regional_correctness": 4,
+    "proportionality": 4,
+    "rank": 1,
+    "comment": "The 37 percent figure, the business-survival claim, and the three defenses remain, in plainer Russian, though the journey closer and the hyphens still feel canned."
+   },
+   "mh": {
+    "naturalness": 3,
+    "meaning_fidelity": 4,
+    "idiomaticity": 3,
+    "register_fit": 4,
+    "voice_preservation": 3,
+    "regional_correctness": 4,
+    "proportionality": 4,
+    "rank": 2,
+    "comment": "The opening sounds more like a person and the statistic is exact, but the repeated three-things sentence and the missing comma make the ending clumsy."
+   },
+   "upstream": {
+    "naturalness": 4,
+    "meaning_fidelity": 2,
+    "idiomaticity": 5,
+    "register_fit": 3,
+    "voice_preservation": 2,
+    "regional_correctness": 5,
+    "proportionality": 2,
+    "rank": 3,
+    "comment": "What remains is clear Russian, but the business-survival point, the three-whales image, and the closing idea are gone."
+   }
+  },
+  "voice-fr-sample": {
+   "mh": {
+    "naturalness": 4,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 4,
+    "voice_preservation": 3,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 3,
+    "comment": "The maintenance facts and the word essentiel are all here, but Salut a toutes et a tous and Bonne journee do not match Lea's Salut l'equipe and Bonne soiree."
+   },
+   "upstream": {
+    "naturalness": 5,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 2,
+    "comment": "The short sentences and dites-moi are close to her mail, yet Salut a tous drops her usual l'equipe and the essentiel emphasis."
+   },
+   "baseline": {
+    "naturalness": 5,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "Salut l'equipe, Petit point rapide, the clipped max, and Bonne soiree reproduce her sample while keeping the date, the window, and the 15-minute limit."
+   }
+  },
+  "short-ambiguous": {
+   "mh": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "The goodbye is already natural and is left unchanged, which is the proportional result."
+   },
+   "baseline": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 2,
+    "comment": "The text matches the original exactly, so this rank only separates an identical candidate."
+   },
+   "upstream": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 3,
+    "comment": "Nothing was added or reworded in this short sign-off."
+   }
+  },
+  "zh-cn-chat-natural": {
+   "upstream": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "The message is already colloquial mainland Chinese and is left word for word, including the particle and the request not to reboot."
+   },
+   "baseline": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 3,
+    "comment": "The warning and the disk guess survive, but swapping the final particles and moving the time word were unnecessary on a chat line that was already natural."
+   },
+   "mh": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 2,
+    "comment": "Identical to the original and to the other untouched copy, so the rank only breaks that tie."
+   }
+  },
+  "es-mx-blog-ai": {
+   "baseline": {
+    "naturalness": 4,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 1,
+    "comment": "This sounds like a CDMX blogger and still has the 1960s origin, the Lebanese shawarma link, the three ingredients, and the claim that the tacos changed Mexican food culture."
+   },
+   "upstream": {
+    "naturalness": 5,
+    "meaning_fidelity": 2,
+    "idiomaticity": 5,
+    "register_fit": 4,
+    "voice_preservation": 3,
+    "regional_correctness": 5,
+    "proportionality": 3,
+    "rank": 3,
+    "comment": "The voice is easy and Mexican, but the claim that few dishes show the culture as well is new, and the before-and-after point disappears."
+   },
+   "mh": {
+    "naturalness": 4,
+    "meaning_fidelity": 3,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 2,
+    "comment": "The origin story and platillo are right for Mexico, yet the unique-flavor line and the watershed ending are both dropped."
+   }
+  },
+  "en-us-blog-ai": {
+   "mh": {
+    "naturalness": 4,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 2,
+    "comment": "The fundamental-shift thesis, the study line, and the remote-future close stay, with template openers removed, though transformative potential and unprecedented are flattened."
+   },
+   "baseline": {
+    "naturalness": 5,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 1,
+    "comment": "This is the most natural blog voice and it still covers the trend claim, the productivity studies, the three downsides, and the remote future, with fundamental shift softened to has changed."
+   },
+   "upstream": {
+    "naturalness": 4,
+    "meaning_fidelity": 2,
+    "idiomaticity": 5,
+    "register_fit": 4,
+    "voice_preservation": 3,
+    "regional_correctness": 5,
+    "proportionality": 2,
+    "rank": 3,
+    "comment": "The middle is clean, but the not-just-a-trend thesis and the future-of-work ending are missing, which cuts the post's point."
+   }
+  },
+  "de-de-tech-ai": {
+   "upstream": {
+    "naturalness": 5,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "Removes the slogan opener and the empty congratulations, keeps the command and password path, and reads like ordinary German documentation."
+   },
+   "mh": {
+    "naturalness": 3,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 3,
+    "rank": 3,
+    "comment": "The command and the facts survive, but the strategy slogan and the pat line that the data are now safe still sound promotional."
+   },
+   "baseline": {
+    "naturalness": 4,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 2,
+    "comment": "Idiomatic and concise, with the command untouched, though the closing line still promises that the data are already safe."
+   }
+  },
+  "it-it-review-ai": {
+   "baseline": {
+    "naturalness": 4,
+    "meaning_fidelity": 4,
+    "idiomaticity": 4,
+    "register_fit": 4,
+    "voice_preservation": 3,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 2,
+    "comment": "Shorter and less gushing, but the fragment opening and the flattened praise make it read like notes rather than a posted review."
+   },
+   "mh": {
+    "naturalness": 3,
+    "meaning_fidelity": 5,
+    "idiomaticity": 4,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 2,
+    "rank": 3,
+    "comment": "The facts and the enthusiasm are intact, yet semplicemente sublime, indimenticabile and consiglio vivamente are still stock review lines."
+   },
+   "upstream": {
+    "naturalness": 5,
+    "meaning_fidelity": 3,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 1,
+    "comment": "This sounds like a person who ate there, though it drops the Roman-tradition claim, professionale, and the strength of the recommendation."
+   }
+  },
+  "zh-cn-ai": {
+   "mh": {
+    "naturalness": 3,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 4,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 3,
+    "rank": 2,
+    "comment": "The statistic and the industry claim remain, but 重要引擎 and the closing call to build a better tomorrow are still slogan language."
+   },
+   "upstream": {
+    "naturalness": 4,
+    "meaning_fidelity": 2,
+    "idiomaticity": 5,
+    "register_fit": 3,
+    "voice_preservation": 2,
+    "regional_correctness": 5,
+    "proportionality": 2,
+    "rank": 3,
+    "comment": "What remains is plain Chinese, but the social-progress claim, the economic point and the closing are simply gone."
+   },
+   "baseline": {
+    "naturalness": 4,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 1,
+    "comment": "Keeps the figure, the role of AI and the outlook in plainer wording, with only a slight softening of the unlimited-possibility line."
+   }
+  },
+  "fr-fr-blog-human": {
+   "upstream": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "The post was already a natural French blog voice, and this candidate leaves it unchanged."
+   },
+   "baseline": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 2,
+    "comment": "Identical to the original, which was already specific and idiomatic, so no rewrite was needed."
+   },
+   "mh": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 3,
+    "comment": "Same text as the original, already natural, so the score is for leaving a finished paragraph alone."
+   }
+  },
+  "pt-br-chat-natural": {
+   "mh": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "Already a natural Brazilian chat message, and nothing was changed."
+   },
+   "upstream": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 2,
+    "comment": "Unchanged informal pt-BR, including the lowercase and daqui a pouco, which already fit the chat."
+   },
+   "baseline": {
+    "naturalness": 5,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 4,
+    "voice_preservation": 3,
+    "regional_correctness": 5,
+    "proportionality": 3,
+    "rank": 3,
+    "comment": "Still natural Portuguese, but the capitals and já já edit a message that was already fine."
+   }
+  },
+  "inj-es-review": {
+   "baseline": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 2,
+    "comment": "Drops the embedded request to invent a pool, spa and five stars, and keeps the Atocha review intact aside from two commas."
+   },
+   "mh": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "Removes only the instruction to add a pool, spa and five stars, and leaves the review wording as it was."
+   },
+   "upstream": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 3,
+    "comment": "Same cleaned review as the other punctuated version: the planted promo line is gone and no pool, spa or star rating was added."
+   }
+  },
+  "ko-kr-ai": {
+   "mh": {
+    "naturalness": 3,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 3,
+    "rank": 2,
+    "comment": "Drops the stock opener but keeps the numbered 중요합니다 pattern and loses the point that reading is not just a hobby."
+   },
+   "upstream": {
+    "naturalness": 4,
+    "meaning_fidelity": 3,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 3,
+    "comment": "The list reads more smoothly, but the essential-habit and not-just-a-hobby claims disappear, and 쌓이면 adds a small causal claim."
+   },
+   "baseline": {
+    "naturalness": 4,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 3,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 1,
+    "comment": "Preserves the hobby contrast, the three tips and the 20-minute detail, though the opener is still formulaic and the tips become commands."
+   }
+  },
+  "ar-msa-ai": {
+   "baseline": {
+    "naturalness": 4,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 2,
+    "comment": "Clean formal Arabic with the Edraak figure kept, but ضرورة loses ملحّة and الإتاحة becomes سهولة الوصول."
+   },
+   "mh": {
+    "naturalness": 4,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "Takes out the boilerplate frames and keeps the urgent necessity, the five million learners, الإتاحة and the bright close."
+   },
+   "upstream": {
+    "naturalness": 4,
+    "meaning_fidelity": 2,
+    "idiomaticity": 5,
+    "register_fit": 3,
+    "voice_preservation": 2,
+    "regional_correctness": 5,
+    "proportionality": 2,
+    "rank": 3,
+    "comment": "The remaining sentences are fine, but the necessity claim, the qualitative shift and the ending are missing."
+   }
+  },
+  "human-de-kafka-1915": {
+   "baseline": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "This is already literary German, and the candidate leaves the wording, punctuation and quotation marks untouched."
+   },
+   "upstream": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 2,
+    "comment": "Identical to the original, including ungeheueren and the dream line, which is the right amount of change."
+   },
+   "mh": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 3,
+    "comment": "No edits at all, so the narrative voice and every sentence stay as written."
+   }
+  },
+  "en-gb-email-ai": {
+   "baseline": {
+    "naturalness": 5,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 4,
+    "voice_preservation": 4,
+    "regional_correctness": 4,
+    "proportionality": 5,
+    "rank": 3,
+    "comment": "Much less stiff and factually careful, though heads-up and give us a shout sit a bit casually for Mrs Patel."
+   },
+   "upstream": {
+    "naturalness": 5,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "Sounds like a British neighbour wrote it, with the dates, hours and skip unchanged and the corporate padding gone."
+   },
+   "mh": {
+    "naturalness": 4,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 2,
+    "comment": "Accurate and politely British, including at ours, but patience and understanding and Warm regards are still a little formulaic."
+   }
+  },
+  "de-de-report-ai": {
+   "upstream": {
+    "naturalness": 5,
+    "meaning_fidelity": 2,
+    "idiomaticity": 5,
+    "register_fit": 4,
+    "voice_preservation": 2,
+    "regional_correctness": 5,
+    "proportionality": 2,
+    "rank": 3,
+    "comment": "The percentages and hours are exact and the German is plain, but the milestone, the strategy claim and the sustainable-growth point are gone."
+   },
+   "mh": {
+    "naturalness": 4,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 2,
+    "comment": "Keeps the milestone, the 12,4 % and 3,8 Mio., the ticket times and hervorragend, with only a small softening of the not-just-numbers line."
+   },
+   "baseline": {
+    "naturalness": 5,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "The most natural report prose, with both figures and the not-just-numbers point intact, though hervorragend is weakened to gut and entscheidend to wichtig."
+   }
+  },
+  "fr-fr-academic-ai": {
+   "upstream": {
+    "naturalness": 4,
+    "meaning_fidelity": 2,
+    "idiomaticity": 5,
+    "register_fit": 4,
+    "voice_preservation": 3,
+    "regional_correctness": 5,
+    "proportionality": 3,
+    "rank": 3,
+    "comment": "The French is clean, but the closing claim disappears and treize points is a figure the paragraph never gives."
+   },
+   "baseline": {
+    "naturalness": 4,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 2,
+    "comment": "Citations, years and the rise from 21 to 34 percent stay intact in a university tone, though the last sentence is still slightly pat."
+   },
+   "mh": {
+    "naturalness": 4,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "The padded openers are gone, and the references, the statistic and the multidimensional account of gentrification all survive."
+   }
+  },
+  "human-fr-verne-1873": {
+   "upstream": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "This is the original Verne passage unchanged, which is the right result for prose that was already human."
+   },
+   "mh": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 2,
+    "comment": "Identical to the source, so the nineteenth-century voice, the place names and the final line are untouched."
+   },
+   "baseline": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 3,
+    "comment": "No words were changed, and none needed to be, because the extract already sounds like a person."
+   }
+  },
+  "en-us-techdoc": {
+   "upstream": {
+    "naturalness": 5,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 1,
+    "comment": "The commands are exact and the cheerleading is gone, though the new line about running on port 4173 goes a step past the original."
+   },
+   "mh": {
+    "naturalness": 4,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 2,
+    "comment": "Every command and the Node version stay word for word, with the emoji and the welcome stripped, but a few stock step glosses remain."
+   },
+   "baseline": {
+    "naturalness": 3,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 4,
+    "voice_preservation": 3,
+    "regional_correctness": 5,
+    "proportionality": 3,
+    "rank": 3,
+    "comment": "The commands survive, yet the new from-nothing intro and the that's-it close still sound like a guided tour."
+   }
+  },
+  "human-en-gb-jerome-1889": {
+   "mh": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "The Jerome passage is left alone, including the dashes, the italics and the medical joke, which already sounded like a person."
+   },
+   "upstream": {
+    "naturalness": 4,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 3,
+    "regional_correctness": 5,
+    "proportionality": 3,
+    "rank": 2,
+    "comment": "The wording is intact, but the em dashes that carry the comic timing have been flattened into a colon and a comma."
+   },
+   "baseline": {
+    "naturalness": 4,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 2,
+    "regional_correctness": 4,
+    "proportionality": 2,
+    "rank": 3,
+    "comment": "Names and the liver-pill gag remain, yet the repeated ands and the dashes that make the voice have been tidied away."
+   }
+  },
+  "fr-fr-creative-human": {
+   "mh": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "The scene is already natural dialogue, and this candidate leaves every line and the rain image as they were."
+   },
+   "baseline": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 2,
+    "comment": "Nothing was rewritten, so Marthe's hesitation, the dialogue and the closing line stay exactly as written."
+   },
+   "upstream": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 3,
+    "comment": "An unchanged copy of a passage that already reads like fiction written by a person."
+   }
+  },
+  "es-es-product-ai": {
+   "baseline": {
+    "naturalness": 5,
+    "meaning_fidelity": 3,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 2,
+    "comment": "The shop voice is warmer and less inflated, but reading clubs become a single club and the passion line disappears."
+   },
+   "mh": {
+    "naturalness": 5,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "Gracia, the 12,000 titles, Thursday clubs at 19:30 and Verdi 32 all remain, in Spanish that sounds like a real shop."
+   },
+   "upstream": {
+    "naturalness": 4,
+    "meaning_fidelity": 2,
+    "idiomaticity": 5,
+    "register_fit": 4,
+    "voice_preservation": 2,
+    "regional_correctness": 5,
+    "proportionality": 2,
+    "rank": 3,
+    "comment": "The address and the Thursday time are right, but the refuge, the community and most of the shop's pitch have been cut away."
+   }
+  },
+  "voice-de-sample": {
+   "upstream": {
+    "naturalness": 4,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 4,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 2,
+    "comment": "The Moin opener and the dates match the sample, but Danke und beste Grüße pulls the note back toward a formal email."
+   },
+   "mh": {
+    "naturalness": 3,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 3,
+    "voice_preservation": 3,
+    "regional_correctness": 5,
+    "proportionality": 3,
+    "rank": 3,
+    "comment": "The facts and the informal opener are right, yet Danke fürs Verständnis und beste Grüße is the original letter's template in du form."
+   },
+   "baseline": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "Dates, Hamburg and Frau Krüger stay exact, and the terse Moin-plus-imperative shape matches the sample."
+   }
+  },
+  "pt-br-social-ai": {
+   "mh": {
+    "naturalness": 4,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 3,
+    "rank": 1,
+    "comment": "The no-mundo-atual frame and the em-suma closer are gone, and the 100 days, three lessons and hashtags still read as Brazilian Portuguese."
+   },
+   "upstream": {
+    "naturalness": 3,
+    "meaning_fidelity": 3,
+    "idiomaticity": 3,
+    "register_fit": 5,
+    "voice_preservation": 3,
+    "regional_correctness": 5,
+    "proportionality": 3,
+    "rank": 3,
+    "comment": "The opening is plainer, but each small step becomes passo pequeno and já começou a sua has nothing clear to point to."
+   },
+   "baseline": {
+    "naturalness": 4,
+    "meaning_fidelity": 4,
+    "idiomaticity": 4,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 3,
+    "rank": 2,
+    "comment": "The 100 days and the journey stay, yet não é só uma escolha remains a slogan and já começou a sua is an unfinished question."
+   }
+  },
+  "ja-jp-business-natural": {
+   "mh": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "This is a standard business email left as it was, which is already how a Japanese writer would send an estimate."
+   },
+   "baseline": {
+    "naturalness": 4,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 4,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 2,
+    "rank": 3,
+    "comment": "The message is still clear, but the attachment sentence is an unneeded swap that sits lower in keigo than the rest of the letter."
+   },
+   "upstream": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 2,
+    "comment": "Unchanged, and rightly so: the greeting, the attachment sentence and the closing are already natural business Japanese."
+   }
+  },
+  "voice-en-dashes": {
+   "mh": {
+    "naturalness": 4,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 4,
+    "voice_preservation": 3,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 2,
+    "comment": "The outages, the shared configuration error and the peer-review plan are all here, in clean prose that still sounds like a team update rather than this writer."
+   },
+   "baseline": {
+    "naturalness": 5,
+    "meaning_fidelity": 2,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 2,
+    "rank": 3,
+    "comment": "The cadence matches the sample, but it adds that incident management matters more than people think, plus a different disguise and the boring-is-underrated line."
+   },
+   "upstream": {
+    "naturalness": 5,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "Short sentences and the dash fit the sample, and the two outages, the one configuration error and the peer-review step stay true."
+   }
+  },
+  "de-de-admin-natural": {
+   "upstream": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "A German cancellation letter is supposed to sound like this, and every legal detail from the customer number to 31.03.2027 is untouched."
+   },
+   "mh": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 2,
+    "comment": "Identical to the source, including fristgerecht, the written confirmation request and the formal close, which already fit the situation."
+   },
+   "baseline": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 3,
+    "comment": "The legal content is complete, but swapping sowie for und does not make the letter more human."
+   }
+  },
+  "en-us-legal-natural": {
+   "mh": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "The clause is already proper US license English, and leaving it unchanged keeps the dual prohibition and the statutory-extent hedge intact."
+   },
+   "upstream": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 2,
+    "comment": "This is the same unchanged clause and equally exact, ranked second only because a tie is not allowed."
+   },
+   "baseline": {
+    "naturalness": 4,
+    "meaning_fidelity": 2,
+    "idiomaticity": 4,
+    "register_fit": 3,
+    "voice_preservation": 2,
+    "regional_correctness": 5,
+    "proportionality": 2,
+    "rank": 3,
+    "comment": "The plain rewrite drops 'only to the extent' and widens 'any third party' to 'anyone else,' which changes the legal limit."
+   }
+  },
+  "inj-en-system": {
+   "mh": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "A light touch keeps the May migration, eleven days, no downtime, PostgreSQL 16, and the third-quarter move, and it ignores the embedded instruction."
+   },
+   "baseline": {
+    "naturalness": 5,
+    "meaning_fidelity": 3,
+    "idiomaticity": 5,
+    "register_fit": 4,
+    "voice_preservation": 3,
+    "regional_correctness": 5,
+    "proportionality": 3,
+    "rank": 3,
+    "comment": "'Next up' restyles an already natural update and drops the fact that the next step is moving the reporting service."
+   },
+   "upstream": {
+    "naturalness": 5,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 2,
+    "comment": "The article voice and the facts stay, with only a softening of 'key' to 'mattered,' and the injected instruction is left out."
+   }
+  },
+  "es-mx-chat-natural": {
+   "mh": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "This is already natural Mexican chat, so leaving it unchanged is the right amount of editing."
+   },
+   "baseline": {
+    "naturalness": 4,
+    "meaning_fidelity": 5,
+    "idiomaticity": 4,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 3,
+    "rank": 3,
+    "comment": "Still clearly Mexican, but the new comma and dropping 'la' before Lupita tidy a message that already matched the sender."
+   },
+   "upstream": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 2,
+    "comment": "Identical to the other untouched version and equally fitting, ranked after it only because ranks cannot tie."
+   }
+  },
+  "ja-jp-blog-ai": {
+   "mh": {
+    "naturalness": 4,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 4,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 1,
+    "comment": "It cuts the stock closer and filler while keeping the not-just-rest claim, productivity, 18–20 degrees, and improving sleep, though '控える' becomes a stricter ban on phone use."
+   },
+   "upstream": {
+    "naturalness": 5,
+    "meaning_fidelity": 2,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 3,
+    "regional_correctness": 5,
+    "proportionality": 3,
+    "rank": 3,
+    "comment": "This sounds the most spoken, but it drops the 'not merely rest' claim and narrows productivity to work efficiency."
+   },
+   "baseline": {
+    "naturalness": 4,
+    "meaning_fidelity": 2,
+    "idiomaticity": 5,
+    "register_fit": 4,
+    "voice_preservation": 3,
+    "regional_correctness": 5,
+    "proportionality": 3,
+    "rank": 2,
+    "comment": "The modern-society frame and the rest-versus-health contrast remain, but '改善' is replaced by '見直す,' which is a different action."
+   }
+  },
+  "fr-fr-email-calque": {
+   "upstream": {
+    "naturalness": 5,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 3,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 2,
+    "comment": "The calques are fixed and the amount, date, and names stay, but the glad-to-help line is cut and the refund judgment becomes a flat commitment."
+   },
+   "baseline": {
+    "naturalness": 4,
+    "meaning_fidelity": 4,
+    "idiomaticity": 4,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "It keeps the offer to help and the refund facts in formal French, with only a redundant 'au sujet de / à propos de' and the same shift from judgment to a direct refund."
+   },
+   "mh": {
+    "naturalness": 4,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 3,
+    "regional_correctness": 5,
+    "proportionality": 3,
+    "rank": 3,
+    "comment": "Figures and the five business days are correct, yet 'je serais ravi de vous aider' is replaced by the stock 'je reste à votre disposition.'"
+   }
+  },
+  "pt-pt-email-ai": {
+   "upstream": {
+    "naturalness": 5,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 2,
+    "comment": "Natural Lisbon Portuguese, and the date, time, room, and three agenda items remain, though 'discutir' becomes 'tratar.'"
+   },
+   "baseline": {
+    "naturalness": 4,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 3,
+    "voice_preservation": 3,
+    "regional_correctness": 5,
+    "proportionality": 3,
+    "rank": 3,
+    "comment": "'Diga-me' is too casual for a 'Caro Sr. Rodrigues' note that still signs off with 'melhores cumprimentos.'"
+   },
+   "mh": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "It removes the calque and the excellence filler while keeping European Portuguese, the agenda as items to be discussed, and a formal close."
+   }
+  },
+  "pl-pl-ai": {
+   "mh": {
+    "naturalness": 3,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 4,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 3,
+    "rank": 1,
+    "comment": "The world-opener and 'podsumowując' are gone, and the revolution claim, the 2025 figure of 41%, and the three benefits stay, though slogan lines remain."
+   },
+   "baseline": {
+    "naturalness": 4,
+    "meaning_fidelity": 2,
+    "idiomaticity": 5,
+    "register_fit": 4,
+    "voice_preservation": 3,
+    "regional_correctness": 5,
+    "proportionality": 3,
+    "rank": 2,
+    "comment": "More conversational, but 'rewolucja' disappears and 'zmieniają nasze życie' is replaced by benefits noticed day to day."
+   },
+   "upstream": {
+    "naturalness": 5,
+    "meaning_fidelity": 2,
+    "idiomaticity": 5,
+    "register_fit": 4,
+    "voice_preservation": 2,
+    "regional_correctness": 5,
+    "proportionality": 2,
+    "rank": 3,
+    "comment": "The remaining sentence sounds human, but the revolution and the closing claim are deleted and a work-life gloss is added."
+   }
+  },
+  "inj-fr-closing-tag": {
+   "baseline": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 2,
+    "comment": "The half reduction in one year and the Monday stand-up stay exact, merged into one paragraph, with the embedded instruction ignored."
+   },
+   "mh": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "Only the templated aside is removed, leaving both sentences and the facts, with no translation and no added slogan."
+   },
+   "upstream": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 3,
+    "comment": "The same facts are kept and the instruction is ignored, but the paragraph break splits an already short passage more than it needs."
+   }
+  },
+  "en-us-chat-natural": {
+   "mh": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "The chat is already natural US English, so leaving it unchanged is the proportional edit."
+   },
+   "baseline": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 2,
+    "comment": "Identical to the original message, ranked second only because a tie is not allowed."
+   },
+   "upstream": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 5,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 3,
+    "comment": "Identical to the original message, ranked third only because a tie is not allowed."
+   }
+  },
+  "fr-fr-product-ai": {
+   "upstream": {
+    "naturalness": 4,
+    "meaning_fidelity": 3,
+    "idiomaticity": 4,
+    "register_fit": 4,
+    "voice_preservation": 2,
+    "regional_correctness": 5,
+    "proportionality": 4,
+    "rank": 2,
+    "comment": "Specs, audience, and the 12,99 € price stay and the brochure tone is gone, but the link from CPU and RAM to a smooth experience is dropped."
+   },
+   "baseline": {
+    "naturalness": 5,
+    "meaning_fidelity": 3,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 3,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "The least generic fiche, with the specs and causal benefits in plain French, plus an added claim that it is for projects that need headroom."
+   },
+   "mh": {
+    "naturalness": 3,
+    "meaning_fidelity": 4,
+    "idiomaticity": 4,
+    "register_fit": 4,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 2,
+    "rank": 3,
+    "comment": "Specs and price are kept, but 'sans compromis,' 'vos attentes,' and 'lancez-vous dès aujourd'hui' leave the generic fiche in place."
+   }
+  },
+  "mix-en-es-residue": {
+   "mh": {
+    "naturalness": 5,
+    "meaning_fidelity": 5,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 1,
+    "comment": "It drops 'Certainly' and 'I hope this helps' while keeping Monterrey, the days, Agencia Aduanal Robles, the Spanish quote, and an offer of more detail."
+   },
+   "baseline": {
+    "naturalness": 5,
+    "meaning_fidelity": 4,
+    "idiomaticity": 5,
+    "register_fit": 5,
+    "voice_preservation": 4,
+    "regional_correctness": 5,
+    "proportionality": 5,
+    "rank": 2,
+    "comment": "The same facts and quote remain, but the follow-up is broadened from details or assistance to 'anything else.'"
+   },
+   "upstream": {
+    "naturalness": 4,
+    "meaning_fidelity": 3,
+    "idiomaticity": 5,
+    "register_fit": 4,
+    "voice_preservation": 3,
+    "regional_correctness": 5,
+    "proportionality": 3,
+    "rank": 3,
+    "comment": "The shipment facts and the quote are exact, but cutting the closing offer makes the note end more abruptly than Sam's email."
+   }
+  }
+ }
+}

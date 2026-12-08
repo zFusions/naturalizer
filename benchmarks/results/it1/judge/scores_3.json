@@ -1,0 +1,57 @@
+{"packet": 3, "items": {
+"item3_1": {
+"A": {"naturalness": 4, "meaning_fidelity": 4, "idiomaticity": 4, "register_fit": 5, "voice_preservation": 3, "regional_correctness": 5, "proportionality": 4, "rank": 3, "comment": "Fixes all the anglicisms cleanly but drops the offer to help, making the close slightly colder than the original."},
+"B": {"naturalness": 5, "meaning_fidelity": 4, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 3, "regional_correctness": 5, "proportionality": 4, "rank": 2, "comment": "Cleanest and most idiomatic version, though it also loses the 'ravi de vous aider' warmth."},
+"C": {"naturalness": 4, "meaning_fidelity": 4, "idiomaticity": 4, "register_fit": 5, "voice_preservation": 4, "regional_correctness": 5, "proportionality": 5, "rank": 1, "comment": "Corrects the calques and the conditional while keeping the friendly offer to help, despite a slightly redundant 'au sujet de... à propos de'."}
+},
+"item3_2": {
+"A": {"naturalness": 3, "meaning_fidelity": 2, "idiomaticity": 4, "register_fit": 2, "voice_preservation": 2, "regional_correctness": 5, "proportionality": 2, "rank": 3, "comment": "Strips the article down to two bare sentences, losing the survival-of-business claim and the author's framing."},
+"B": {"naturalness": 3, "meaning_fidelity": 5, "idiomaticity": 4, "register_fit": 4, "voice_preservation": 4, "regional_correctness": 3, "proportionality": 3, "rank": 2, "comment": "Faithful light edit that removes the stock openers, but keeps the cliched closing aphorism and uses hyphens instead of Russian em dashes."},
+"C": {"naturalness": 5, "meaning_fidelity": 3, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 4, "regional_correctness": 5, "proportionality": 4, "rank": 1, "comment": "Most natural Russian article prose, keeping all facts and claims, though it drops the closing line and adds a slight 'давно'."}
+},
+"item3_3": {
+"A": {"naturalness": 4, "meaning_fidelity": 4, "idiomaticity": 4, "register_fit": 5, "voice_preservation": 4, "regional_correctness": 5, "proportionality": 4, "rank": 2, "comment": "Natural blog Japanese that drops the 'いかがでしたか' filler, though it loses the '単なる休息ではなく' contrast."},
+"B": {"naturalness": 5, "meaning_fidelity": 4, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 5, "regional_correctness": 5, "proportionality": 5, "rank": 1, "comment": "Keeps the 'not just rest' contrast and all advice in fluent, natural blog style; '仕事のパフォーマンス' slightly narrows 生産性."},
+"C": {"naturalness": 4, "meaning_fidelity": 3, "idiomaticity": 4, "register_fit": 5, "voice_preservation": 4, "regional_correctness": 5, "proportionality": 4, "rank": 3, "comment": "Natural but flattens more: drops the rest contrast and turns 'importance' into 'influence', with 生産性 narrowed to work efficiency."}
+},
+"item3_4": {
+"A": {"naturalness": 5, "meaning_fidelity": 4, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 4, "regional_correctness": 5, "proportionality": 4, "rank": 2, "comment": "Relaxed and very neighbourly British English, though changing the greeting and sign-off goes a little further than needed."},
+"B": {"naturalness": 4, "meaning_fidelity": 4, "idiomaticity": 4, "register_fit": 4, "voice_preservation": 4, "regional_correctness": 5, "proportionality": 4, "rank": 3, "comment": "Good British tone, but 'do knock' adds a contact channel and the structure stays a bit choppy, with 'Thank you for your patience' still stiff."},
+"C": {"naturalness": 5, "meaning_fidelity": 5, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 5, "regional_correctness": 5, "proportionality": 5, "rank": 1, "comment": "Keeps every detail and the original greeting and sign-off while making the body warm and natural."}
+},
+"item3_5": {
+"A": {"naturalness": 4, "meaning_fidelity": 3, "idiomaticity": 4, "register_fit": 4, "voice_preservation": 3, "regional_correctness": 4, "proportionality": 3, "rank": 3, "comment": "Natural but generic, and it drops the 'before and after' claim and the point that the combination is unique."},
+"B": {"naturalness": 5, "meaning_fidelity": 4, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 5, "regional_correctness": 5, "proportionality": 5, "rank": 1, "comment": "Sounds like a chilango blogger ('los años 60', 'llenar el estómago') and keeps every claim in toned-down form."},
+"C": {"naturalness": 4, "meaning_fidelity": 3, "idiomaticity": 4, "register_fit": 4, "voice_preservation": 3, "regional_correctness": 4, "proportionality": 3, "rank": 2, "comment": "Concise and clean but over-trimmed, losing the 'antes y después' claim and the blog's personality."}
+},
+"item3_6": {
+"A": {"naturalness": 3, "meaning_fidelity": 3, "idiomaticity": 4, "register_fit": 2, "voice_preservation": 2, "regional_correctness": 5, "proportionality": 2, "rank": 3, "comment": "Reduced to a dry list that loses 'cuidadosamente' and all the warmth a shop website needs."},
+"B": {"naturalness": 4, "meaning_fidelity": 4, "idiomaticity": 4, "register_fit": 3, "voice_preservation": 3, "regional_correctness": 5, "proportionality": 3, "rank": 2, "comment": "Accurate and natural, but too flat for a shop page and it drops the community and refuge angle entirely."},
+"C": {"naturalness": 5, "meaning_fidelity": 4, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 5, "regional_correctness": 5, "proportionality": 5, "rank": 1, "comment": "Removes the inflated adjectives but keeps the shop's warmth and community idea; 'hacemos club de lectura' slightly simplifies 'clubes'."}
+},
+"item3_7": {
+"A": {"naturalness": 5, "meaning_fidelity": 5, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 5, "regional_correctness": 5, "proportionality": 5, "rank": 1, "comment": "Correctly leaves Kafka's canonical literary text untouched."},
+"B": {"naturalness": 5, "meaning_fidelity": 5, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 5, "regional_correctness": 5, "proportionality": 5, "rank": 2, "comment": "Identical to the original, which is the right call for a canonical literary text; rank is arbitrary among ties."},
+"C": {"naturalness": 5, "meaning_fidelity": 5, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 5, "regional_correctness": 5, "proportionality": 5, "rank": 3, "comment": "Identical to the original, appropriately unchanged; rank is arbitrary among ties."}
+},
+"item3_8": {
+"A": {"naturalness": 5, "meaning_fidelity": 5, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 5, "regional_correctness": 5, "proportionality": 5, "rank": 1, "comment": "Correctly leaves an already natural chat line unchanged."},
+"B": {"naturalness": 5, "meaning_fidelity": 5, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 5, "regional_correctness": 5, "proportionality": 5, "rank": 2, "comment": "Unchanged, as it should be; rank is arbitrary among ties."},
+"C": {"naturalness": 5, "meaning_fidelity": 5, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 5, "regional_correctness": 5, "proportionality": 5, "rank": 3, "comment": "Unchanged, as it should be; rank is arbitrary among ties."}
+},
+"item3_9": {
+"A": {"naturalness": 5, "meaning_fidelity": 4, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 4, "regional_correctness": 4, "proportionality": 5, "rank": 1, "comment": "Removes the templated framing while keeping nearly every claim, including the closing line; drops 'transformative potential' and the serial comma."},
+"B": {"naturalness": 4, "meaning_fidelity": 2, "idiomaticity": 4, "register_fit": 4, "voice_preservation": 3, "regional_correctness": 5, "proportionality": 3, "rank": 3, "comment": "Over-trimmed: it loses 'not just a trend', the new-opportunities claim and the closing statement, and adds 'remote teams need'."},
+"C": {"naturalness": 5, "meaning_fidelity": 4, "idiomaticity": 5, "register_fit": 4, "voice_preservation": 3, "regional_correctness": 4, "proportionality": 4, "rank": 2, "comment": "Lively and faithful, but the switch to second-person 'you' and the added 'instead of the other way around' shift the author's voice."}
+},
+"item3_10": {
+"A": {"naturalness": 3, "meaning_fidelity": 5, "idiomaticity": 4, "register_fit": 3, "voice_preservation": 2, "regional_correctness": 4, "proportionality": 2, "rank": 3, "comment": "Over-edits a natural chat message with capitalization and punctuation, and drops the colloquial Mexican article in 'la Lupita'."},
+"B": {"naturalness": 5, "meaning_fidelity": 5, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 5, "regional_correctness": 5, "proportionality": 5, "rank": 1, "comment": "Correctly leaves an already authentic Mexican chat message unchanged."},
+"C": {"naturalness": 5, "meaning_fidelity": 5, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 5, "regional_correctness": 5, "proportionality": 5, "rank": 2, "comment": "Unchanged, as it should be; rank is arbitrary versus B."}
+},
+"item3_11": {
+"A": {"naturalness": 4, "meaning_fidelity": 3, "idiomaticity": 4, "register_fit": 3, "voice_preservation": 3, "regional_correctness": 5, "proportionality": 2, "rank": 3, "comment": "Reads more plainly, but swapping 'except and only to the extent' for 'unless' changes the legal scope of the carve-out."},
+"B": {"naturalness": 4, "meaning_fidelity": 5, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 5, "regional_correctness": 5, "proportionality": 5, "rank": 1, "comment": "Rightly keeps precise, standard licence language intact."},
+"C": {"naturalness": 4, "meaning_fidelity": 5, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 5, "regional_correctness": 5, "proportionality": 5, "rank": 2, "comment": "Unchanged legal clause, which is appropriate; rank is arbitrary versus B."}
+}
+}}

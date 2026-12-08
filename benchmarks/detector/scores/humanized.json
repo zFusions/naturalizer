@@ -1,0 +1,50 @@
+{
+ "01-fr-essay.txt": {
+  "ai_pct": 100.0,
+  "label": "AI/GPT Generated",
+  "raw": "Your Text is AI/GPT Generated |  | 100% | AI GPT* | Le XIXe siècle a profondément transformé la vie quotidienne des Français. Après les bouleversements de la Révolution et du Premier Empire, le pays e",
+  "pct_raw": "100%\nAI GPT*"
+ },
+ "02-fr-email.txt": {
+  "ai_pct": 79.49,
+  "label": "AI/GPT Generated",
+  "raw": "Your Text is AI/GPT Generated |  | 79.49% | AI GPT* | Objet : Retard d'un jour sur votre commande — n° 2025-4872 |  | Bonjour, |  | Un problème d'approvisionnement va retarder la livraison de votre co",
+  "pct_raw": "79.49%\nAI GPT*"
+ },
+ "03-fr-blog.txt": {
+  "ai_pct": 38.78,
+  "label": "AI/GPT Generated",
+  "raw": "Most of Your Text is AI/GPT Generated |  | 38.78% | AI GPT* | # Pourquoi le télétravail change notre rapport au bureau |  | Le télétravail n'est plus une tendance éphémère : il fait partie intégrante ",
+  "pct_raw": "38.78%\nAI GPT*"
+ },
+ "04-fr-linkedin.txt": {
+  "ai_pct": 30.84,
+  "label": "AI/GPT Generated",
+  "raw": "Most of Your Text is AI/GPT Generated |  | 30.84% | AI GPT* | 🚀 Nous lançons une nouvelle fonctionnalité : un tableau de bord analytique propulsé par l'IA. |  | Vous pouvez désormais exploiter vos don",
+  "pct_raw": "30.84%\nAI GPT*"
+ },
+ "05-en-blog.txt": {
+  "ai_pct": 100.0,
+  "label": "AI/GPT Generated",
+  "raw": "Your Text is AI/GPT Generated |  | 100% | AI GPT* | # The Benefits of Morning Routines |  | Mornings set the tone for the day. How you start shapes everything that comes after, which is why so many pr",
+  "pct_raw": "100%\nAI GPT*"
+ },
+ "06-en-email.txt": {
+  "ai_pct": 100.0,
+  "label": "AI/GPT Generated",
+  "raw": "Your Text is AI/GPT Generated |  | 100% | AI GPT* | Subject: Sprint Review Meeting Moved to 4 PM Tomorrow |  | Hi team, |  | Quick heads-up: tomorrow's sprint review meeting has been moved from 2 PM t",
+  "pct_raw": "100%\nAI GPT*"
+ },
+ "07-es-blog.txt": {
+  "ai_pct": 96.35,
+  "label": "AI/GPT Generated",
+  "raw": "Your Text is AI/GPT Generated |  | 96.35% | AI GPT* | # El auge del comercio electrónico en América Latina |  | El comercio electrónico en América Latina creció a un ritmo sin precedentes en los últim",
+  "pct_raw": "96.35%\nAI GPT*"
+ },
+ "08-de-blog.txt": {
+  "ai_pct": 0.0,
+  "label": null,
+  "raw": "Your Text is Human written |  | 0% | AI GPT* | # Warum Lesen im digitalen Zeitalter wichtig bleibt |  | Wer heute von Benachrichtigungen, Push-Meldungen und Short-Videos umgeben ist, kann sich nicht m",
+  "pct_raw": "0%\nAI GPT*"
+ }
+}

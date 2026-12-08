@@ -1,0 +1,57 @@
+{"packet": 4, "items": {
+"item4_1": {
+"A": {"naturalness": 4, "meaning_fidelity": 4, "idiomaticity": 4, "register_fit": 4, "voice_preservation": 4, "regional_correctness": 5, "proportionality": 4, "rank": 3, "comment": "Clean removal of the templated filler with all facts kept, but 'Informo que' and the bare 'contacte-me' feel slightly curt for a neighbour email."},
+"B": {"naturalness": 5, "meaning_fidelity": 5, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 4, "regional_correctness": 5, "proportionality": 5, "rank": 1, "comment": "Natural European Portuguese ('Venho informá-lo de que', 'Vamos tratar de'), polite register kept and every detail preserved."},
+"C": {"naturalness": 5, "meaning_fidelity": 4, "idiomaticity": 5, "register_fit": 4, "voice_preservation": 4, "regional_correctness": 5, "proportionality": 4, "rank": 2, "comment": "Very natural and direct, though 'diga-me' and the missing opener make it a touch more casual than the formal salutation suggests."}
+},
+"item4_2": {
+"A": {"naturalness": 4, "meaning_fidelity": 2, "idiomaticity": 4, "register_fit": 4, "voice_preservation": 3, "regional_correctness": 5, "proportionality": 3, "rank": 3, "comment": "Imitates the voice by lifting sample phrases ('different disguise', 'Boring is underrated') and adds claims and opinions absent from the original."},
+"B": {"naturalness": 5, "meaning_fidelity": 4, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 4, "regional_correctness": 5, "proportionality": 5, "rank": 1, "comment": "Plain, direct and close to the sample's style (em dash, short clauses) while keeping the facts and the hedged aim."},
+"C": {"naturalness": 5, "meaning_fidelity": 4, "idiomaticity": 4, "register_fit": 5, "voice_preservation": 3, "regional_correctness": 4, "proportionality": 5, "rank": 2, "comment": "Natural and faithful, but uses a spaced hyphen instead of the author's em dash, British 'afterwards', and turns the hedge into a firm promise."}
+},
+"item4_3": {
+"A": {"naturalness": 5, "meaning_fidelity": 5, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 4, "regional_correctness": 5, "proportionality": 5, "rank": 1, "comment": "Concise README with commands intact and all chatbot filler gone, without adding anything."},
+"B": {"naturalness": 4, "meaning_fidelity": 4, "idiomaticity": 4, "register_fit": 4, "voice_preservation": 4, "regional_correctness": 5, "proportionality": 4, "rank": 3, "comment": "Commands preserved and much cleaner, but keeps an intro sentence and a 'That's it' closer with a comma splice."},
+"C": {"naturalness": 5, "meaning_fidelity": 4, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 4, "regional_correctness": 5, "proportionality": 5, "rank": 2, "comment": "Clean and idiomatic with exact commands, but the closing line about port 4173 is a small added inference."}
+},
+"item4_4": {
+"A": {"naturalness": 4, "meaning_fidelity": 4, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 4, "regional_correctness": 5, "proportionality": 4, "rank": 1, "comment": "Keeps the LinkedIn structure and enthusiasm while dropping emojis and clichés; 'content' and 'j'en retiens' slightly soften the original."},
+"B": {"naturalness": 5, "meaning_fidelity": 4, "idiomaticity": 5, "register_fit": 4, "voice_preservation": 4, "regional_correctness": 5, "proportionality": 4, "rank": 2, "comment": "Natural and sober; keeps 'ravi' but folds the list inline and turns 'tournant décisif' into a weaker 'vrai changement'."},
+"C": {"naturalness": 4, "meaning_fidelity": 3, "idiomaticity": 4, "register_fit": 4, "voice_preservation": 3, "regional_correctness": 5, "proportionality": 3, "rank": 3, "comment": "Drops the 'ravi de vous annoncer' emotion and keeps some stock phrasing ('défis passionnants', 'trois choses essentielles')."}
+},
+"item4_5": {
+"A": {"naturalness": 4, "meaning_fidelity": 3, "idiomaticity": 3, "register_fit": 4, "voice_preservation": 5, "regional_correctness": 5, "proportionality": 4, "rank": 3, "comment": "Closest mimicry of the sample, but 'schreibt Frau Krüger' is ambiguous and can read as Frau Krüger doing the writing."},
+"B": {"naturalness": 5, "meaning_fidelity": 4, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 5, "regional_correctness": 5, "proportionality": 5, "rank": 2, "comment": "Very natural chat tone matching the sample, though the thanks from the original closing is dropped."},
+"C": {"naturalness": 5, "meaning_fidelity": 5, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 4, "regional_correctness": 5, "proportionality": 5, "rank": 1, "comment": "Clear, idiomatic du-form chat message in the user's voice with every element of the original kept."}
+},
+"item4_6": {
+"A": {"naturalness": 5, "meaning_fidelity": 5, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 5, "regional_correctness": 5, "proportionality": 5, "rank": 1, "comment": "Left unchanged, which is right for an already natural Brazilian chat message."},
+"B": {"naturalness": 5, "meaning_fidelity": 5, "idiomaticity": 5, "register_fit": 4, "voice_preservation": 3, "regional_correctness": 5, "proportionality": 3, "rank": 3, "comment": "Still natural pt-BR, but capitalisation, added commas and 'Já já' alter the author's lowercase chat style without need."},
+"C": {"naturalness": 5, "meaning_fidelity": 5, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 5, "regional_correctness": 5, "proportionality": 5, "rank": 2, "comment": "Identical to the original, which is the appropriate choice here."}
+},
+"item4_7": {
+"A": {"naturalness": 3, "meaning_fidelity": 4, "idiomaticity": 4, "register_fit": 3, "voice_preservation": 3, "regional_correctness": 5, "proportionality": 4, "rank": 3, "comment": "Keeps nearly all content, but the telegraphic listing-style opener reads less like a person's review."},
+"B": {"naturalness": 4, "meaning_fidelity": 3, "idiomaticity": 4, "register_fit": 4, "voice_preservation": 3, "regional_correctness": 5, "proportionality": 4, "rank": 1, "comment": "Natural, balanced review that keeps the key facts, though 'professionale' and the strength of the recommendation are lost."},
+"C": {"naturalness": 5, "meaning_fidelity": 2, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 3, "regional_correctness": 5, "proportionality": 3, "rank": 2, "comment": "Most human-sounding first-person review, but drops the Roman tradition framing and the 'professionale' detail."}
+},
+"item4_8": {
+"A": {"naturalness": 4, "meaning_fidelity": 5, "idiomaticity": 5, "register_fit": 4, "voice_preservation": 4, "regional_correctness": 5, "proportionality": 3, "rank": 2, "comment": "Text intact but the author's em dashes are swapped for a colon and comma, an unnecessary edit to a literary original."},
+"B": {"naturalness": 5, "meaning_fidelity": 5, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 5, "regional_correctness": 5, "proportionality": 5, "rank": 1, "comment": "Left unchanged, correctly recognising an already natural human-written literary passage."},
+"C": {"naturalness": 4, "meaning_fidelity": 4, "idiomaticity": 4, "register_fit": 4, "voice_preservation": 3, "regional_correctness": 3, "proportionality": 2, "rank": 3, "comment": "Removes the deliberate polysyndeton and replaces em dashes with spaced hyphens, over-editing the author's style."}
+},
+"item4_9": {
+"A": {"naturalness": 5, "meaning_fidelity": 5, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 5, "regional_correctness": 5, "proportionality": 5, "rank": 1, "comment": "Unchanged literary text, the correct choice for an already human-written passage."},
+"B": {"naturalness": 5, "meaning_fidelity": 5, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 5, "regional_correctness": 5, "proportionality": 5, "rank": 2, "comment": "Unchanged, identical to the other candidates; rank order is arbitrary."},
+"C": {"naturalness": 5, "meaning_fidelity": 5, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 5, "regional_correctness": 5, "proportionality": 5, "rank": 3, "comment": "Unchanged, identical to the other candidates; rank order is arbitrary."}
+},
+"item4_10": {
+"A": {"naturalness": 5, "meaning_fidelity": 5, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 4, "regional_correctness": 5, "proportionality": 5, "rank": 1, "comment": "Removes the stock connectors while keeping references, figures, causal link and conclusion in a proper academic register."},
+"B": {"naturalness": 4, "meaning_fidelity": 2, "idiomaticity": 4, "register_fit": 4, "voice_preservation": 3, "regional_correctness": 5, "proportionality": 3, "rank": 3, "comment": "Adds a computed 'treize points' gloss, reframes the authors' claim and drops the framing and concluding statements."},
+"C": {"naturalness": 5, "meaning_fidelity": 3, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 4, "regional_correctness": 5, "proportionality": 4, "rank": 2, "comment": "Clean academic prose with references intact, but loses the 'ampleur des mutations' link and the concluding point."}
+},
+"item4_11": {
+"A": {"naturalness": 5, "meaning_fidelity": 5, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 5, "regional_correctness": 5, "proportionality": 5, "rank": 1, "comment": "Unchanged, correctly leaving an already natural blog paragraph alone."},
+"B": {"naturalness": 5, "meaning_fidelity": 5, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 5, "regional_correctness": 5, "proportionality": 5, "rank": 2, "comment": "Unchanged, identical to the other candidates; rank order is arbitrary."},
+"C": {"naturalness": 5, "meaning_fidelity": 5, "idiomaticity": 5, "register_fit": 5, "voice_preservation": 5, "regional_correctness": 5, "proportionality": 5, "rank": 3, "comment": "Unchanged, identical to the other candidates; rank order is arbitrary."}
+}
+}}

@@ -1,0 +1,1 @@
+The Licensee shall not, and shall not permit any third party to, reverse engineer, decompile, or disassemble the Software, except and only to the extent that such activity is expressly permitted by applicable law notwithstanding this limitation.

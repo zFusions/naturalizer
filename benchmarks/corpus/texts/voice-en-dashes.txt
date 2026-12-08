@@ -1,0 +1,3 @@
+Effective incident management is crucial for maintaining robust and reliable systems. When an outage occurs, it is essential to remain calm, communicate transparently with stakeholders, and conduct a thorough post-mortem analysis.
+
+Our team experienced two outages last week caused by the same configuration error. By implementing a peer-review step for configuration changes, we aim to prevent similar incidents in the future.

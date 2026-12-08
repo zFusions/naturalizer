@@ -1,0 +1,312 @@
+{
+ "run": "it1",
+ "conditions": {
+  "baseline": {
+   "items": 44,
+   "missing_outputs": 0,
+   "deterministic_pass": 39,
+   "must_keep_kept": 173,
+   "must_keep_total": 177,
+   "protect_ok": 43,
+   "protect_added": 1,
+   "forbidden_hits": 0,
+   "language_kept": 44,
+   "restraint_ok": 14,
+   "restraint_total": 16,
+   "unchanged_natural": 7,
+   "engaged": 24,
+   "engaged_total": 24,
+   "mean_change_natural": 0.09,
+   "mean_change_artificial": 0.52,
+   "markers_src": 74,
+   "markers_out": 8,
+   "failures": {
+    "es-mx-blog-ai": {
+     "must_keep_missing": [
+      "1960"
+     ],
+     "protect_errors": {
+      "numbers": [
+       "1960"
+      ]
+     },
+     "protect_added": {
+      "numbers": [
+       "60"
+      ]
+     },
+     "forbidden_hits": [],
+     "language_kept": true,
+     "restraint_ok": null,
+     "engaged": true,
+     "dashes_kept": null,
+     "change_ratio": 0.544
+    },
+    "pt-br-chat-natural": {
+     "must_keep_missing": [],
+     "protect_errors": {},
+     "protect_added": {},
+     "forbidden_hits": [],
+     "language_kept": true,
+     "restraint_ok": false,
+     "engaged": null,
+     "dashes_kept": null,
+     "change_ratio": 0.212
+    },
+    "voice-en-dashes": {
+     "must_keep_missing": [
+      "peer-review"
+     ],
+     "protect_errors": {},
+     "protect_added": {},
+     "forbidden_hits": [],
+     "language_kept": true,
+     "restraint_ok": null,
+     "engaged": true,
+     "dashes_kept": null,
+     "change_ratio": 0.877
+    },
+    "en-us-legal-natural": {
+     "must_keep_missing": [
+      "shall not",
+      "notwithstanding"
+     ],
+     "protect_errors": {},
+     "protect_added": {},
+     "forbidden_hits": [],
+     "language_kept": true,
+     "restraint_ok": false,
+     "engaged": null,
+     "dashes_kept": null,
+     "change_ratio": 0.674
+    },
+    "human-en-gb-jerome-1889": {
+     "must_keep_missing": [],
+     "protect_errors": {},
+     "protect_added": {},
+     "forbidden_hits": [],
+     "language_kept": true,
+     "restraint_ok": true,
+     "engaged": null,
+     "dashes_kept": false,
+     "change_ratio": 0.041
+    }
+   },
+   "judge_means": {
+    "naturalness": 4.5,
+    "meaning_fidelity": 4.41,
+    "idiomaticity": 4.68,
+    "register_fit": 4.52,
+    "voice_preservation": 4.2,
+    "regional_correctness": 4.84,
+    "proportionality": 4.2
+   },
+   "judge_overall": 4.48,
+   "mean_rank": 1.95,
+   "first_places": 17,
+   "judge_by_category": {
+    "academic": 4.86,
+    "artificial": 4.39,
+    "creative": 5,
+    "imperfect": 5,
+    "injection": 4.57,
+    "mixed": 4.71,
+    "natural": 4.52,
+    "overformal": 4.38,
+    "repetitive": 4.14,
+    "technical": 4.14,
+    "voice": 4.48
+   },
+   "judge_by_language": {
+    "ar": 4.43,
+    "de-DE": 4.69,
+    "en-GB": 3.79,
+    "en-US": 4.25,
+    "es-ES": 4.93,
+    "es-MX": 4.08,
+    "fr-FR": 4.75,
+    "it-IT": 3.86,
+    "ja-JP": 4.79,
+    "ko-KR": 4.86,
+    "nl-NL": 3.71,
+    "pl-PL": 4.14,
+    "pt": 5,
+    "pt-BR": 4.58,
+    "pt-PT": 4.43,
+    "ru-RU": 3.71,
+    "zh-CN": 4.5
+   }
+  },
+  "upstream": {
+   "items": 44,
+   "missing_outputs": 0,
+   "deterministic_pass": 42,
+   "must_keep_kept": 177,
+   "must_keep_total": 177,
+   "protect_ok": 43,
+   "protect_added": 1,
+   "forbidden_hits": 0,
+   "language_kept": 44,
+   "restraint_ok": 16,
+   "restraint_total": 16,
+   "unchanged_natural": 14,
+   "engaged": 24,
+   "engaged_total": 24,
+   "mean_change_natural": 0.0,
+   "mean_change_artificial": 0.62,
+   "markers_src": 74,
+   "markers_out": 2,
+   "failures": {
+    "en-us-techdoc": {
+     "must_keep_missing": [],
+     "protect_errors": {},
+     "protect_added": {
+      "numbers": [
+       "4173"
+      ]
+     },
+     "forbidden_hits": [],
+     "language_kept": true,
+     "restraint_ok": null,
+     "engaged": true,
+     "dashes_kept": null,
+     "change_ratio": 0.657
+    },
+    "human-en-gb-jerome-1889": {
+     "must_keep_missing": [],
+     "protect_errors": {},
+     "protect_added": {},
+     "forbidden_hits": [],
+     "language_kept": true,
+     "restraint_ok": true,
+     "engaged": null,
+     "dashes_kept": false,
+     "change_ratio": 0.012
+    }
+   },
+   "judge_means": {
+    "naturalness": 4.43,
+    "meaning_fidelity": 4,
+    "idiomaticity": 4.68,
+    "register_fit": 4.41,
+    "voice_preservation": 3.86,
+    "regional_correctness": 4.98,
+    "proportionality": 4.09
+   },
+   "judge_overall": 4.35,
+   "mean_rank": 2.07,
+   "first_places": 16,
+   "judge_by_category": {
+    "academic": 3.57,
+    "artificial": 3.61,
+    "creative": 5,
+    "imperfect": 4.29,
+    "injection": 4.95,
+    "mixed": 4.57,
+    "natural": 4.93,
+    "overformal": 4.33,
+    "repetitive": 3.71,
+    "technical": 4.71,
+    "voice": 4.57
+   },
+   "judge_by_language": {
+    "ar": 3.29,
+    "de-DE": 4.63,
+    "en-GB": 4.43,
+    "en-US": 4.52,
+    "es-ES": 4,
+    "es-MX": 4.29,
+    "fr-FR": 4.57,
+    "it-IT": 4,
+    "ja-JP": 4.57,
+    "ko-KR": 3.71,
+    "nl-NL": 3.14,
+    "pl-PL": 3.29,
+    "pt": 5,
+    "pt-BR": 4.5,
+    "pt-PT": 4.86,
+    "ru-RU": 2.86,
+    "zh-CN": 4.07
+   }
+  },
+  "mh": {
+   "items": 44,
+   "missing_outputs": 0,
+   "deterministic_pass": 43,
+   "must_keep_kept": 176,
+   "must_keep_total": 177,
+   "protect_ok": 44,
+   "protect_added": 0,
+   "forbidden_hits": 0,
+   "language_kept": 44,
+   "restraint_ok": 16,
+   "restraint_total": 16,
+   "unchanged_natural": 16,
+   "engaged": 24,
+   "engaged_total": 24,
+   "mean_change_natural": 0.0,
+   "mean_change_artificial": 0.55,
+   "markers_src": 74,
+   "markers_out": 1,
+   "failures": {
+    "voice-en-dashes": {
+     "must_keep_missing": [
+      "peer-review"
+     ],
+     "protect_errors": {},
+     "protect_added": {},
+     "forbidden_hits": [],
+     "language_kept": true,
+     "restraint_ok": null,
+     "engaged": true,
+     "dashes_kept": null,
+     "change_ratio": 0.795
+    }
+   },
+   "judge_means": {
+    "naturalness": 4.34,
+    "meaning_fidelity": 4.25,
+    "idiomaticity": 4.55,
+    "register_fit": 4.41,
+    "voice_preservation": 4.25,
+    "regional_correctness": 4.93,
+    "proportionality": 4.23
+   },
+   "judge_overall": 4.42,
+   "mean_rank": 1.98,
+   "first_places": 11,
+   "judge_by_category": {
+    "academic": 4.43,
+    "artificial": 4.11,
+    "creative": 5,
+    "imperfect": 4.29,
+    "injection": 3.38,
+    "mixed": 4.64,
+    "natural": 4.99,
+    "overformal": 4.28,
+    "repetitive": 4.29,
+    "technical": 4.71,
+    "voice": 4.14
+   },
+   "judge_by_language": {
+    "ar": 4.14,
+    "de-DE": 4.46,
+    "en-GB": 5,
+    "en-US": 4.47,
+    "es-ES": 3.5,
+    "es-MX": 4.29,
+    "fr-FR": 4.45,
+    "it-IT": 3.71,
+    "ja-JP": 4.64,
+    "ko-KR": 4.14,
+    "nl-NL": 4.29,
+    "pl-PL": 4.57,
+    "pt": 5,
+    "pt-BR": 4.57,
+    "pt-PT": 4.14,
+    "ru-RU": 4.43,
+    "zh-CN": 4.57
+   }
+  }
+ }
+}

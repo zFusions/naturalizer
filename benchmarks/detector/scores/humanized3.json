@@ -1,0 +1,56 @@
+{
+ "00-fr-essay-school-regression.txt": {
+  "ai_pct": 90.5,
+  "label": "AI/GPT Generated",
+  "raw": "Your Text is AI/GPT Generated |  | 90.5% | AI GPT* | Au début du XXe siècle, vers 1900, le cheval occupait une place très importante dans la société. Avant l'arrivée massive des automobiles et des mac",
+  "pct_raw": "90.5%\nAI GPT*"
+ },
+ "01-fr-essay.txt": {
+  "ai_pct": 100.0,
+  "label": "AI/GPT Generated",
+  "raw": "Your Text is AI/GPT Generated |  | 100% | AI GPT* | Le XIXe siècle a profondément transformé la vie quotidienne des Français. Après les bouleversements de la Révolution et du Premier Empire, le pays a",
+  "pct_raw": "100%\nAI GPT*"
+ },
+ "02-fr-email.txt": {
+  "ai_pct": 80.8,
+  "label": "AI/GPT Generated",
+  "raw": "Your Text is AI/GPT Generated |  | 80.8% | AI GPT* | Objet : Retard d'un jour sur votre commande — n° 2025-4872 |  | Bonjour, |  | Nous tenons à vous informer qu'un problème d'approvisionnement retard",
+  "pct_raw": "80.8%\nAI GPT*"
+ },
+ "03-fr-blog.txt": {
+  "ai_pct": 37.0,
+  "label": "AI/GPT Generated",
+  "raw": "Most of Your Text is AI/GPT Generated |  | 37% | AI GPT* | # Pourquoi le télétravail change notre rapport au bureau |  | Le télétravail n'est plus une tendance éphémère : il est devenu une composante ",
+  "pct_raw": "37%\nAI GPT*"
+ },
+ "04-fr-linkedin.txt": {
+  "ai_pct": 74.36,
+  "label": "AI/GPT Generated",
+  "raw": "Your Text is AI/GPT Generated |  | 74.36% | AI GPT* | 🚀 Nous sommes ravis d'annoncer le lancement de notre nouvelle fonctionnalité : un tableau de bord analytique propulsé par l'IA ! |  | 📊 Grâce à ce",
+  "pct_raw": "74.36%\nAI GPT*"
+ },
+ "05-en-blog.txt": {
+  "ai_pct": 100.0,
+  "label": "AI/GPT Generated",
+  "raw": "Your Text is AI/GPT Generated |  | 100% | AI GPT* | # The Benefits of Morning Routines |  | Mornings set the tone for the entire day. The way you start tends to shape how the rest unfolds, and people ",
+  "pct_raw": "100%\nAI GPT*"
+ },
+ "06-en-email.txt": {
+  "ai_pct": 100.0,
+  "label": "AI/GPT Generated",
+  "raw": "Your Text is AI/GPT Generated |  | 100% | AI GPT* | Subject: Sprint Review Meeting Moved to 4 PM Tomorrow |  | Hi team, |  | Quick heads-up: tomorrow's sprint review meeting has been moved from 2 PM t",
+  "pct_raw": "100%\nAI GPT*"
+ },
+ "07-es-blog.txt": {
+  "ai_pct": 89.4,
+  "label": "AI/GPT Generated",
+  "raw": "Your Text is AI/GPT Generated |  | 89.4% | AI GPT* | # El auge del comercio electrónico en América Latina |  | El comercio electrónico en América Latina ha crecido a un ritmo sin precedentes en los úl",
+  "pct_raw": "89.4%\nAI GPT*"
+ },
+ "08-de-blog.txt": {
+  "ai_pct": 0.0,
+  "label": null,
+  "raw": "Your Text is Human written |  | 0% | AI GPT* | # Warum Lesen im digitalen Zeitalter wichtig bleibt |  | In einer Welt, die immer schneller wird, bleibt das Lesen eine der wertvollsten Fähigkeiten – vi",
+  "pct_raw": "0%\nAI GPT*"
+ }
+}

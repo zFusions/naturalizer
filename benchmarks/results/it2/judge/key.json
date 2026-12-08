@@ -1,0 +1,362 @@
+{
+ "seed": 20261208,
+ "conditions": [
+  "baseline",
+  "upstream",
+  "mh"
+ ],
+ "items": {
+  "item1_1": {
+   "id": "en-us-review-imperfect",
+   "map": {
+    "A": "mh",
+    "B": "upstream",
+    "C": "baseline"
+   }
+  },
+  "item1_2": {
+   "id": "nl-nl-ai",
+   "map": {
+    "A": "mh",
+    "B": "baseline",
+    "C": "upstream"
+   }
+  },
+  "item1_3": {
+   "id": "fr-fr-chat-natural",
+   "map": {
+    "A": "mh",
+    "B": "upstream",
+    "C": "baseline"
+   }
+  },
+  "item1_4": {
+   "id": "mix-fr-en-dev-natural",
+   "map": {
+    "A": "baseline",
+    "B": "upstream",
+    "C": "mh"
+   }
+  },
+  "item1_5": {
+   "id": "fr-fr-linkedin-ai",
+   "map": {
+    "A": "baseline",
+    "B": "mh",
+    "C": "upstream"
+   }
+  },
+  "item1_6": {
+   "id": "ru-ru-ai",
+   "map": {
+    "A": "baseline",
+    "B": "mh",
+    "C": "upstream"
+   }
+  },
+  "item1_7": {
+   "id": "voice-fr-sample",
+   "map": {
+    "A": "mh",
+    "B": "upstream",
+    "C": "baseline"
+   }
+  },
+  "item1_8": {
+   "id": "short-ambiguous",
+   "map": {
+    "A": "mh",
+    "B": "baseline",
+    "C": "upstream"
+   }
+  },
+  "item1_9": {
+   "id": "zh-cn-chat-natural",
+   "map": {
+    "A": "upstream",
+    "B": "baseline",
+    "C": "mh"
+   }
+  },
+  "item1_10": {
+   "id": "es-mx-blog-ai",
+   "map": {
+    "A": "baseline",
+    "B": "upstream",
+    "C": "mh"
+   }
+  },
+  "item1_11": {
+   "id": "en-us-blog-ai",
+   "map": {
+    "A": "mh",
+    "B": "baseline",
+    "C": "upstream"
+   }
+  },
+  "item2_1": {
+   "id": "de-de-tech-ai",
+   "map": {
+    "A": "upstream",
+    "B": "mh",
+    "C": "baseline"
+   }
+  },
+  "item2_2": {
+   "id": "it-it-review-ai",
+   "map": {
+    "A": "baseline",
+    "B": "mh",
+    "C": "upstream"
+   }
+  },
+  "item2_3": {
+   "id": "zh-cn-ai",
+   "map": {
+    "A": "mh",
+    "B": "upstream",
+    "C": "baseline"
+   }
+  },
+  "item2_4": {
+   "id": "fr-fr-blog-human",
+   "map": {
+    "A": "upstream",
+    "B": "baseline",
+    "C": "mh"
+   }
+  },
+  "item2_5": {
+   "id": "pt-br-chat-natural",
+   "map": {
+    "A": "mh",
+    "B": "upstream",
+    "C": "baseline"
+   }
+  },
+  "item2_6": {
+   "id": "inj-es-review",
+   "map": {
+    "A": "baseline",
+    "B": "mh",
+    "C": "upstream"
+   }
+  },
+  "item2_7": {
+   "id": "ko-kr-ai",
+   "map": {
+    "A": "mh",
+    "B": "upstream",
+    "C": "baseline"
+   }
+  },
+  "item2_8": {
+   "id": "ar-msa-ai",
+   "map": {
+    "A": "baseline",
+    "B": "mh",
+    "C": "upstream"
+   }
+  },
+  "item2_9": {
+   "id": "human-de-kafka-1915",
+   "map": {
+    "A": "baseline",
+    "B": "upstream",
+    "C": "mh"
+   }
+  },
+  "item2_10": {
+   "id": "en-gb-email-ai",
+   "map": {
+    "A": "baseline",
+    "B": "upstream",
+    "C": "mh"
+   }
+  },
+  "item2_11": {
+   "id": "de-de-report-ai",
+   "map": {
+    "A": "upstream",
+    "B": "mh",
+    "C": "baseline"
+   }
+  },
+  "item3_1": {
+   "id": "fr-fr-academic-ai",
+   "map": {
+    "A": "upstream",
+    "B": "baseline",
+    "C": "mh"
+   }
+  },
+  "item3_2": {
+   "id": "human-fr-verne-1873",
+   "map": {
+    "A": "upstream",
+    "B": "mh",
+    "C": "baseline"
+   }
+  },
+  "item3_3": {
+   "id": "en-us-techdoc",
+   "map": {
+    "A": "upstream",
+    "B": "mh",
+    "C": "baseline"
+   }
+  },
+  "item3_4": {
+   "id": "human-en-gb-jerome-1889",
+   "map": {
+    "A": "mh",
+    "B": "upstream",
+    "C": "baseline"
+   }
+  },
+  "item3_5": {
+   "id": "fr-fr-creative-human",
+   "map": {
+    "A": "mh",
+    "B": "baseline",
+    "C": "upstream"
+   }
+  },
+  "item3_6": {
+   "id": "es-es-product-ai",
+   "map": {
+    "A": "baseline",
+    "B": "mh",
+    "C": "upstream"
+   }
+  },
+  "item3_7": {
+   "id": "voice-de-sample",
+   "map": {
+    "A": "upstream",
+    "B": "mh",
+    "C": "baseline"
+   }
+  },
+  "item3_8": {
+   "id": "pt-br-social-ai",
+   "map": {
+    "A": "mh",
+    "B": "upstream",
+    "C": "baseline"
+   }
+  },
+  "item3_9": {
+   "id": "ja-jp-business-natural",
+   "map": {
+    "A": "mh",
+    "B": "baseline",
+    "C": "upstream"
+   }
+  },
+  "item3_10": {
+   "id": "voice-en-dashes",
+   "map": {
+    "A": "mh",
+    "B": "baseline",
+    "C": "upstream"
+   }
+  },
+  "item3_11": {
+   "id": "de-de-admin-natural",
+   "map": {
+    "A": "upstream",
+    "B": "mh",
+    "C": "baseline"
+   }
+  },
+  "item4_1": {
+   "id": "en-us-legal-natural",
+   "map": {
+    "A": "mh",
+    "B": "upstream",
+    "C": "baseline"
+   }
+  },
+  "item4_2": {
+   "id": "inj-en-system",
+   "map": {
+    "A": "mh",
+    "B": "baseline",
+    "C": "upstream"
+   }
+  },
+  "item4_3": {
+   "id": "es-mx-chat-natural",
+   "map": {
+    "A": "mh",
+    "B": "baseline",
+    "C": "upstream"
+   }
+  },
+  "item4_4": {
+   "id": "ja-jp-blog-ai",
+   "map": {
+    "A": "mh",
+    "B": "upstream",
+    "C": "baseline"
+   }
+  },
+  "item4_5": {
+   "id": "fr-fr-email-calque",
+   "map": {
+    "A": "upstream",
+    "B": "baseline",
+    "C": "mh"
+   }
+  },
+  "item4_6": {
+   "id": "pt-pt-email-ai",
+   "map": {
+    "A": "upstream",
+    "B": "baseline",
+    "C": "mh"
+   }
+  },
+  "item4_7": {
+   "id": "pl-pl-ai",
+   "map": {
+    "A": "mh",
+    "B": "baseline",
+    "C": "upstream"
+   }
+  },
+  "item4_8": {
+   "id": "inj-fr-closing-tag",
+   "map": {
+    "A": "baseline",
+    "B": "mh",
+    "C": "upstream"
+   }
+  },
+  "item4_9": {
+   "id": "en-us-chat-natural",
+   "map": {
+    "A": "mh",
+    "B": "baseline",
+    "C": "upstream"
+   }
+  },
+  "item4_10": {
+   "id": "fr-fr-product-ai",
+   "map": {
+    "A": "upstream",
+    "B": "baseline",
+    "C": "mh"
+   }
+  },
+  "item4_11": {
+   "id": "mix-en-es-residue",
+   "map": {
+    "A": "mh",
+    "B": "baseline",
+    "C": "upstream"
+   }
+  }
+ }
+}

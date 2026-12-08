@@ -1,0 +1,34 @@
+{
+ "run": "it4",
+ "prepared": {
+  "mh": "2026-12-07T19:38:24+00:00"
+ },
+ "created": "2026-12-07T19:38:24+00:00",
+ "conditions": {
+  "mh": "This project's skill: multilingual-humanizer/SKILL.md plus the references it asks for."
+ },
+ "executor_model": "grok-4.7",
+ "skill_fingerprint": "a1b623e4b649",
+ "upstream_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+ "items": [
+  "fr-fr-academic-ai",
+  "es-es-product-ai",
+  "es-mx-blog-ai",
+  "de-de-report-ai",
+  "pt-br-social-ai",
+  "voice-en-dashes"
+ ],
+ "batches": {
+  "mh@0": [
+   [
+    "fr-fr-academic-ai",
+    "es-es-product-ai",
+    "es-mx-blog-ai",
+    "de-de-report-ai",
+    "pt-br-social-ai",
+    "voice-en-dashes"
+   ]
+  ]
+ },
+ "notes": "Claim-inventory landing check after it3 dropped evaluations. Executor is Grok 4.7."
+}

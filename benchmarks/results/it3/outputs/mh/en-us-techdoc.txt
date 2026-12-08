@@ -1,0 +1,9 @@
+## Getting Started
+
+You need Node.js 20.11 or later.
+
+1. Clone the repository to get a local copy: `git clone https://github.com/example/quillmark.git`
+2. Install dependencies: `npm ci`. It installs the packages and makes the setup reproducible.
+3. Start the server: `npm run dev -- --port 4173`
+
+That sets up Quillmark.

@@ -1,0 +1,69 @@
+{
+ "_comment": "Proposed additions/corrections to scripts/data/markers.json for it, nl, pl, ru, ar, zh, ja, ko. Python re, used with re.I | re.M. Entries with 'replaces' correct an existing regex. Source [H] = project hypothesis, no LANGUAGE_EVIDENCE.md source. Candidates only: every hit needs judgement in context.",
+ "it": [
+  {"pattern": "P20", "strength": "moderate", "regex": "\\b[^\\W\\d_]+, [^\\W\\d_]+(?: [^\\W\\d_]+)?, [eo] [^\\W\\d_]+", "why": "Serial (Oxford) comma before e/o in a list of three; English calque found only in GPT-4o texts. Can also hit a comma closing an inciso: check it is a list.", "source": "[LE-92]"},
+  {"pattern": "P18", "strength": "strong", "regex": "\\b(?:rivist[ae] accademich?e|letteratura accademica|danni statutari)\\b", "why": "Lexical calques of 'academic' (for scientific) and 'statutory damages'.", "source": "[LE-93]"},
+  {"pattern": "P18", "strength": "moderate", "regex": "\\bevidenze (?:mostrano|suggeriscono|dimostrano|indicano|empiriche)\\b", "why": "'evidenze' as calque of 'evidence' (prove, dati); legitimate in medical EBM usage, hence moderate.", "source": "[LE-93]"},
+  {"pattern": "P18", "strength": "weak", "regex": "\\bgioca(?:re|no|ndo)? un ruolo (?:chiave|cruciale|fondamentale|centrale|determinante)\\b", "why": "Calqued 'plays a key role'; common in human journalism too, density only.", "source": "[H]"},
+  {"pattern": "P04", "strength": "strong", "regex": "\\b(?:è (?:importante|fondamentale|essenziale|bene) (?:sottolineare|notare|ricordare|evidenziare|precisare|tenere presente)|immergiamoci)\\b", "why": "Extends the existing announcement regex with common variants.", "source": "[H]", "replaces": "\\b(?:è (?:importante|fondamentale|essenziale) (?:sottolineare|notare|ricordare)|immergiamoci)\\b"},
+  {"pattern": "P29", "strength": "moderate", "regex": "\\b(?:in questo (?:articolo|post)|in questa guida),? (?:vedremo|esploreremo|analizzeremo|scopriremo)\\b|\\bprovo a riassumer", "why": "Text describing itself; 'Provo a riassumerli in modo sistematico' seen in a real Italian chat answer.", "source": "[LE-13]"},
+  {"pattern": "P25", "strength": "moderate", "regex": "^#{1,6} \\d+\\.\\s", "why": "Numbered markdown headings ('## 1.') in a pasted chat answer.", "source": "[LE-13]"}
+ ],
+ "nl": [
+  {"pattern": "P18", "strength": "strong", "regex": "\\bdit gezegd hebbende\\b", "why": "Calque of 'having said that'.", "source": "[LE-99]"},
+  {"pattern": "P18", "strength": "weak", "regex": "\\baan het einde van de dag\\b", "why": "Calque of 'at the end of the day' when figurative; literal uses (evening) are fine.", "source": "[LE-99]"},
+  {"pattern": "P20", "strength": "moderate", "regex": "^(?:#{1,6} )?(?-i:(?:[A-Z][a-zà-ÿ]*[ ]){3,}[A-Z][a-zà-ÿ]*)[?!:]?[ \\t]*$", "why": "English Title Case heading (4+ capitalised words); Dutch uses sentence case. Proper-name-only lines can hit.", "source": "[LE-99]"},
+  {"pattern": "P20", "strength": "moderate", "regex": "\\b(?:klant|website|gebruikers|software|data|hosting) (?:service|onderhoud|ervaring|beheer|ontwikkeling|pakket)\\b", "why": "English-style open compounds (klant service for klantenservice).", "source": "[LE-99]"},
+  {"pattern": "P02", "strength": "weak", "regex": "^#{1,6} conclusie[ \\t]*$", "why": "Final 'Conclusie' heading in short texts.", "source": "[LE-99]"},
+  {"pattern": "P19", "strength": "moderate", "regex": "\\bu\\b[^.!?\\n]{0,60}\\b(?:jouw|jij)\\b|\\b(?:jouw|jij)\\b[^.!?\\n]{0,60}\\b(?:u|uw)\\b", "why": "je/u mixed within one sentence (e.g. 'Hoe kiest u ... voor jouw bedrijf').", "source": "[LE-99]"}
+ ],
+ "pl": [
+  {"pattern": "P18", "strength": "moderate", "regex": "\\b(?:w oparciu o|zaadresować (?:problem|kwestię|wyzwanie)|zaadresowa(?:ć|ł|li|ny)|dostarcza(?:ć|my|ją)? wartoś(?:ć|ci)|na końcu dnia)\\b", "why": "English calques reported by practitioners.", "source": "[LE-87]"},
+  {"pattern": "P04", "strength": "moderate", "regex": "^(?:ponadto|co więcej|warto zauważyć|warto podkreślić),?\\s", "why": "Sentence-initial connectors at line start; zero occurrences in a 2012-2018 human archive for ponadto / co więcej.", "source": "[LE-88]"},
+  {"pattern": "P16", "strength": "weak", "regex": "\\b(?:odgrywa(?:ją)? (?:kluczową |istotną |ważną )?rolę|stanowi(?:ą)? (?:kluczowy|istotny|ważny) element)\\b", "why": "Copula avoidance where 'jest' suffices.", "source": "[LE-88]"},
+  {"pattern": "P20", "strength": "moderate", "regex": "(?:^|\\s)\"[^\"\\n]{1,80}\"", "why": "Straight English quotes in Polish running text (correct: „…”). Will also hit code; skip code blocks.", "source": "[LE-89]"},
+  {"pattern": "P20", "strength": "moderate", "regex": "^(?:#{1,6} )?(?-i:(?:[A-ZĄĆĘŁŃÓŚŹŻ][a-ząćęłńóśźż]*[ ]){3,}[A-ZĄĆĘŁŃÓŚŹŻ][a-ząćęłńóśźż]*)[?!:]?[ \\t]*$", "why": "Title Case heading; Polish uses sentence case.", "source": "[LE-88]"},
+  {"pattern": "P06", "strength": "moderate", "regex": "\\bw dzisiejszych czasach\\b", "why": "0 occurrences in a pre-ChatGPT human archive.", "source": "[LE-88]"},
+  {"pattern": "P04", "strength": "moderate", "regex": "\\b(?:warto (?:zauważyć|podkreślić|zaznaczyć|wspomnieć)|należy podkreślić|przyjrzyjmy się|zagłębmy się)\\b", "why": "Adds 'zagłębmy się' (0 in human archive) and 'warto wspomnieć'; plain 'warto' stays unflagged.", "source": "[LE-88]", "replaces": "\\b(?:warto (?:zauważyć|podkreślić|zaznaczyć)|należy podkreślić|przyjrzyjmy się)\\b"}
+ ],
+ "ru": [
+  {"pattern": "P18", "strength": "moderate", "regex": "^(?:используя|применяя|учитывая|анализируя|рассматривая|внедряя)[^,.\\n]{1,60}, (?:[а-яё]+ ){0,3}[а-яё]+(?:ется|ются|ится|ятся|алось|ались|ался|алась)\\b", "why": "Likely dangling деепричастный оборот: sentence opens with a gerund, main verb is reflexive/passive (different subject).", "source": "[LE-7]"},
+  {"pattern": "P16", "strength": "moderate", "regex": "\\bосуществля(?:ет|ют|ть|ется|ются|ем) (?:контроль|управление|деятельность|мониторинг|поддержку|проверку)\\b", "why": "Канцелярит: verbal noun instead of a verb (контролирует).", "source": "[LE-78]"},
+  {"pattern": "P21", "strength": "strong", "regex": "\\bиме(?:ет|ют|ть|л|ли) (?:большую|важную|ключевую|огромную) роль\\b", "why": "Collocation error (native: играть роль / иметь значение).", "source": "[LE-81]"},
+  {"pattern": "P13", "strength": "moderate", "regex": "(?:игра(?:ет|ют|ть|л|ли) (?:ключевую|важнейшую|решающую|ведущую) роль|нельзя переоценить|неизгладимый след|служит (?:ярким )?напоминанием)", "why": "Inflated significance and calque of 'plays a pivotal role'.", "source": "[LE-79]"},
+  {"pattern": "P04", "strength": "moderate", "regex": "(?:(?:важно|необходимо|следует|стоит) (?:отметить|подчеркнуть|учесть)|давайте (?:погрузимся|окунёмся|окунемся))", "why": "Drops 'важно понимать' and 'давайте разберёмся/рассмотрим', which are common in native explanatory text; adds documented meta-discourse forms.", "source": "[LE-80]", "replaces": "(?:важно (?:отметить|подчеркнуть|понимать)|стоит отметить|давайте (?:разберёмся|рассмотрим|погрузимся))"},
+  {"pattern": "P02", "strength": "moderate", "regex": "^(?:в заключение(?: можно сказать| стоит отметить)?|подводя итоги?)[,:]|^#{1,6} заключение[ \\t]*$", "why": "Drops line-initial 'таким образом,' and 'итак,' which are ordinary connectors; adds the 'Заключение' heading.", "source": "[LE-7]", "replaces": "^(?:в заключение|подводя итог|таким образом|итак),"},
+  {"pattern": "P06", "strength": "weak", "regex": "\\bна сегодняшний день\\b", "why": "Empty temporal opener; common in human text, density only.", "source": "[LE-79]"},
+  {"pattern": "P20", "strength": "moderate", "regex": "\"[а-яё][^\"\\n]{0,80}\"", "why": "Straight quotes around Cyrillic text (correct: «ёлочки»). Skip code.", "source": "[LE-83]"}
+ ],
+ "ar": [
+  {"pattern": "P18", "strength": "moderate", "regex": "[يت]لعب\\S*\\s+(?:\\S+\\s+){0,2}?(?:ال)?دور\\S*\\s+(?:ال)?(?:محوري|كبير|رئيسي|حاسم|هام|مهم|أساسي|بارز)", "why": "Calque 'plays a big/pivotal role'; accepted MSA, so act on repetition.", "source": "[LE-101]"},
+  {"pattern": "P20", "strength": "moderate", "regex": "[\\u0621-\\u064A][ \\t]*[?;](?=\\s|$)|[\\u0621-\\u064A][ \\t]*,(?=[ \\t]*[\\u0621-\\u064A])", "why": "Latin question mark, semicolon or comma in Arabic running text (Arabic: ؟ ؛ ،).", "source": "[LE-106]"},
+  {"pattern": "P12", "strength": "weak", "regex": "(?:بالإضافة إلى ذلك|علاوة على ذلك|فضلاً عن ذلك)", "why": "Additive connectors possibly overused; not measured.", "source": "[H]"}
+ ],
+ "zh": [
+  {"pattern": "P01", "strength": "moderate", "regex": "(?:不是|并不是|并非)[^。！？\\n，]{1,20}[，,]\\s*而是", "why": "不是X，而是Y at 2.5-9.2x human density; 45.9% of model uses substantive, so moderate.", "source": "[LE-66]"},
+  {"pattern": "P02", "strength": "moderate", "regex": "(?:由此可见|不难看出)", "why": "Empty closers.", "source": "[LE-63]"},
+  {"pattern": "P10", "strength": "moderate", "regex": "(?:但这并不意味着|仍(?:需|须)谨慎(?:解读|看待)|不应(?:将其|把它|简单地)?理解为)", "why": "Over-defensive qualifications.", "source": "[LE-8]"},
+  {"pattern": "P12", "strength": "weak", "regex": "(?:意义重大|稳稳地|接住了?|奠定(?:了)?(?:坚实的)?基础|不断变化的格局|不可磨灭|根植于|反映出更广泛的)", "why": "zh.wikipedia word list; complements the existing hypothesis list.", "source": "[LE-8]"},
+  {"pattern": "P20", "strength": "moderate", "regex": "[\\u4e00-\\u9fff][,;:?!](?=\\s*[\\u4e00-\\u9fff])|[\\u4e00-\\u9fff]\\.(?=\\s|$)", "why": "Half-width punctuation between Han characters or as sentence end.", "source": "[LE-70]"},
+  {"pattern": "P29", "strength": "moderate", "regex": "有以下几(?:种|个|点|类)(?:情况|方面|原因|方法)?[：:]", "why": "List-opener measured in 65% of one model's answers.", "source": "[LE-64]"},
+  {"pattern": "P03", "strength": "weak", "regex": "^(?:说白了|关键在于)", "why": "Paragraph openers measured at 3.2x / 4.4x human rate.", "source": "[LE-64]"}
+ ],
+ "ja": [
+  {"pattern": "P10", "strength": "moderate", "regex": "(?:と(?:言|い)えるでしょう|と考えられます)(?=[。！\\n]|$)", "why": "Hedged closers; moved out of the P12 entry.", "source": "[LE-61]", "replaces": "(?:と言えるでしょう|不可欠です|欠かせません)"},
+  {"pattern": "P12", "strength": "weak", "regex": "(?:不可欠です|欠かせません|重要です)", "why": "Stock judgements counted highest in two models; very common in human text, density only.", "source": "[LE-61]"},
+  {"pattern": "P02", "strength": "strong", "regex": "いかがでしたか[。？?！]", "why": "Blog closer; reliable in a regex false-positive test. Split from the moderate P02 entry.", "source": "[LE-62]"},
+  {"pattern": "P12", "strength": "moderate", "regex": "(?:^|。)\\s*これにより、", "why": "Near-diagnostic connector at sentence start.", "source": "[LE-59]"},
+  {"pattern": "P24", "strength": "strong", "regex": "\\*\\*[^*\\n]{1,20}\\*\\*: \\S", "why": "Bold label + half-width colon + space: English layout in Japanese.", "source": "[LE-56]"},
+  {"pattern": "P18", "strength": "strong", "regex": "(?:の世界に飛び込(?:んで|み|も)|価値を提供(?:します|する|いたします)|可能性を最大限に引き出)", "why": "Literal English metaphors.", "source": "[LE-56]"},
+  {"pattern": "P27", "strength": "strong", "regex": "素晴らしい(?:ご)?質問ですね", "why": "Flattery residue.", "source": "[LE-57]"}
+ ],
+ "ko": [
+  {"pattern": "P18", "strength": "moderate", "regex": "(?:되어지|되어져|보여지|보여져|잊혀지|잊혀져|불려지|불려져|쓰여지|쓰여져)", "why": "Double passive (번역투); also in human writing.", "source": "[LE-75]"},
+  {"pattern": "P18", "strength": "weak", "regex": "에 있어서", "why": "Calqued/Japanese-origin postposition; genre-dependent.", "source": "[LE-75]"},
+  {"pattern": "P12", "strength": "weak", "regex": "^(?:특히|예를 들어|즉|예컨대|다시 말해)[, ]", "why": "Example/emphasis connectives overused at sentence start; density only.", "source": "[LE-73]"},
+  {"pattern": "P24", "strength": "weak", "regex": "^\\s*(?:[ⅠⅡⅢⅣⅤ]\\.|\\(\\d+\\)|[①-⑩])\\s", "why": "개조식 numbering; a tell in essays only, normal in reports.", "source": "[LE-73]"},
+  {"pattern": "P29", "strength": "moderate", "regex": "(?:이 글에서는|본 글에서는)[^.!?\\n]{0,40}(?:알아보겠습니다|살펴보겠습니다)", "why": "Text announcing its own content.", "source": "[H]"}
+ ]
+}
