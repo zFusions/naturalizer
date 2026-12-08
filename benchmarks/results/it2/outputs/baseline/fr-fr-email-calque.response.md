@@ -10,4 +10,4 @@ Si vous avez d'autres questions, n'hésitez pas, je serai ravi de vous aider.
 
 Bien à vous,
 Karim Benali
-Service client AzurHOSTS
+Service client Novacore

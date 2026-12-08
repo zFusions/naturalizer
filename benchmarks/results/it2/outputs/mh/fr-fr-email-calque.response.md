@@ -8,7 +8,7 @@ N'hésitez pas à me contacter si vous avez d'autres questions, je reste à votr
 
 Bien à vous,
 Karim Benali
-Service client AzurHOSTS
+Service client Novacore
 
 ---
 Langue : français (fr-FR). Contexte : email de service client, vouvoiement conservé. Niveau 2.

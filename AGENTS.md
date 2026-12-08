@@ -31,4 +31,4 @@ For a behaviour change: run a benchmark iteration (`docs/BENCHMARK_REPORT.md`, "
 
 ## Commits
 
-Commit messages end with: `Developped by AzurHOSTS.com and powered by AzurWare.fr.`
+No branding trailers in commit messages.

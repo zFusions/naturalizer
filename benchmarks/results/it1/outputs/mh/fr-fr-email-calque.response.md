@@ -8,7 +8,7 @@ Si vous avez d'autres questions, n'hésitez pas à me contacter.
 
 Bien à vous,
 Karim Benali
-Service client AzurHOSTS
+Service client Novacore
 
 ---
 

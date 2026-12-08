@@ -2,7 +2,7 @@
 
 An Agent Skill that edits text so it reads as natural, idiomatic writing by a person, **in the text's own language and regional variety**, while keeping its meaning, its facts and the author's voice.
 
-Built by [AzurHOSTS](https://azurhosts.com). MIT licence.
+MIT licence.
 
 - Diagnoses first, then picks an intervention level from 0 (leave it alone) to 4 (voice-matched rewrite). Already-natural text comes back unchanged.
 - Never invents facts, anecdotes, sources or numbers. A deterministic checker (`scripts/protect.py`) catches lost or added numbers, dates, URLs, code, quotes and citations.
@@ -86,4 +86,4 @@ See `AGENTS.md` for contribution rules and `docs/` for the research behind every
 - Wikipedia editors of [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) and WikiProject AI Cleanup, and the other language editions cited in `docs/LANGUAGE_EVIDENCE.md`.
 - Researchers cited in `docs/SOURCES.md`.
 
-Developed by AzurHOSTS.com, powered by AzurWare.fr.
+

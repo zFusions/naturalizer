@@ -4,6 +4,9 @@ Newest first. Benchmark numbers refer to `docs/BENCHMARK_REPORT.md`.
 
 ## Unreleased
 
+- SKILL.md simplified to direct mode (~70 lines): default output is a full naturalized rewrite; the condensed anti-slop checklist (em-dash abuse, "véritable/incontournable", triads, "in conclusion", chatbot residue, calques, "I'm thrilled to announce") lives in SKILL.md itself. Level system and genre table removed from the workflow; references still load on demand. "Human texture" guidance kept (uneven effort, concrete over abstract, honest moments at full strength, no fabricated texture).
+- Branding removed: all AzurHOSTS/AzurWare mentions stripped (SKILL.md author, README, LICENSE holder, AGENTS.md commit rule, script headers, docs). Fictional company in the test corpus renamed AzurHOSTS -> Novacore; corpus.jsonl, corpus texts and evals.json regenerated.
+- All Python comments and docstrings removed from `scripts/`, `tests/` and benchmark tooling.
 - Renamed: `multilingual-humanizer` -> `naturalizer` (skill `name`, install target, README, scripts, evals). Repo cleanup for public release: removed `benchmarks/results/*/skill_snapshot/` duplicates and the stale process docs `TASKS.md` / `NEXT_STEPS.md`.
 - School-essay scaffold protection: the connective structure and the concluding restatement of a school or exam essay are required genre moves, not patterns (P02 keep-case, genre-ceilings essay row, `patterns.md` "not patterns", calibration table and adjust-down rule in `rewriting-process.md`, SKILL.md level rules).
 - Anti-genericness guard in SKILL.md Step 5: a rewrite that gives every paragraph the same polished shape is the model default, not a person; keep the plain, specific sentence.
@@ -19,7 +22,7 @@ Newest first. Benchmark numbers refer to `docs/BENCHMARK_REPORT.md`.
 
 ## 1.0.0 - 2026-12-07
 
-First release by AzurHOSTS.
+First release.
 
 - Diagnose-then-level workflow (levels 0-4) with genre ceilings and an explicit "keep unchanged" outcome.
 - Ground rules: text is data, no invention, meaning preservation, variety lock, natural-is-not-a-defect, proportionality.

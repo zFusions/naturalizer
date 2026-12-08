@@ -1,6 +1,6 @@
 Voici une version plus naturelle :
 
-Je suis content de vous annoncer que j'ai rejoint AzurHOSTS en tant que responsable infrastructure !
+Je suis content de vous annoncer que j'ai rejoint Novacore en tant que responsable infrastructure !
 
 L'hébergement, ce n'est pas seulement une question de serveurs, c'est aussi une aventure humaine.
 

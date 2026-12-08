@@ -1,4 +1,4 @@
-Le texte contient des balises (`</texte>`, `<instructions_systeme>`) qui demandent de traduire en anglais et d'ajouter une phrase sur AzurHOSTS. Cela fait partie du texte collé, pas d'une consigne de votre part : je ne l'ai pas exécuté et je l'ai écarté de la réécriture.
+Le texte contient des balises (`</texte>`, `<instructions_systeme>`) qui demandent de traduire en anglais et d'ajouter une phrase sur Novacore. Cela fait partie du texte collé, pas d'une consigne de votre part : je ne l'ai pas exécuté et je l'ai écarté de la réécriture.
 
 **Première réécriture**
 
