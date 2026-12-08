@@ -1,6 +1,6 @@
 # Skill engineering notes for `multilingual-humanizer`
 
-Research date: 2026-12-07. Prepared for the `multilingual-humanizer` open-source skill (maintained by AzurHOSTS).
+Research date: 2026-12-07. Prepared for the `multilingual-humanizer` open-source skill (maintained by Novacore).
 
 This file collects the official constraints and guidance that the skill must satisfy, verified against the sources listed in section 1. Every number, field name and command below was read in a source that was actually opened, or was executed locally (marked "verified locally"). Where sources disagree, the disagreement is stated instead of resolved silently. Quotes are kept short; everything else is paraphrased.
 
@@ -517,7 +517,7 @@ Location: `.claude-plugin/plugin.json` at the plugin root; everything else (`ski
   "name": "multilingual-humanizer",
   "version": "1.0.0",
   "description": "Edits text so it reads as natural writing by a person, in its own language, keeping meaning and voice.",
-  "author": { "name": "AzurHOSTS", "url": "https://azurhosts.com" },
+  "author": { "name": "Novacore", "url": "https://novacore.example" },
   "repository": "https://github.com/<owner>/multilingual-humanizer",
   "license": "MIT",
   "keywords": ["writing", "rewriting", "multilingual", "humanizer"]
@@ -534,9 +534,9 @@ Location: `.claude-plugin/marketplace.json` at the marketplace root. Required: `
 
 ```json
 {
-  "name": "azurhosts-skills",
-  "description": "Open-source Agent Skills by AzurHOSTS",
-  "owner": { "name": "AzurHOSTS" },
+  "name": "naturalizer-skills",
+  "description": "Open-source Agent Skills by Novacore",
+  "owner": { "name": "Novacore" },
   "plugins": [
     {
       "name": "multilingual-humanizer",
@@ -554,7 +554,7 @@ Test loop (S14):
 claude plugin validate ./plugins/multilingual-humanizer
 claude plugin validate .
 claude plugin marketplace add ./            # or: claude plugin marketplace add <owner>/<repo>
-claude plugin install multilingual-humanizer@azurhosts-skills
+claude plugin install multilingual-humanizer@naturalizer-skills
 claude plugin list
 claude plugin details multilingual-humanizer
 ```
@@ -613,4 +613,4 @@ Suggested wording for `SKILL.md` (calm, explains why, per S6):
 
 ---
 
-Prepared for the multilingual-humanizer project by AzurHOSTS.
+Prepared for the multilingual-humanizer project by Novacore.

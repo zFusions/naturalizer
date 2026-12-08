@@ -1,7 +1,3 @@
-"""Unit tests for the deterministic helper scripts.
-
-Run: python -X utf8 -m unittest discover -s tests -v
-"""
 
 import json
 import subprocess
@@ -13,9 +9,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
-import analyze  # noqa: E402
-import protect  # noqa: E402
-
+import analyze
+import protect
 
 class ProtectTests(unittest.TestCase):
     def test_locale_number_formats_are_equivalent(self):
@@ -62,7 +57,6 @@ class ProtectTests(unittest.TestCase):
             bad = subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "scripts/protect.py"), "--source", str(a), "--candidate", str(b)], capture_output=True)
             self.assertEqual(bad.returncode, 1)
 
-
 class AnalyzeTests(unittest.TestCase):
     def test_language_guess(self):
         cases = {
@@ -101,7 +95,6 @@ class AnalyzeTests(unittest.TestCase):
         r = analyze.analyze("Bonjour! Comment allez-vous?", "fr-FR")
         self.assertTrue(r["typography"]["issues"])
 
-
 class PackageTests(unittest.TestCase):
     def test_validate_passes(self):
         res = subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "scripts/validate.py"), str(ROOT)], capture_output=True, text=True, encoding="utf-8")
@@ -126,7 +119,6 @@ class PackageTests(unittest.TestCase):
             src = (ROOT / "scripts" / name).read_text(encoding="utf-8")
             for bad in ("urllib", "requests", "socket", "http.client"):
                 self.assertNotIn(f"import {bad}", src, name)
-
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,15 +1,3 @@
-#!/usr/bin/env python3
-"""Render benchmark results as Markdown (and a JSON summary).
-
-Reads benchmarks/results/<run>/checks.json and (if present) scores.json,
-then writes benchmarks/reports/<run>.md and benchmarks/reports/<run>.summary.json.
-
-Usage:
-  python scripts/report.py --run it1
-  python scripts/report.py --run it2 --compare it1   # adds a delta table for shared conditions
-
-Standard library only. Part of the Naturalizer skill (AzurHOSTS). MIT licence.
-"""
 
 from __future__ import annotations
 
@@ -24,15 +12,12 @@ RESULTS = ROOT / "benchmarks" / "results"
 REPORTS = ROOT / "benchmarks" / "reports"
 DIMS = ["naturalness", "meaning_fidelity", "idiomaticity", "register_fit", "voice_preservation", "regional_correctness", "proportionality"]
 
-
 def mean(xs):
     xs = [x for x in xs if x is not None]
     return round(statistics.mean(xs), 2) if xs else None
 
-
 def pct(n, d):
     return f"{n}/{d} ({100 * n / d:.0f}%)" if d else "n/a"
-
 
 def summarize(run: str) -> dict:
     rdir = RESULTS / run
@@ -94,7 +79,6 @@ def summarize(run: str) -> dict:
             c["judge_by_language"] = {k: mean(v) for k, v in sorted(by_lang.items())}
         out["conditions"][cond] = c
     return out
-
 
 def render(summary: dict, previous: dict | None) -> str:
     conds = list(summary["conditions"])
@@ -164,9 +148,8 @@ def render(summary: dict, previous: dict | None) -> str:
         L.append("")
     return "\n".join(L)
 
-
 def main(argv=None) -> int:
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap = argparse.ArgumentParser(description="Naturalizer helper", formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--run", required=True)
     ap.add_argument("--compare")
     args = ap.parse_args(argv)
@@ -177,7 +160,6 @@ def main(argv=None) -> int:
     (REPORTS / f"{args.run}.md").write_text(render(s, prev), encoding="utf-8")
     print(f"wrote benchmarks/reports/{args.run}.md")
     return 0
-
 
 if __name__ == "__main__":
     sys.exit(main())

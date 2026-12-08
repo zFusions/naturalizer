@@ -1,20 +1,3 @@
-#!/usr/bin/env python3
-"""Install the runtime files of the Naturalizer skill.
-
-Copies only what an agent needs at run time (SKILL.md, LICENSE, references/,
-and the runtime helper scripts) into <target>/naturalizer/.
-Research documents, the benchmark corpus and results stay in the repository.
-
-Usage:
-  python scripts/install.py                      # -> ~/.claude/skills (personal, Claude Code)
-  python scripts/install.py --target .claude/skills   # project-level skills folder
-  python scripts/install.py --target ~/.agents/skills # other Agent Skills clients
-  python scripts/install.py --dry-run
-
-Refuses to overwrite an existing folder unless --force is given; with --force
-the previous copy is moved to <name>.bak-<timestamp> first (nothing is deleted).
-Part of the Naturalizer skill (AzurHOSTS). MIT licence.
-"""
 
 from __future__ import annotations
 
@@ -27,7 +10,6 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 NAME = "naturalizer"
 RUNTIME = ["SKILL.md", "LICENSE", "references", "scripts/protect.py", "scripts/analyze.py", "scripts/validate.py", "scripts/data"]
-
 
 def copy_runtime(dest: Path) -> list[str]:
     copied = []
@@ -42,9 +24,8 @@ def copy_runtime(dest: Path) -> list[str]:
         copied.append(rel)
     return copied
 
-
 def main(argv=None) -> int:
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap = argparse.ArgumentParser(description="Naturalizer helper", formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--target", default=str(Path.home() / ".claude" / "skills"))
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
@@ -69,7 +50,6 @@ def main(argv=None) -> int:
         print("  copied", rel)
     print("Done. Restart your agent or start a new session so it discovers the skill.")
     return 0
-
 
 if __name__ == "__main__":
     sys.exit(main())

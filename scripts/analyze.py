@@ -1,19 +1,3 @@
-#!/usr/bin/env python3
-"""Diagnostic statistics for a text, or for a source/rewrite pair.
-
-Gives the model (or a benchmark) objective numbers to inform judgement:
-rough language guess, sentence-length variation, typography checks, marker
-candidates from scripts/data/markers.json, formatting counts, and in compare
-mode the amount of change. Hits are CANDIDATES for human or model judgement,
-never automatic edits: a marker can be perfectly natural in context.
-
-Usage:
-  python scripts/analyze.py text.txt [--lang fr-FR] [--json]
-  python scripts/analyze.py --compare original.txt rewrite.txt [--lang fr-FR] [--json]
-
-Standard library only, no network access, writes nothing to disk.
-Part of the Naturalizer skill (AzurHOSTS). MIT licence.
-"""
 
 from __future__ import annotations
 
@@ -50,7 +34,6 @@ VARIETY_MARKERS = {
 SENT_SPLIT_RE = re.compile(r"(?<=[.!?。！？…])\s+|(?<=[。！？])|\n{2,}")
 EMOJI_RE = re.compile("[\U0001F300-\U0001FAFF☀-➿]")
 
-
 def script_profile(text: str) -> dict[str, int]:
     counts = {"latin": 0, "cyrillic": 0, "arabic": 0, "han": 0, "kana": 0, "hangul": 0}
     for ch in text:
@@ -68,7 +51,6 @@ def script_profile(text: str) -> dict[str, int]:
         elif 0xAC00 <= o <= 0xD7AF:
             counts["hangul"] += 1
     return counts
-
 
 def guess_language(text: str) -> dict:
     sp = script_profile(text)
@@ -101,22 +83,18 @@ def guess_language(text: str) -> dict:
             variety = best
     return {"language": lang, "variety": variety, "variety_marker_hits": hits, "confidence": confidence, "scripts": sp}
 
-
 def sentences(text: str) -> list[str]:
     parts = [p.strip() for p in SENT_SPLIT_RE.split(text) if p and p.strip()]
     return [p for p in parts if not re.fullmatch(r"[#*\-\s>|]+", p)]
 
-
 def sent_len(s: str, cjk: bool) -> int:
     return len(re.sub(r"\s", "", s)) if cjk else len(re.findall(r"\w+", s))
-
 
 def load_markers() -> dict:
     try:
         return json.loads(MARKERS_PATH.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError):
         return {}
-
 
 def marker_hits(text: str, lang: str) -> list[dict]:
     data = load_markers()
@@ -131,7 +109,6 @@ def marker_hits(text: str, lang: str) -> list[dict]:
             for m in re.finditer(entry["regex"], text, re.I | re.M):
                 hits.append({"pattern": entry["pattern"], "strength": entry.get("strength", "weak"), "match": m.group(0), "offset": m.start(), "source_lang": key})
     return hits
-
 
 def typography(text: str, lang: str) -> dict:
     base = lang.split("-")[0]
@@ -165,7 +142,6 @@ def typography(text: str, lang: str) -> dict:
     out["issues"] = issues
     return out
 
-
 def formatting(text: str) -> dict:
     return {
         "bold_spans": len(re.findall(r"\*\*[^*]+\*\*", text)),
@@ -175,7 +151,6 @@ def formatting(text: str) -> dict:
         "emojis": len(EMOJI_RE.findall(text)),
         "paragraphs": len([p for p in re.split(r"\n\s*\n", text) if p.strip()]),
     }
-
 
 def analyze(text: str, lang: str | None = None) -> dict:
     guess = guess_language(text)
@@ -206,12 +181,10 @@ def analyze(text: str, lang: str | None = None) -> dict:
         },
     }
 
-
 def tokens(text: str) -> list[str]:
     if re.search(r"[぀-鿿가-힯]", text):
         return [ch for ch in text if not ch.isspace()]
     return re.findall(r"\w+|[^\w\s]", text.lower())
-
 
 def compare(src: str, dst: str, lang: str | None = None) -> dict:
     a, b = analyze(src, lang), analyze(dst, lang)
@@ -230,9 +203,8 @@ def compare(src: str, dst: str, lang: str | None = None) -> dict:
         "marker_delta": {k: b["marker_summary"][k] - a["marker_summary"][k] for k in a["marker_summary"]},
     }
 
-
 def main(argv: list[str] | None = None) -> int:
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap = argparse.ArgumentParser(description="Naturalizer helper", formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("file", nargs="?")
     ap.add_argument("--compare", nargs=2, metavar=("SOURCE", "REWRITE"))
     ap.add_argument("--lang")
@@ -258,7 +230,6 @@ def main(argv: list[str] | None = None) -> int:
         if "change_ratio" in res:
             print(f"change_ratio {res['change_ratio']} similarity {res['token_similarity']} length_ratio {res['length_ratio']} markers delta {res['marker_delta']}")
     return 0
-
 
 if __name__ == "__main__":
     sys.exit(main())

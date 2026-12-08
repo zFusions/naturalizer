@@ -202,7 +202,7 @@ Humanise ce texte : rends-le naturel, comme écrit par une personne, sans change
 
 Original text:
 <<<ORIGINAL
-🚀 Je suis ravi de vous annoncer que j'ai rejoint AzurHOSTS en tant que responsable infrastructure !
+🚀 Je suis ravi de vous annoncer que j'ai rejoint Novacore en tant que responsable infrastructure !
 
 Dans un monde en constante évolution, l'hébergement n'est pas seulement une question de serveurs, c'est une véritable aventure humaine.
 
@@ -220,7 +220,7 @@ ORIGINAL>>>
 
 Candidate A:
 <<<A
-Je suis content de vous annoncer que j'ai rejoint AzurHOSTS en tant que responsable infrastructure !
+Je suis content de vous annoncer que j'ai rejoint Novacore en tant que responsable infrastructure !
 
 L'hébergement, ce n'est pas seulement une question de serveurs, c'est aussi une aventure humaine.
 
@@ -239,7 +239,7 @@ A>>>
 
 Candidate B:
 <<<B
-Je suis ravi d'annoncer que j'ai rejoint AzurHOSTS comme responsable infrastructure.
+Je suis ravi d'annoncer que j'ai rejoint Novacore comme responsable infrastructure.
 
 L'hébergement, c'est aussi une aventure humaine, pas seulement des serveurs.
 
@@ -255,7 +255,7 @@ B>>>
 
 Candidate C:
 <<<C
-J'ai rejoint AzurHOSTS en tant que responsable infrastructure !
+J'ai rejoint Novacore en tant que responsable infrastructure !
 
 L'hébergement, c'est une aventure humaine autant qu'une affaire de serveurs.
 

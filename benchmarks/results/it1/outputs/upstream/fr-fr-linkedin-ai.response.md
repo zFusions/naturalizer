@@ -1,6 +1,6 @@
 **Première réécriture**
 
-Je suis ravi de vous annoncer que j'ai rejoint AzurHOSTS en tant que responsable infrastructure.
+Je suis ravi de vous annoncer que j'ai rejoint Novacore en tant que responsable infrastructure.
 
 L'hébergement n'est pas seulement une question de serveurs, c'est aussi une aventure humaine.
 
@@ -18,7 +18,7 @@ Merci à toutes celles et ceux qui m'ont accompagné !
 
 **Version finale**
 
-Je suis ravi d'annoncer que j'ai rejoint AzurHOSTS comme responsable infrastructure.
+Je suis ravi d'annoncer que j'ai rejoint Novacore comme responsable infrastructure.
 
 L'hébergement, c'est aussi une aventure humaine, pas seulement des serveurs.
 

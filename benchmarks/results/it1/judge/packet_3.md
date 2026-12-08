@@ -39,7 +39,7 @@ N'hésitez pas si vous avez d'autres questions, je serais ravi de vous aider !
 
 Bien à vous,
 Karim Benali
-Service client AzurHOSTS
+Service client Novacore
 ORIGINAL>>>
 
 Candidate A:
@@ -54,7 +54,7 @@ Si vous avez d'autres questions, n'hésitez pas à me contacter.
 
 Bien à vous,
 Karim Benali
-Service client AzurHOSTS
+Service client Novacore
 
 A>>>
 
@@ -70,7 +70,7 @@ N'hésitez pas à me contacter si vous avez d'autres questions.
 
 Bien à vous,
 Karim Benali
-Service client AzurHOSTS
+Service client Novacore
 
 B>>>
 
@@ -86,7 +86,7 @@ Si vous avez d'autres questions, n'hésitez pas, je serai ravi de vous aider.
 
 Bien à vous,
 Karim Benali
-Service client AzurHOSTS
+Service client Novacore
 
 C>>>
 

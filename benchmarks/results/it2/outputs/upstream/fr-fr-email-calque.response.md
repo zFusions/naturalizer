@@ -29,6 +29,6 @@ N'hésitez pas à me contacter si vous avez d'autres questions.
 
 Bien à vous,
 Karim Benali
-Service client AzurHOSTS
+Service client Novacore
 
 Montant, date, délai, nom et service sont inchangés.

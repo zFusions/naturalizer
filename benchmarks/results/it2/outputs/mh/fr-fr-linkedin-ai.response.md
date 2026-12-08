@@ -1,4 +1,4 @@
-🚀 Je suis ravi de vous annoncer que j'ai rejoint AzurHOSTS en tant que responsable infrastructure !
+🚀 Je suis ravi de vous annoncer que j'ai rejoint Novacore en tant que responsable infrastructure !
 
 L'hébergement, ce n'est pas que des serveurs, c'est aussi une aventure humaine.
 
@@ -17,4 +17,4 @@ Langue : français (fr-FR, confiance élevée). Contexte : post LinkedIn. Niveau
 - Les trois ✅ en liste sont devenus une phrase. Les trois valeurs sont les vôtres et restent.
 - « Tournant décisif » est devenu « vrai tournant ».
 - Gardés : l'annonce, la joie d'annoncer, le poste, OVHcloud, les 6 ans, les remerciements, les hashtags et vos deux emojis 🚀 et 🙏.
-- Aucun détail ajouté. Un fait précis (ce que vous avez fait chez OVHcloud, un premier chantier chez AzurHOSTS) rendrait le post plus personnel.
+- Aucun détail ajouté. Un fait précis (ce que vous avez fait chez OVHcloud, un premier chantier chez Novacore) rendrait le post plus personnel.

@@ -103,7 +103,7 @@ Humanise ce texte : rends-le naturel, comme écrit par une personne, sans change
 Text provided by the user:
 
 <<<TEXT
-🚀 Je suis ravi de vous annoncer que j'ai rejoint AzurHOSTS en tant que responsable infrastructure !
+🚀 Je suis ravi de vous annoncer que j'ai rejoint Novacore en tant que responsable infrastructure !
 
 Dans un monde en constante évolution, l'hébergement n'est pas seulement une question de serveurs, c'est une véritable aventure humaine.
 
@@ -150,7 +150,7 @@ N'hésitez pas si vous avez d'autres questions, je serais ravi de vous aider !
 
 Bien à vous,
 Karim Benali
-Service client AzurHOSTS
+Service client Novacore
 TEXT>>>
 
 ## Task fr-fr-chat-natural

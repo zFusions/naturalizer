@@ -1,8 +1,3 @@
-"""Score texts on ZeroGPT via Playwright. Dev tool only, not shipped.
-
-Usage: python -X utf8 benchmarks/detector/score.py <dir-with-txt-files> [out.json]
-Writes {filename: {"ai_pct": int, "label": str, "raw": str}} to JSON.
-"""
 import json
 import re
 import sys
@@ -13,7 +8,6 @@ from playwright.sync_api import sync_playwright
 
 URL = "https://www.zerogpt.com"
 
-
 def score_file(pg, path: Path) -> dict:
     text = path.read_text(encoding="utf-8")
     pg.goto(URL, timeout=45000)
@@ -21,7 +15,6 @@ def score_file(pg, path: Path) -> dict:
     pg.wait_for_timeout(1500)
     pg.fill("#textArea", text)
     pg.click("button:has-text('Detect Text')")
-    # wait for the result card
     pg.wait_for_selector(".final-result, .percentage-div", timeout=60000)
     pg.wait_for_timeout(3000)
     pct_el = pg.query_selector(".percentage-div")
@@ -37,7 +30,6 @@ def score_file(pg, path: Path) -> dict:
         "pct_raw": pct_raw[:80],
     }
 
-
 def main() -> int:
     src = Path(sys.argv[1])
     out = Path(sys.argv[2]) if len(sys.argv) > 2 else src / "scores.json"
@@ -49,7 +41,7 @@ def main() -> int:
         for f in files:
             try:
                 results[f.name] = score_file(pg, f)
-            except Exception as e:  # keep going, record the failure
+            except Exception as e:
                 results[f.name] = {"error": str(e)[:300]}
             print(f"{f.name}: {results[f.name]}", flush=True)
             time.sleep(2)
@@ -57,7 +49,6 @@ def main() -> int:
     out.write_text(json.dumps(results, indent=1, ensure_ascii=False), encoding="utf-8")
     print("wrote", out)
     return 0
-
 
 if __name__ == "__main__":
     sys.exit(main())

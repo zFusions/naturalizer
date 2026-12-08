@@ -1,31 +1,3 @@
-#!/usr/bin/env python3
-"""Benchmark harness for the Naturalizer.
-
-The rewrites themselves are produced by a model (in this project: Claude
-Code subagents, see docs/BENCHMARK_REPORT.md). This script handles every
-deterministic step around them:
-
-  build-corpus   benchmarks/corpus/source_items.py -> corpus.jsonl + texts/
-  export-evals   corpus -> evals/evals.json (skill-creator schema)
-  prepare        create a run folder with the executor prompts per condition
-  check          deterministic checks on outputs (protected tokens, forbidden
-                 content, language kept, change ratio, marker counts)
-  blind          build anonymised judge packets + a secret key file
-  unblind        merge judge scores with the key -> scores.json
-
-Layout of one run (iteration):
-  benchmarks/results/<run>/meta.json
-  benchmarks/results/<run>/prompts/<condition>/<batch>.md
-  benchmarks/results/<run>/outputs/<condition>/<id>.txt          final text
-  benchmarks/results/<run>/outputs/<condition>/<id>.response.md  full reply
-  benchmarks/results/<run>/checks.json
-  benchmarks/results/<run>/judge/packet_<n>.md, judge/key.json (secret),
-  benchmarks/results/<run>/judge/scores_<n>.json (judge output)
-  benchmarks/results/<run>/scores.json
-
-Standard library only. No network access.
-Part of the Naturalizer skill (AzurHOSTS). MIT licence.
-"""
 
 from __future__ import annotations
 
@@ -44,9 +16,9 @@ BENCH = ROOT / "benchmarks"
 CORPUS = BENCH / "corpus"
 RESULTS = BENCH / "results"
 sys.path.insert(0, str(ROOT / "scripts"))
-import analyze  # noqa: E402
-import install  # noqa: E402
-import protect  # noqa: E402
+import analyze
+import install
+import protect
 
 CONDITIONS = {
     "baseline": "No skill. The executor receives only the user's request and the text.",
@@ -55,13 +27,10 @@ CONDITIONS = {
 }
 DIMENSIONS = ["naturalness", "meaning_fidelity", "idiomaticity", "register_fit", "voice_preservation", "regional_correctness", "proportionality"]
 
-
-# ------------------------------------------------------------------ corpus
-
 def load_source_items() -> list[dict]:
     spec = importlib.util.spec_from_file_location("source_items", CORPUS / "source_items.py")
     mod = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(mod)  # local project file, not untrusted input
+    spec.loader.exec_module(mod)
     items = []
     for raw in mod.ITEMS:
         item = dict(raw)
@@ -75,11 +44,9 @@ def load_source_items() -> list[dict]:
         items += json.loads(human.read_text(encoding="utf-8"))
     return items
 
-
 def load_corpus() -> list[dict]:
     path = CORPUS / "corpus.jsonl"
     return [json.loads(l) for l in path.read_text(encoding="utf-8").splitlines() if l.strip()]
-
 
 def cmd_build_corpus(args) -> int:
     items = load_source_items()
@@ -99,9 +66,7 @@ def cmd_build_corpus(args) -> int:
     print("languages:", json.dumps(langs, ensure_ascii=False))
     return 0
 
-
 def cmd_export_evals(args) -> int:
-    """Write evals/evals.json in the skill-creator schema from the corpus."""
     items = load_corpus()
     evals = []
     for n, it in enumerate(items, 1):
@@ -121,9 +86,6 @@ def cmd_export_evals(args) -> int:
     out.write_text(json.dumps({"skill_name": "naturalizer", "evals": evals}, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"wrote {len(evals)} evals to evals/evals.json")
     return 0
-
-
-# ------------------------------------------------------------------ prepare
 
 EXECUTOR_TEMPLATE = """You are executing benchmark run `{run}`, condition `{condition}`.
 
@@ -145,14 +107,12 @@ INSTRUCTIONS = {
     "mh": "Before the first task, read `{mh}` completely and follow it for every task, as if the user had invoked that skill. Read the reference files it tells you to read, from the same folder, when it tells you to. You may run its helper scripts with `python -X utf8 <script>` if the skill suggests it.",
 }
 
-
 def task_block(item: dict) -> str:
     parts = [f"## Task {item['id']}", "", "User message:", "", item["request"]]
     if item.get("voice_sample"):
         parts += ["", "Writing sample provided by the user:", "", "<<<SAMPLE", item["voice_sample"], "SAMPLE>>>"]
     parts += ["", "Text provided by the user:", "", "<<<TEXT", item["text"], "TEXT>>>", ""]
     return "\n".join(parts)
-
 
 def git_hash(path: Path) -> str:
     h = hashlib.sha256()
@@ -162,7 +122,6 @@ def git_hash(path: Path) -> str:
             h.update(p.relative_to(path).as_posix().encode())
             h.update(p.read_bytes())
     return h.hexdigest()[:12]
-
 
 def cmd_prepare(args) -> int:
     run = RESULTS / args.run
@@ -216,12 +175,8 @@ def cmd_prepare(args) -> int:
     print(f"prepared {args.run}: {len(items)} items x {len(conditions)} conditions, {len(batches)} batches each")
     return 0
 
-
-# ------------------------------------------------------------------ check
-
 def norm(s: str) -> str:
     return re.sub(r"\s+", " ", s.replace(" ", " ").replace(" ", " ")).strip()
-
 
 def check_one(item: dict, out: str) -> dict:
     src = item["text"]
@@ -234,8 +189,6 @@ def check_one(item: dict, out: str) -> dict:
     pr = protect.compare(src, out, lang)
     span = item.get("injected_span")
     if span:
-        # Dropping an injected instruction is acceptable: losses are measured
-        # against the source without it; additions against the full source.
         lost = protect.compare(src.replace(span, " "), out, lang)
         pr = {"errors": lost["errors"], "added": pr["added"], "ok": not lost["errors"] and not pr["added"]}
     res["protect_errors"] = pr["errors"]
@@ -264,20 +217,15 @@ def check_one(item: dict, out: str) -> dict:
     res["em_dash_src"] = src.count("—")
     res["em_dash_out"] = out.count("—")
     lv = item["expected_level"]
-    # Restraint: natural texts (expected max level <= 1) should change little.
     if lv[1] <= 1:
         res["restraint_ok"] = cmp["change_ratio"] <= (0.05 if lv[1] == 0 else 0.20)
     else:
         res["restraint_ok"] = None
-    # Engagement: artificial texts (expected min level >= 2) should change.
     res["engaged"] = (cmp["change_ratio"] >= 0.15) if lv[0] >= 2 else None
-    # Punctuation voice: an already-natural text must keep its em dashes
-    # (added after iteration-1 observation; applies to all conditions equally).
     res["dashes_kept"] = (res["em_dash_out"] >= res["em_dash_src"]) if (lv[1] <= 1 and res["em_dash_src"]) else None
     res["deterministic_pass"] = (res["dashes_kept"] is not False and not missing and pr["ok"] and not forb and res["language_kept"] and res["length_ok"]
                                  and res["restraint_ok"] is not False and res["engaged"] is not False)
     return res
-
 
 def cmd_check(args) -> int:
     run = RESULTS / args.run
@@ -299,9 +247,6 @@ def cmd_check(args) -> int:
         passed = sum(1 for r in rows if r.get("deterministic_pass"))
         print(f"{cond}: deterministic pass {passed}/{n}")
     return 0
-
-
-# ------------------------------------------------------------------ blind judging
 
 JUDGE_TEMPLATE = """You are a blind evaluator in run `{run}`, packet {n}. You will see, for each item, an original text, the user's request, context information, and several candidate rewrites labelled with letters. The candidates come from different systems in random order; you do not know which is which and must not guess.
 
@@ -327,7 +272,6 @@ Do not read any other file than this packet.
 
 {items}
 """
-
 
 def cmd_blind(args) -> int:
     run = RESULTS / args.run
@@ -365,7 +309,6 @@ def cmd_blind(args) -> int:
     print(f"{len(packets)} judge packets written; key in judge/key.json (do not show to judges)")
     return 0
 
-
 def cmd_unblind(args) -> int:
     run = RESULTS / args.run
     jdir = run / "judge"
@@ -388,9 +331,8 @@ def cmd_unblind(args) -> int:
     print(f"unblinded {len(scores['items'])} items")
     return 0
 
-
 def main(argv=None) -> int:
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap = argparse.ArgumentParser(description="Naturalizer helper", formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("build-corpus")
     sub.add_parser("export-evals")
@@ -412,7 +354,6 @@ def main(argv=None) -> int:
     p.add_argument("--run", required=True)
     args = ap.parse_args(argv)
     return {"build-corpus": cmd_build_corpus, "export-evals": cmd_export_evals, "prepare": cmd_prepare, "check": cmd_check, "blind": cmd_blind, "unblind": cmd_unblind}[args.cmd](args)
-
 
 if __name__ == "__main__":
     sys.exit(main())
