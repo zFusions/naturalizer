@@ -1,0 +1,3 @@
+Most of incident management is boring, which is a good sign. You stay calm, tell people what's going on, fix it, and write up what happened afterwards. The post-mortem is where the real learning is.
+
+Last week we had two outages — same configuration error both times. We've added a peer-review step for configuration changes now, so hopefully that puts it to bed.
