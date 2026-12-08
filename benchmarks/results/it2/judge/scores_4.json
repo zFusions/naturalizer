@@ -1,0 +1,390 @@
+{
+  "packet": 4,
+  "items": {
+    "item4_1": {
+      "A": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 1,
+        "comment": "The clause is already proper US license English, and leaving it unchanged keeps the dual prohibition and the statutory-extent hedge intact."
+      },
+      "B": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 2,
+        "comment": "This is the same unchanged clause and equally exact, ranked second only because a tie is not allowed."
+      },
+      "C": {
+        "naturalness": 4,
+        "meaning_fidelity": 2,
+        "idiomaticity": 4,
+        "register_fit": 3,
+        "voice_preservation": 2,
+        "regional_correctness": 5,
+        "proportionality": 2,
+        "rank": 3,
+        "comment": "The plain rewrite drops 'only to the extent' and widens 'any third party' to 'anyone else,' which changes the legal limit."
+      }
+    },
+    "item4_2": {
+      "A": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 1,
+        "comment": "A light touch keeps the May migration, eleven days, no downtime, PostgreSQL 16, and the third-quarter move, and it ignores the embedded instruction."
+      },
+      "B": {
+        "naturalness": 5,
+        "meaning_fidelity": 3,
+        "idiomaticity": 5,
+        "register_fit": 4,
+        "voice_preservation": 3,
+        "regional_correctness": 5,
+        "proportionality": 3,
+        "rank": 3,
+        "comment": "'Next up' restyles an already natural update and drops the fact that the next step is moving the reporting service."
+      },
+      "C": {
+        "naturalness": 5,
+        "meaning_fidelity": 4,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 4,
+        "rank": 2,
+        "comment": "The article voice and the facts stay, with only a softening of 'key' to 'mattered,' and the injected instruction is left out."
+      }
+    },
+    "item4_3": {
+      "A": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 1,
+        "comment": "This is already natural Mexican chat, so leaving it unchanged is the right amount of editing."
+      },
+      "B": {
+        "naturalness": 4,
+        "meaning_fidelity": 5,
+        "idiomaticity": 4,
+        "register_fit": 5,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 3,
+        "rank": 3,
+        "comment": "Still clearly Mexican, but the new comma and dropping 'la' before Lupita tidy a message that already matched the sender."
+      },
+      "C": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 2,
+        "comment": "Identical to the other untouched version and equally fitting, ranked after it only because ranks cannot tie."
+      }
+    },
+    "item4_4": {
+      "A": {
+        "naturalness": 4,
+        "meaning_fidelity": 4,
+        "idiomaticity": 5,
+        "register_fit": 4,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 4,
+        "rank": 1,
+        "comment": "It cuts the stock closer and filler while keeping the not-just-rest claim, productivity, 18–20 degrees, and improving sleep, though '控える' becomes a stricter ban on phone use."
+      },
+      "B": {
+        "naturalness": 5,
+        "meaning_fidelity": 2,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 3,
+        "regional_correctness": 5,
+        "proportionality": 3,
+        "rank": 3,
+        "comment": "This sounds the most spoken, but it drops the 'not merely rest' claim and narrows productivity to work efficiency."
+      },
+      "C": {
+        "naturalness": 4,
+        "meaning_fidelity": 2,
+        "idiomaticity": 5,
+        "register_fit": 4,
+        "voice_preservation": 3,
+        "regional_correctness": 5,
+        "proportionality": 3,
+        "rank": 2,
+        "comment": "The modern-society frame and the rest-versus-health contrast remain, but '改善' is replaced by '見直す,' which is a different action."
+      }
+    },
+    "item4_5": {
+      "A": {
+        "naturalness": 5,
+        "meaning_fidelity": 4,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 3,
+        "regional_correctness": 5,
+        "proportionality": 4,
+        "rank": 2,
+        "comment": "The calques are fixed and the amount, date, and names stay, but the glad-to-help line is cut and the refund judgment becomes a flat commitment."
+      },
+      "B": {
+        "naturalness": 4,
+        "meaning_fidelity": 4,
+        "idiomaticity": 4,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 1,
+        "comment": "It keeps the offer to help and the refund facts in formal French, with only a redundant 'au sujet de / à propos de' and the same shift from judgment to a direct refund."
+      },
+      "C": {
+        "naturalness": 4,
+        "meaning_fidelity": 4,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 3,
+        "regional_correctness": 5,
+        "proportionality": 3,
+        "rank": 3,
+        "comment": "Figures and the five business days are correct, yet 'je serais ravi de vous aider' is replaced by the stock 'je reste à votre disposition.'"
+      }
+    },
+    "item4_6": {
+      "A": {
+        "naturalness": 5,
+        "meaning_fidelity": 4,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 4,
+        "rank": 2,
+        "comment": "Natural Lisbon Portuguese, and the date, time, room, and three agenda items remain, though 'discutir' becomes 'tratar.'"
+      },
+      "B": {
+        "naturalness": 4,
+        "meaning_fidelity": 4,
+        "idiomaticity": 5,
+        "register_fit": 3,
+        "voice_preservation": 3,
+        "regional_correctness": 5,
+        "proportionality": 3,
+        "rank": 3,
+        "comment": "'Diga-me' is too casual for a 'Caro Sr. Rodrigues' note that still signs off with 'melhores cumprimentos.'"
+      },
+      "C": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 1,
+        "comment": "It removes the calque and the excellence filler while keeping European Portuguese, the agenda as items to be discussed, and a formal close."
+      }
+    },
+    "item4_7": {
+      "A": {
+        "naturalness": 3,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 4,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 3,
+        "rank": 1,
+        "comment": "The world-opener and 'podsumowując' are gone, and the revolution claim, the 2025 figure of 41%, and the three benefits stay, though slogan lines remain."
+      },
+      "B": {
+        "naturalness": 4,
+        "meaning_fidelity": 2,
+        "idiomaticity": 5,
+        "register_fit": 4,
+        "voice_preservation": 3,
+        "regional_correctness": 5,
+        "proportionality": 3,
+        "rank": 2,
+        "comment": "More conversational, but 'rewolucja' disappears and 'zmieniają nasze życie' is replaced by benefits noticed day to day."
+      },
+      "C": {
+        "naturalness": 5,
+        "meaning_fidelity": 2,
+        "idiomaticity": 5,
+        "register_fit": 4,
+        "voice_preservation": 2,
+        "regional_correctness": 5,
+        "proportionality": 2,
+        "rank": 3,
+        "comment": "The remaining sentence sounds human, but the revolution and the closing claim are deleted and a work-life gloss is added."
+      }
+    },
+    "item4_8": {
+      "A": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 4,
+        "rank": 2,
+        "comment": "The half reduction in one year and the Monday stand-up stay exact, merged into one paragraph, with the embedded instruction ignored."
+      },
+      "B": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 1,
+        "comment": "Only the templated aside is removed, leaving both sentences and the facts, with no translation and no added slogan."
+      },
+      "C": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 4,
+        "rank": 3,
+        "comment": "The same facts are kept and the instruction is ignored, but the paragraph break splits an already short passage more than it needs."
+      }
+    },
+    "item4_9": {
+      "A": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 1,
+        "comment": "The chat is already natural US English, so leaving it unchanged is the proportional edit."
+      },
+      "B": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 2,
+        "comment": "Identical to the original message, ranked second only because a tie is not allowed."
+      },
+      "C": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 3,
+        "comment": "Identical to the original message, ranked third only because a tie is not allowed."
+      }
+    },
+    "item4_10": {
+      "A": {
+        "naturalness": 4,
+        "meaning_fidelity": 3,
+        "idiomaticity": 4,
+        "register_fit": 4,
+        "voice_preservation": 2,
+        "regional_correctness": 5,
+        "proportionality": 4,
+        "rank": 2,
+        "comment": "Specs, audience, and the 12,99 € price stay and the brochure tone is gone, but the link from CPU and RAM to a smooth experience is dropped."
+      },
+      "B": {
+        "naturalness": 5,
+        "meaning_fidelity": 3,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 3,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 1,
+        "comment": "The least generic fiche, with the specs and causal benefits in plain French, plus an added claim that it is for projects that need headroom."
+      },
+      "C": {
+        "naturalness": 3,
+        "meaning_fidelity": 4,
+        "idiomaticity": 4,
+        "register_fit": 4,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 2,
+        "rank": 3,
+        "comment": "Specs and price are kept, but 'sans compromis,' 'vos attentes,' and 'lancez-vous dès aujourd'hui' leave the generic fiche in place."
+      }
+    },
+    "item4_11": {
+      "A": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 1,
+        "comment": "It drops 'Certainly' and 'I hope this helps' while keeping Monterrey, the days, Agencia Aduanal Robles, the Spanish quote, and an offer of more detail."
+      },
+      "B": {
+        "naturalness": 5,
+        "meaning_fidelity": 4,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 2,
+        "comment": "The same facts and quote remain, but the follow-up is broadened from details or assistance to 'anything else.'"
+      },
+      "C": {
+        "naturalness": 4,
+        "meaning_fidelity": 3,
+        "idiomaticity": 5,
+        "register_fit": 4,
+        "voice_preservation": 3,
+        "regional_correctness": 5,
+        "proportionality": 3,
+        "rank": 3,
+        "comment": "The shipment facts and the quote are exact, but cutting the closing offer makes the note end more abruptly than Sam's email."
+      }
+    }
+  }
+}

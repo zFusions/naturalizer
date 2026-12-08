@@ -1,0 +1,3 @@
+Good incident management means staying calm during an outage, telling stakeholders what's happening, and doing a proper post-mortem afterwards.
+
+We had two outages last week - same configuration error both times. From now on, configuration changes get a peer review, so we don't get a repeat.

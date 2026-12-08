@@ -1,0 +1,3 @@
+Incident management comes down to a few habits. When something goes down, stay calm, tell stakeholders what's happening, and run a proper post-mortem afterward.
+
+We had two outages last week — same configuration error both times. So we're adding a peer-review step for config changes, which should keep it from happening again.

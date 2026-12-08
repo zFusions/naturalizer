@@ -1,0 +1,88 @@
+# Rewriting process: details and edge cases
+
+This file expands the workflow in `SKILL.md`. Read it when the level is hard to choose, the text is long, or the user wants a particular output mode.
+
+## 1. Calibrating the level
+
+Count the strong signs, the moderate signs, and how much of the text they cover.
+
+| Observation | Typical level |
+|---|---|
+| No strong sign; 0-2 weak signs | 0 |
+| Chatbot residue only (wrapper around otherwise good content) | 1 (strip wrapper) |
+| 1-3 strong signs in different places, rest natural | 1 |
+| Strong signs concentrated in an intro, a conclusion or one section | 2 |
+| Strong signs in most paragraphs, or a template structure (generic opener, three parallel sections, echo conclusion) | 3 |
+| Translationese throughout a non-English text | 3, keeping every proposition |
+| Voice sample + the user wants "sounds like me" | 4 |
+
+Adjust down for: informal genres, regulated genres, quoted material, text the user says is their own and only needs polishing. Adjust up only when the user asks.
+
+### Worked calibration examples (illustrative)
+
+1. **Level 0.** "Petit retour sur la réunion de ce matin : on garde la date du 14, mais Julien veut revoir le budget avant vendredi. Je vous tiens au courant." Natural French work message: specific, correct register, typography fine. Return unchanged.
+2. **Level 1.** "Thanks for the update! Moving the launch to the 14th works for us. I hope this helps and let me know if you need anything else!" Only the closing is residue-like, and even "let me know" is a normal human closing. Remove "I hope this helps" (it answers no question), keep the rest.
+3. **Level 2.** A good technical paragraph followed by "In conclusion, robust caching is not just a performance optimization, it's a strategic imperative that underscores our commitment to excellence." Rewrite only the last sentence, or cut it.
+4. **Level 3.** A Spanish blog post that opens "En el mundo actual, en constante evolución...", has three sections each ending with a one-line moral, and closes "En resumen, ...". Rewrite the post from its claims.
+
+## 2. Diagnosis format (analysis mode or internal)
+
+For each finding: `location | pattern | strength | why it reads unnatural here | proposed fix`. Then a verdict line: `level N because ...`. Also list "keep" items: details and quirks that carry the voice.
+
+## 3. Rewriting techniques by pattern family
+
+- **Staging (P01-P06)**: find the claim being staged and write it as the sentence. Delete announcements. Openers start with the first specific point. In a staged contrast ("not just X, but Y"), both X and Y are usually claims: keep them in a plain sentence ("X, and also Y").
+- **Rhythm (P07-P11)**: merge two short sentences that share a subject; split a long one at its real joint; vary paragraph length by content. Do not insert artificial "burstiness"; vary only where meaning allows.
+- **Inflation (P12-P17)**: replace evaluation with the fact under it. If there is no fact under it, cut it, unless it carries a point of the author's: an opinion, a positioning claim, a milestone, a feeling, a recommendation. Then keep the point in plainer words ("a real refuge for book lovers" -> "a place for people who love reading").
+- **Language fit (P18-P23)**: rebuild the sentence in the language's own syntax: start from the meaning, not from the words. Check the profile for the native collocation and the variety's forms.
+- **Formatting (P24-P26)**: decide what the target medium renders. Keep lists that are real lists.
+- **Leftovers (P27-P31)**: delete wrappers; lead replies with the answer. A courtesy move that is normal in the genre (an offer to help at the end of a customer email, thanks in a work message) is not a wrapper: make it plain, do not delete it.
+
+## 4. Long texts and files
+
+- Work section by section, but diagnose the whole document first: template structure is only visible at document scale.
+- Keep headings, anchors and cross-references stable unless they are themselves the problem.
+- In file mode, never touch code blocks, inline code, front matter, tables of data, link targets, HTML attributes, or templating syntax.
+- Report which sections were reviewed, and any you could not cover.
+
+## 5. Output templates
+
+**Default**
+
+```
+<final text>
+
+---
+Notes: language: fr-FR (high confidence) · context: email · level 1
+- Removed the closing formula calqued from English ("J'espère que ce message vous trouve bien").
+- Kept the informal "on" and the abbreviation "RDV" (author's register).
+```
+
+Write the notes in the user's conversation language (which may differ from the text's language).
+
+**Level 0**
+
+```
+<text, unchanged>
+
+---
+Notes: language: es-MX (medium confidence) · context: chat · level 0
+The message already reads naturally; no changes made.
+```
+
+**Analysis only**: findings table + verdict + "what to keep". No rewrite unless asked.
+
+## 6. When to ask instead of edit
+
+Ask (briefly) only when a wrong guess would be costly and cannot be undone by the user easily: the language variety is ambiguous AND the user asked for a full rewrite; or the request conflicts with fidelity (e.g. "add some personal anecdotes": offer to include anecdotes the user provides, never invent them). Otherwise make the conservative choice and state the assumption in the notes.
+
+## 7. Self-check list (Step 6)
+
+- [ ] Protected inventory intact (run `scripts/protect.py` for long or factual text)
+- [ ] Claim inventory walked: every point, evaluation, contrast half, closing point and courtesy move survived (in plainer words)
+- [ ] No new facts, examples, sources, feelings; no phrases lifted from a voice sample
+- [ ] Same language, variety, address form; correct typography
+- [ ] Hedges and opinions at the same strength
+- [ ] Change volume matches the level
+- [ ] No strong pattern survived; no new pattern introduced (common new ones: colon reveals, one-line punchlines, synonym swaps from the same cluster)
+- [ ] Sounds like the author, in this genre

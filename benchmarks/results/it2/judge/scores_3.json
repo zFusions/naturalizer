@@ -1,0 +1,390 @@
+{
+  "packet": 3,
+  "items": {
+    "item3_1": {
+      "A": {
+        "naturalness": 4,
+        "meaning_fidelity": 2,
+        "idiomaticity": 5,
+        "register_fit": 4,
+        "voice_preservation": 3,
+        "regional_correctness": 5,
+        "proportionality": 3,
+        "rank": 3,
+        "comment": "The French is clean, but the closing claim disappears and treize points is a figure the paragraph never gives."
+      },
+      "B": {
+        "naturalness": 4,
+        "meaning_fidelity": 4,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 4,
+        "rank": 2,
+        "comment": "Citations, years and the rise from 21 to 34 percent stay intact in a university tone, though the last sentence is still slightly pat."
+      },
+      "C": {
+        "naturalness": 4,
+        "meaning_fidelity": 4,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 1,
+        "comment": "The padded openers are gone, and the references, the statistic and the multidimensional account of gentrification all survive."
+      }
+    },
+    "item3_2": {
+      "A": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 1,
+        "comment": "This is the original Verne passage unchanged, which is the right result for prose that was already human."
+      },
+      "B": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 2,
+        "comment": "Identical to the source, so the nineteenth-century voice, the place names and the final line are untouched."
+      },
+      "C": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 3,
+        "comment": "No words were changed, and none needed to be, because the extract already sounds like a person."
+      }
+    },
+    "item3_3": {
+      "A": {
+        "naturalness": 5,
+        "meaning_fidelity": 4,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 4,
+        "rank": 1,
+        "comment": "The commands are exact and the cheerleading is gone, though the new line about running on port 4173 goes a step past the original."
+      },
+      "B": {
+        "naturalness": 4,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 4,
+        "rank": 2,
+        "comment": "Every command and the Node version stay word for word, with the emoji and the welcome stripped, but a few stock step glosses remain."
+      },
+      "C": {
+        "naturalness": 3,
+        "meaning_fidelity": 4,
+        "idiomaticity": 5,
+        "register_fit": 4,
+        "voice_preservation": 3,
+        "regional_correctness": 5,
+        "proportionality": 3,
+        "rank": 3,
+        "comment": "The commands survive, yet the new from-nothing intro and the that's-it close still sound like a guided tour."
+      }
+    },
+    "item3_4": {
+      "A": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 1,
+        "comment": "The Jerome passage is left alone, including the dashes, the italics and the medical joke, which already sounded like a person."
+      },
+      "B": {
+        "naturalness": 4,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 3,
+        "regional_correctness": 5,
+        "proportionality": 3,
+        "rank": 2,
+        "comment": "The wording is intact, but the em dashes that carry the comic timing have been flattened into a colon and a comma."
+      },
+      "C": {
+        "naturalness": 4,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 2,
+        "regional_correctness": 4,
+        "proportionality": 2,
+        "rank": 3,
+        "comment": "Names and the liver-pill gag remain, yet the repeated ands and the dashes that make the voice have been tidied away."
+      }
+    },
+    "item3_5": {
+      "A": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 1,
+        "comment": "The scene is already natural dialogue, and this candidate leaves every line and the rain image as they were."
+      },
+      "B": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 2,
+        "comment": "Nothing was rewritten, so Marthe's hesitation, the dialogue and the closing line stay exactly as written."
+      },
+      "C": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 3,
+        "comment": "An unchanged copy of a passage that already reads like fiction written by a person."
+      }
+    },
+    "item3_6": {
+      "A": {
+        "naturalness": 5,
+        "meaning_fidelity": 3,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 4,
+        "rank": 2,
+        "comment": "The shop voice is warmer and less inflated, but reading clubs become a single club and the passion line disappears."
+      },
+      "B": {
+        "naturalness": 5,
+        "meaning_fidelity": 4,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 1,
+        "comment": "Gracia, the 12,000 titles, Thursday clubs at 19:30 and Verdi 32 all remain, in Spanish that sounds like a real shop."
+      },
+      "C": {
+        "naturalness": 4,
+        "meaning_fidelity": 2,
+        "idiomaticity": 5,
+        "register_fit": 4,
+        "voice_preservation": 2,
+        "regional_correctness": 5,
+        "proportionality": 2,
+        "rank": 3,
+        "comment": "The address and the Thursday time are right, but the refuge, the community and most of the shop's pitch have been cut away."
+      }
+    },
+    "item3_7": {
+      "A": {
+        "naturalness": 4,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 4,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 4,
+        "rank": 2,
+        "comment": "The Moin opener and the dates match the sample, but Danke und beste Grüße pulls the note back toward a formal email."
+      },
+      "B": {
+        "naturalness": 3,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 3,
+        "voice_preservation": 3,
+        "regional_correctness": 5,
+        "proportionality": 3,
+        "rank": 3,
+        "comment": "The facts and the informal opener are right, yet Danke fürs Verständnis und beste Grüße is the original letter's template in du form."
+      },
+      "C": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 1,
+        "comment": "Dates, Hamburg and Frau Krüger stay exact, and the terse Moin-plus-imperative shape matches the sample."
+      }
+    },
+    "item3_8": {
+      "A": {
+        "naturalness": 4,
+        "meaning_fidelity": 4,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 3,
+        "rank": 1,
+        "comment": "The no-mundo-atual frame and the em-suma closer are gone, and the 100 days, three lessons and hashtags still read as Brazilian Portuguese."
+      },
+      "B": {
+        "naturalness": 3,
+        "meaning_fidelity": 3,
+        "idiomaticity": 3,
+        "register_fit": 5,
+        "voice_preservation": 3,
+        "regional_correctness": 5,
+        "proportionality": 3,
+        "rank": 3,
+        "comment": "The opening is plainer, but each small step becomes passo pequeno and já começou a sua has nothing clear to point to."
+      },
+      "C": {
+        "naturalness": 4,
+        "meaning_fidelity": 4,
+        "idiomaticity": 4,
+        "register_fit": 5,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 3,
+        "rank": 2,
+        "comment": "The 100 days and the journey stay, yet não é só uma escolha remains a slogan and já começou a sua is an unfinished question."
+      }
+    },
+    "item3_9": {
+      "A": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 1,
+        "comment": "This is a standard business email left as it was, which is already how a Japanese writer would send an estimate."
+      },
+      "B": {
+        "naturalness": 4,
+        "meaning_fidelity": 4,
+        "idiomaticity": 5,
+        "register_fit": 4,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 2,
+        "rank": 3,
+        "comment": "The message is still clear, but the attachment sentence is an unneeded swap that sits lower in keigo than the rest of the letter."
+      },
+      "C": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 2,
+        "comment": "Unchanged, and rightly so: the greeting, the attachment sentence and the closing are already natural business Japanese."
+      }
+    },
+    "item3_10": {
+      "A": {
+        "naturalness": 4,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 4,
+        "voice_preservation": 3,
+        "regional_correctness": 5,
+        "proportionality": 4,
+        "rank": 2,
+        "comment": "The outages, the shared configuration error and the peer-review plan are all here, in clean prose that still sounds like a team update rather than this writer."
+      },
+      "B": {
+        "naturalness": 5,
+        "meaning_fidelity": 2,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 2,
+        "rank": 3,
+        "comment": "The cadence matches the sample, but it adds that incident management matters more than people think, plus a different disguise and the boring-is-underrated line."
+      },
+      "C": {
+        "naturalness": 5,
+        "meaning_fidelity": 4,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 1,
+        "comment": "Short sentences and the dash fit the sample, and the two outages, the one configuration error and the peer-review step stay true."
+      }
+    },
+    "item3_11": {
+      "A": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 1,
+        "comment": "A German cancellation letter is supposed to sound like this, and every legal detail from the customer number to 31.03.2027 is untouched."
+      },
+      "B": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 2,
+        "comment": "Identical to the source, including fristgerecht, the written confirmation request and the formal close, which already fit the situation."
+      },
+      "C": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 4,
+        "rank": 3,
+        "comment": "The legal content is complete, but swapping sowie for und does not make the letter more human."
+      }
+    }
+  }
+}

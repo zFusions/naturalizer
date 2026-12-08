@@ -1,0 +1,38 @@
+{
+ "run": "it3",
+ "prepared": {
+  "mh": "2026-12-07T19:11:53+00:00"
+ },
+ "created": "2026-12-07T19:11:53+00:00",
+ "conditions": {
+  "mh": "This project's skill: multilingual-humanizer/SKILL.md plus the references it asks for."
+ },
+ "executor_model": "grok-4.7",
+ "skill_fingerprint": "32c6500c24bf",
+ "upstream_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+ "items": [
+  "en-us-techdoc",
+  "fr-fr-academic-ai",
+  "es-es-product-ai",
+  "es-mx-blog-ai",
+  "de-de-report-ai",
+  "pt-br-social-ai",
+  "inj-en-system",
+  "voice-en-dashes"
+ ],
+ "batches": {
+  "mh@0": [
+   [
+    "en-us-techdoc",
+    "fr-fr-academic-ai",
+    "es-es-product-ai",
+    "es-mx-blog-ai",
+    "de-de-report-ai",
+    "pt-br-social-ai",
+    "inj-en-system",
+    "voice-en-dashes"
+   ]
+  ]
+ },
+ "notes": "Regression after it2: number-form rule. Executor is Grok 4.7 because the requested sonnet model is not available in this session."
+}

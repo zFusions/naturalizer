@@ -1,0 +1,7992 @@
+{
+ "meta": {
+  "generated": "2026-12-07",
+  "repo": "blader/humanizer",
+  "upstream_head": "a32f244 (main, local clone)",
+  "repo_stars_at_fetch": 77886,
+  "repo_forks_at_fetch": 6148,
+  "commands": [
+   "gh issue list -R blader/humanizer --state all --limit 500 --json number,title,state,labels,createdAt,closedAt,author,comments,body",
+   "gh pr list -R blader/humanizer --state all --limit 500 --json number,title,state,mergedAt,closedAt,createdAt,author,additions,deletions,files,body",
+   "gh api repos/blader/humanizer/issues/N/comments, pulls/N/comments, pulls/N/reviews (about 150 selected items)",
+   "gh api repos/blader/humanizer/forks?sort=stargazers (paginated)",
+   "gh api repos/blader/humanizer/compare/main...OWNER:BRANCH",
+   "gh search repos <queries listed in COMMUNITY_FEEDBACK.md>"
+  ],
+  "note": "primary_theme is a manual single label; themes is an automatic keyword multi-label and is approximate. assessment and reached_main exist only for in-depth items. Bodies and comments are omitted; see URLs."
+ },
+ "stats": {
+  "issues": {
+   "total": 127,
+   "open": 6,
+   "closed": 121
+  },
+  "prs": {
+   "total": 223,
+   "merged": 56,
+   "closed_unmerged": 154,
+   "open": 13,
+   "merged_by_maintainer": 19,
+   "merged_from_community": 37
+  },
+  "unique_issue_authors": 109,
+  "unique_pr_authors": 152,
+  "primary_theme_counts": {
+   "issue:detector_evasion": 11,
+   "issue:install_compat": 27,
+   "issue:spam_offtopic": 37,
+   "issue:architecture_scope": 6,
+   "issue:register_domain": 2,
+   "issue:docs_maintenance": 3,
+   "issue:pattern_catalog": 15,
+   "issue:fact_preservation": 5,
+   "issue:language": 9,
+   "issue:over_editing_adaptive": 5,
+   "issue:evaluation_tooling": 3,
+   "issue:safety_robustness": 4,
+   "pr:voice": 11,
+   "pr:pattern_catalog": 58,
+   "pr:docs_maintenance": 25,
+   "pr:language": 18,
+   "pr:architecture_scope": 17,
+   "pr:install_compat": 34,
+   "pr:evaluation_tooling": 9,
+   "pr:fact_preservation": 9,
+   "pr:spam_offtopic": 14,
+   "pr:over_editing_adaptive": 8,
+   "pr:register_domain": 7,
+   "pr:safety_robustness": 12,
+   "pr:detector_evasion": 1
+  }
+ },
+ "items": [
+  {
+   "kind": "issue",
+   "number": 2,
+   "url": "https://github.com/blader/humanizer/issues/2",
+   "title": "Makes regular non-ai generated text flagged as ai on GPTZERO",
+   "state": "closed",
+   "author": "Doctordefector",
+   "created": "2026-01-19",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 3,
+   "themes": [
+    "evaluation"
+   ],
+   "primary_theme": "detector_evasion",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "partial (README non-goal)"
+  },
+  {
+   "kind": "issue",
+   "number": 7,
+   "url": "https://github.com/blader/humanizer/issues/7",
+   "title": "Add license / Copyright information",
+   "state": "closed",
+   "author": "AlexandraDorey",
+   "created": "2026-01-22",
+   "closed": "2026-03-20",
+   "labels": [],
+   "n_comments": 3,
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "issue",
+   "number": 8,
+   "url": "https://github.com/blader/humanizer/issues/8",
+   "title": "Cannot upload to Claude Web Add a Skill - Incorrect Format",
+   "state": "closed",
+   "author": "samuelzamvil",
+   "created": "2026-01-22",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 6,
+   "themes": [
+    "prompt_injection_safety",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "issue",
+   "number": 10,
+   "url": "https://github.com/blader/humanizer/issues/10",
+   "title": "Add explanations on how to integrate it in other agent frameworks.",
+   "state": "closed",
+   "author": "speedyk-005",
+   "created": "2026-01-26",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 3,
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "issue",
+   "number": 12,
+   "url": "https://github.com/blader/humanizer/issues/12",
+   "title": "[Discussion] Solved the headache of managing skills across different AI frameworks",
+   "state": "closed",
+   "author": "royan",
+   "created": "2026-01-27",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 13,
+   "url": "https://github.com/blader/humanizer/issues/13",
+   "title": "how to install on Android?",
+   "state": "closed",
+   "author": "black1linkin",
+   "created": "2026-01-27",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "issue",
+   "number": 18,
+   "url": "https://github.com/blader/humanizer/issues/18",
+   "title": "feat: modular skill fragments and humanizer-pro variant",
+   "state": "closed",
+   "author": "edithatogo",
+   "created": "2026-01-31",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "register_academic_technical",
+    "new_pattern"
+   ],
+   "primary_theme": "architecture_scope"
+  },
+  {
+   "kind": "issue",
+   "number": 19,
+   "url": "https://github.com/blader/humanizer/issues/19",
+   "title": "docs: migrate WARP.md to Agents.md standard",
+   "state": "closed",
+   "author": "edithatogo",
+   "created": "2026-01-31",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 2,
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "issue",
+   "number": 21,
+   "url": "https://github.com/blader/humanizer/issues/21",
+   "title": "feat: cross-platform build system migration (Node.js)",
+   "state": "closed",
+   "author": "edithatogo",
+   "created": "2026-01-31",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "issue",
+   "number": 22,
+   "url": "https://github.com/blader/humanizer/issues/22",
+   "title": "SOTA Prompting Improvements for Humanizer Skill",
+   "state": "closed",
+   "author": "edithatogo",
+   "created": "2026-01-31",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "architecture_scope"
+  },
+  {
+   "kind": "issue",
+   "number": 23,
+   "url": "https://github.com/blader/humanizer/issues/23",
+   "title": "feat: automated testing suite for fragments and adapters",
+   "state": "closed",
+   "author": "edithatogo",
+   "created": "2026-01-31",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "new_pattern"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "issue",
+   "number": 24,
+   "url": "https://github.com/blader/humanizer/issues/24",
+   "title": "docs: update signs of AI writing with academic and technical research",
+   "state": "closed",
+   "author": "edithatogo",
+   "created": "2026-01-31",
+   "closed": "2026-01-31",
+   "labels": [],
+   "n_comments": 0,
+   "themes": [
+    "register_academic_technical",
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "register_domain"
+  },
+  {
+   "kind": "issue",
+   "number": 25,
+   "url": "https://github.com/blader/humanizer/issues/25",
+   "title": "Submit Humanizer to awesome-agent-skills and add skillshare/aix compatibility",
+   "state": "closed",
+   "author": "edithatogo",
+   "created": "2026-01-31",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "new_pattern"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "issue",
+   "number": 27,
+   "url": "https://github.com/blader/humanizer/issues/27",
+   "title": "docs: implement signs of AI writing research matrix",
+   "state": "closed",
+   "author": "edithatogo",
+   "created": "2026-01-31",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "register_academic_technical",
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "architecture_scope"
+  },
+  {
+   "kind": "issue",
+   "number": 29,
+   "url": "https://github.com/blader/humanizer/issues/29",
+   "title": "Feature: SOTA Tiered Architecture for AI Detection Skill",
+   "state": "closed",
+   "author": "edithatogo",
+   "created": "2026-01-31",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "register_academic_technical",
+    "evaluation"
+   ],
+   "primary_theme": "architecture_scope"
+  },
+  {
+   "kind": "issue",
+   "number": 31,
+   "url": "https://github.com/blader/humanizer/issues/31",
+   "title": "Skill Expansion: SOTA Tiered Architecture, Governance & Portability",
+   "state": "closed",
+   "author": "edithatogo",
+   "created": "2026-01-31",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "register_academic_technical",
+    "new_pattern"
+   ],
+   "primary_theme": "architecture_scope"
+  },
+  {
+   "kind": "issue",
+   "number": 32,
+   "url": "https://github.com/blader/humanizer/issues/32",
+   "title": "Add SkillCheck validation badge",
+   "state": "closed",
+   "author": "olgasafonova",
+   "created": "2026-02-01",
+   "closed": "2026-02-24",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "issue",
+   "number": 34,
+   "url": "https://github.com/blader/humanizer/issues/34",
+   "title": "Codex support",
+   "state": "closed",
+   "author": "0xCUB3",
+   "created": "2026-02-06",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 2,
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "issue",
+   "number": 35,
+   "url": "https://github.com/blader/humanizer/issues/35",
+   "title": "Remove obvious signs of AI generated SKILL.md",
+   "state": "closed",
+   "author": "davidsneighbour",
+   "created": "2026-02-11",
+   "closed": "2026-03-20",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "docs_maintenance"
+  },
+  {
+   "kind": "issue",
+   "number": 37,
+   "url": "https://github.com/blader/humanizer/issues/37",
+   "title": "Skill content leaks into shell on load, creating junk files",
+   "state": "closed",
+   "author": "marwann",
+   "created": "2026-02-20",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 2,
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "n/a"
+  },
+  {
+   "kind": "issue",
+   "number": 40,
+   "url": "https://github.com/blader/humanizer/issues/40",
+   "title": "gemini-humanizer-v3",
+   "state": "closed",
+   "author": "gpcr",
+   "created": "2026-02-22",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "voice",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "architecture_scope"
+  },
+  {
+   "kind": "issue",
+   "number": 41,
+   "url": "https://github.com/blader/humanizer/issues/41",
+   "title": "unexpected key in SKILL.md frontmatter",
+   "state": "closed",
+   "author": "bencium",
+   "created": "2026-02-22",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 2,
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "yes (metadata.version)"
+  },
+  {
+   "kind": "issue",
+   "number": 42,
+   "url": "https://github.com/blader/humanizer/issues/42",
+   "title": "Suggestion:  Add over hyphenation of common word pairs to Style Patterns",
+   "state": "closed",
+   "author": "cptdkirk-gets",
+   "created": "2026-02-25",
+   "closed": "2026-03-11",
+   "labels": [],
+   "n_comments": 2,
+   "themes": [
+    "prompt_injection_safety",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "issue",
+   "number": 48,
+   "url": "https://github.com/blader/humanizer/issues/48",
+   "title": "Format is wrong for Claude.ai",
+   "state": "closed",
+   "author": "fernandosmither",
+   "created": "2026-02-28",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 5,
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "issue",
+   "number": 50,
+   "url": "https://github.com/blader/humanizer/issues/50",
+   "title": "Q: Have you tried linking this to Heretic deslop-ablation?",
+   "state": "closed",
+   "author": "TomLucidor",
+   "created": "2026-03-02",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "detector_evasion"
+  },
+  {
+   "kind": "issue",
+   "number": 53,
+   "url": "https://github.com/blader/humanizer/issues/53",
+   "title": "Dash thing not effected",
+   "state": "closed",
+   "author": "arpita739",
+   "created": "2026-03-09",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "issue",
+   "number": 54,
+   "url": "https://github.com/blader/humanizer/issues/54",
+   "title": "Adaptations from tropes.md",
+   "state": "closed",
+   "author": "awitherow",
+   "created": "2026-03-09",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "issue",
+   "number": 55,
+   "url": "https://github.com/blader/humanizer/issues/55",
+   "title": "Undetectable AI",
+   "state": "closed",
+   "author": "kents00",
+   "created": "2026-03-10",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 2,
+   "themes": [
+    "evaluation"
+   ],
+   "primary_theme": "detector_evasion"
+  },
+  {
+   "kind": "issue",
+   "number": 60,
+   "url": "https://github.com/blader/humanizer/issues/60",
+   "title": "Just came to say you did an amazing job",
+   "state": "closed",
+   "author": "hamzafarooq",
+   "created": "2026-03-17",
+   "closed": "2026-09-28",
+   "labels": [],
+   "n_comments": 6,
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "docs_maintenance"
+  },
+  {
+   "kind": "issue",
+   "number": 70,
+   "url": "https://github.com/blader/humanizer/issues/70",
+   "title": "L'entreposage – Cas pratique",
+   "state": "closed",
+   "author": "naitabdo196-commits",
+   "created": "2026-03-24",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 71,
+   "url": "https://github.com/blader/humanizer/issues/71",
+   "title": "Black",
+   "state": "closed",
+   "author": "jorgeteles023-del",
+   "created": "2026-03-25",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 2,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 72,
+   "url": "https://github.com/blader/humanizer/issues/72",
+   "title": "Idea: Excessive use of word \"Actually\"",
+   "state": "closed",
+   "author": "jpatel411",
+   "created": "2026-03-26",
+   "closed": "2026-04-01",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "issue",
+   "number": 73,
+   "url": "https://github.com/blader/humanizer/issues/73",
+   "title": "Eliminate \"describe the diff, not the code\" pattern",
+   "state": "closed",
+   "author": "preference-kim",
+   "created": "2026-03-26",
+   "closed": "2026-05-27",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "issue",
+   "number": 75,
+   "url": "https://github.com/blader/humanizer/issues/75",
+   "title": "Held v. Montana: A Landmark Youth Climate Case",
+   "state": "closed",
+   "author": "ramanikeval1880-lgtm",
+   "created": "2026-03-28",
+   "closed": "2026-03-28",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "register_academic_technical"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 76,
+   "url": "https://github.com/blader/humanizer/issues/76",
+   "title": "reformulation humaine",
+   "state": "closed",
+   "author": "khouloudelmahdaoui-del",
+   "created": "2026-03-28",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 78,
+   "url": "https://github.com/blader/humanizer/issues/78",
+   "title": "Still getting em dashes, and a lot of the text is also getting truncated after using the humanizer",
+   "state": "closed",
+   "author": "Mohit-Malviya-AI-PM",
+   "created": "2026-03-31",
+   "closed": "2026-05-27",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "fact_preservation",
+    "evaluation",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "fact_preservation"
+  },
+  {
+   "kind": "issue",
+   "number": 82,
+   "url": "https://github.com/blader/humanizer/issues/82",
+   "title": "Prompt-based humanization won't solve detection",
+   "state": "closed",
+   "author": "rephrasyai",
+   "created": "2026-04-03",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 2,
+   "themes": [
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "detector_evasion"
+  },
+  {
+   "kind": "issue",
+   "number": 86,
+   "url": "https://github.com/blader/humanizer/issues/86",
+   "title": "You are great.This is a skill made by me：her-skill",
+   "state": "closed",
+   "author": "ceetity",
+   "created": "2026-04-06",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 92,
+   "url": "https://github.com/blader/humanizer/issues/92",
+   "title": "Spanish-language AI pattern detection rules",
+   "state": "closed",
+   "author": "adelaidasofia",
+   "created": "2026-04-13",
+   "closed": "2026-04-18",
+   "labels": [],
+   "n_comments": 3,
+   "themes": [
+    "language",
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "language",
+   "in_depth": true,
+   "assessment": "adapt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "issue",
+   "number": 93,
+   "url": "https://github.com/blader/humanizer/issues/93",
+   "title": "AI-iness density pre-check to avoid over-correcting human-first text",
+   "state": "closed",
+   "author": "adelaidasofia",
+   "created": "2026-04-13",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 4,
+   "themes": [
+    "voice",
+    "false_positive",
+    "new_pattern"
+   ],
+   "primary_theme": "over_editing_adaptive",
+   "in_depth": true,
+   "assessment": "adapt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "issue",
+   "number": 95,
+   "url": "https://github.com/blader/humanizer/issues/95",
+   "title": "LANDI",
+   "state": "closed",
+   "author": "landiamaiquema11-beep",
+   "created": "2026-04-16",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 97,
+   "url": "https://github.com/blader/humanizer/issues/97",
+   "title": "bpmn",
+   "state": "closed",
+   "author": "landiamaiquema11-beep",
+   "created": "2026-04-16",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 100,
+   "url": "https://github.com/blader/humanizer/issues/100",
+   "title": "texto",
+   "state": "closed",
+   "author": "landiamaiquema11-beep",
+   "created": "2026-04-21",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 101,
+   "url": "https://github.com/blader/humanizer/issues/101",
+   "title": "bbb",
+   "state": "closed",
+   "author": "landiamaiquema11-beep",
+   "created": "2026-04-21",
+   "closed": "2026-04-21",
+   "labels": [],
+   "n_comments": 0,
+   "themes": [
+    "voice"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 104,
+   "url": "https://github.com/blader/humanizer/issues/104",
+   "title": "code for claude not able to download",
+   "state": "closed",
+   "author": "dundee786",
+   "created": "2026-04-26",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "issue",
+   "number": 105,
+   "url": "https://github.com/blader/humanizer/issues/105",
+   "title": "Proposal: add `npx @blader/humanizer` installer",
+   "state": "closed",
+   "author": "shawnyeager",
+   "created": "2026-04-26",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "evaluation",
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "issue",
+   "number": 107,
+   "url": "https://github.com/blader/humanizer/issues/107",
+   "title": "Licenta",
+   "state": "closed",
+   "author": "olga667",
+   "created": "2026-04-29",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 110,
+   "url": "https://github.com/blader/humanizer/issues/110",
+   "title": "Used humanizer's pattern catalog as the basis for a merged skill — thanks for the work",
+   "state": "closed",
+   "author": "apurvrdx1",
+   "created": "2026-05-01",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 2,
+   "themes": [
+    "voice",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "issue",
+   "number": 118,
+   "url": "https://github.com/blader/humanizer/issues/118",
+   "title": "Jenayah siber",
+   "state": "closed",
+   "author": "dnbila",
+   "created": "2026-05-17",
+   "closed": "2026-05-17",
+   "labels": [],
+   "n_comments": 0,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 125,
+   "url": "https://github.com/blader/humanizer/issues/125",
+   "title": "Used Humanizer and Stop-slop-v2 as basis for a new merged skill",
+   "state": "closed",
+   "author": "Julz7727",
+   "created": "2026-05-25",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "register_academic_technical",
+    "new_pattern"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "issue",
+   "number": 128,
+   "url": "https://github.com/blader/humanizer/issues/128",
+   "title": "Try",
+   "state": "closed",
+   "author": "lili2026lili",
+   "created": "2026-05-28",
+   "closed": "2026-05-28",
+   "labels": [],
+   "n_comments": 0,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 130,
+   "url": "https://github.com/blader/humanizer/issues/130",
+   "title": "Add punchlines, staccato runs, \"X is the Y of Z\" to detections",
+   "state": "closed",
+   "author": "pedropaulovc",
+   "created": "2026-05-29",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 2,
+   "themes": [
+    "fact_preservation",
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "issue",
+   "number": 137,
+   "url": "https://github.com/blader/humanizer/issues/137",
+   "title": "Proposal: Add Pattern #31 for \"Universal Audience Appeals\"",
+   "state": "closed",
+   "author": "mohdali-dev",
+   "created": "2026-05-31",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 2,
+   "themes": [
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "issue",
+   "number": 138,
+   "url": "https://github.com/blader/humanizer/issues/138",
+   "title": "Spanish version",
+   "state": "closed",
+   "author": "amitwa1",
+   "created": "2026-06-02",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "language"
+   ],
+   "primary_theme": "language"
+  },
+  {
+   "kind": "issue",
+   "number": 144,
+   "url": "https://github.com/blader/humanizer/issues/144",
+   "title": "Hi",
+   "state": "closed",
+   "author": "nasiibjr11-hue",
+   "created": "2026-06-08",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 2,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 146,
+   "url": "https://github.com/blader/humanizer/issues/146",
+   "title": "Subjectless fragments as humanizing overcorrection ('Want to see if X?', 'Hit reply')",
+   "state": "closed",
+   "author": "juleslemee",
+   "created": "2026-06-10",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "false_positive",
+    "new_pattern"
+   ],
+   "primary_theme": "over_editing_adaptive",
+   "in_depth": true,
+   "assessment": "adapt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "issue",
+   "number": 148,
+   "url": "https://github.com/blader/humanizer/issues/148",
+   "title": "yjk",
+   "state": "closed",
+   "author": "andradelu476-ops",
+   "created": "2026-06-11",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "voice"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 149,
+   "url": "https://github.com/blader/humanizer/issues/149",
+   "title": "Repositorio de la Cooperación Internacional ",
+   "state": "closed",
+   "author": "latamlavp30",
+   "created": "2026-06-11",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 150,
+   "url": "https://github.com/blader/humanizer/issues/150",
+   "title": "Humanizer",
+   "state": "closed",
+   "author": "mdelmaschio-cpu",
+   "created": "2026-06-12",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 3,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 152,
+   "url": "https://github.com/blader/humanizer/issues/152",
+   "title": "Starter Prompt",
+   "state": "closed",
+   "author": "beefybeens",
+   "created": "2026-06-14",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 2,
+   "themes": [
+    "evaluation"
+   ],
+   "primary_theme": "detector_evasion"
+  },
+  {
+   "kind": "issue",
+   "number": 153,
+   "url": "https://github.com/blader/humanizer/issues/153",
+   "title": "Proposal: detect casual intensifiers and dismissive amplifiers (dead simple, just a dumb X)",
+   "state": "closed",
+   "author": "loewenmaehne",
+   "created": "2026-06-14",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "fact_preservation",
+    "register_academic_technical",
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "issue",
+   "number": 156,
+   "url": "https://github.com/blader/humanizer/issues/156",
+   "title": "Человеческий текст",
+   "state": "closed",
+   "author": "axelfrostov-bot",
+   "created": "2026-06-14",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 158,
+   "url": "https://github.com/blader/humanizer/issues/158",
+   "title": "或许大家可以添加本人wechat，paper不再复杂",
+   "state": "closed",
+   "author": "dle868158-debug",
+   "created": "2026-06-17",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 161,
+   "url": "https://github.com/blader/humanizer/issues/161",
+   "title": "学习计划书",
+   "state": "closed",
+   "author": "mananchayachanchuli-svg",
+   "created": "2026-06-21",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "language"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 162,
+   "url": "https://github.com/blader/humanizer/issues/162",
+   "title": "I'm having a issue related with a bug in Bun.",
+   "state": "closed",
+   "author": "DavidG0415",
+   "created": "2026-06-21",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "issue",
+   "number": 163,
+   "url": "https://github.com/blader/humanizer/issues/163",
+   "title": "i18n: open to localized SKILL variants in-repo? (built a French adaptation)",
+   "state": "closed",
+   "author": "ferr079",
+   "created": "2026-06-23",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "language",
+    "voice",
+    "new_pattern"
+   ],
+   "primary_theme": "language",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "issue",
+   "number": 164,
+   "url": "https://github.com/blader/humanizer/issues/164",
+   "title": "IMAN",
+   "state": "closed",
+   "author": "imanpourenjelasian-design",
+   "created": "2026-06-23",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 168,
+   "url": "https://github.com/blader/humanizer/issues/168",
+   "title": "good repo",
+   "state": "closed",
+   "author": "sadikbaba",
+   "created": "2026-06-30",
+   "closed": "2026-09-28",
+   "labels": [],
+   "n_comments": 5,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 170,
+   "url": "https://github.com/blader/humanizer/issues/170",
+   "title": "Add academic phrasebank",
+   "state": "closed",
+   "author": "nqmn",
+   "created": "2026-07-01",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 2,
+   "themes": [
+    "register_academic_technical"
+   ],
+   "primary_theme": "register_domain",
+   "in_depth": true,
+   "assessment": "reject",
+   "reached_main": "no"
+  },
+  {
+   "kind": "issue",
+   "number": 172,
+   "url": "https://github.com/blader/humanizer/issues/172",
+   "title": "Proposal: a \"light-edit\" mode for human-written input (Mode A / B split)",
+   "state": "closed",
+   "author": "vincent-wen789",
+   "created": "2026-07-02",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "voice",
+    "false_positive"
+   ],
+   "primary_theme": "over_editing_adaptive",
+   "in_depth": true,
+   "assessment": "adapt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "issue",
+   "number": 173,
+   "url": "https://github.com/blader/humanizer/issues/173",
+   "title": "humanizer",
+   "state": "closed",
+   "author": "693-lgtm",
+   "created": "2026-07-02",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 174,
+   "url": "https://github.com/blader/humanizer/issues/174",
+   "title": "Ensayo de José María Arguedas",
+   "state": "closed",
+   "author": "cahuidecvg-collab",
+   "created": "2026-07-02",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 176,
+   "url": "https://github.com/blader/humanizer/issues/176",
+   "title": "still talks with emdashes even after installation",
+   "state": "closed",
+   "author": "itzzzryze",
+   "created": "2026-07-06",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 3,
+   "themes": [
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "issue",
+   "number": 183,
+   "url": "https://github.com/blader/humanizer/issues/183",
+   "title": "humanizer's guardrails keep my system from over-correcting. thank you",
+   "state": "closed",
+   "author": "odinfree",
+   "created": "2026-07-11",
+   "closed": "2026-09-28",
+   "labels": [],
+   "n_comments": 2,
+   "themes": [
+    "voice",
+    "false_positive",
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "over_editing_adaptive",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "no (test cases external)"
+  },
+  {
+   "kind": "issue",
+   "number": 184,
+   "url": "https://github.com/blader/humanizer/issues/184",
+   "title": "Bhanu",
+   "state": "closed",
+   "author": "bhanulimbu-crypto",
+   "created": "2026-07-13",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 186,
+   "url": "https://github.com/blader/humanizer/issues/186",
+   "title": "Does not work",
+   "state": "closed",
+   "author": "Barshan-Mandal",
+   "created": "2026-07-17",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 2,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "detector_evasion"
+  },
+  {
+   "kind": "issue",
+   "number": 187,
+   "url": "https://github.com/blader/humanizer/issues/187",
+   "title": "Humanizer sometimes invents details while rewriting",
+   "state": "closed",
+   "author": "1avishek",
+   "created": "2026-07-21",
+   "closed": "2026-07-22",
+   "labels": [],
+   "n_comments": 0,
+   "themes": [
+    "language",
+    "fact_preservation",
+    "new_pattern"
+   ],
+   "primary_theme": "fact_preservation",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "fixed in 2.9.0, reversed in 4.0.0"
+  },
+  {
+   "kind": "issue",
+   "number": 193,
+   "url": "https://github.com/blader/humanizer/issues/193",
+   "title": "project",
+   "state": "closed",
+   "author": "eliottmurillo4-Agritech",
+   "created": "2026-07-24",
+   "closed": "2026-08-17",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 194,
+   "url": "https://github.com/blader/humanizer/issues/194",
+   "title": "i18n: Traditional Chinese (Taiwan) adaptation as a separate repo",
+   "state": "closed",
+   "author": "nagameTW",
+   "created": "2026-07-24",
+   "closed": "2026-08-17",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "language"
+   ],
+   "primary_theme": "language",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "issue",
+   "number": 195,
+   "url": "https://github.com/blader/humanizer/issues/195",
+   "title": "Humanizer",
+   "state": "closed",
+   "author": "kkm2249",
+   "created": "2026-07-25",
+   "closed": "2026-08-17",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 198,
+   "url": "https://github.com/blader/humanizer/issues/198",
+   "title": "Add a pattern for invisible-context defenses",
+   "state": "closed",
+   "author": "bhekanik",
+   "created": "2026-07-28",
+   "closed": "2026-08-17",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "issue",
+   "number": 199,
+   "url": "https://github.com/blader/humanizer/issues/199",
+   "title": "Catch abrupt idea shifts without adding signposting",
+   "state": "closed",
+   "author": "bhekanik",
+   "created": "2026-07-28",
+   "closed": "2026-08-17",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "issue",
+   "number": 202,
+   "url": "https://github.com/blader/humanizer/issues/202",
+   "title": "Skill not detected by Claude Desktop's plugin loader (not available in Cowork on desktop)",
+   "state": "closed",
+   "author": "igorxmath",
+   "created": "2026-08-01",
+   "closed": "2026-08-17",
+   "labels": [],
+   "n_comments": 2,
+   "themes": [
+    "evaluation",
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "issue",
+   "number": 203,
+   "url": "https://github.com/blader/humanizer/issues/203",
+   "title": "i18n: Simplified Chinese (zh-CN) adaptation as a separate repo",
+   "state": "closed",
+   "author": "jiji262",
+   "created": "2026-08-01",
+   "closed": "2026-08-17",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "language"
+   ],
+   "primary_theme": "language",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "issue",
+   "number": 206,
+   "url": "https://github.com/blader/humanizer/issues/206",
+   "title": "Feature Request: Sentence Starter Variation (Pronoun Repetition)",
+   "state": "closed",
+   "author": "mrman1717",
+   "created": "2026-08-02",
+   "closed": "2026-08-17",
+   "labels": [],
+   "n_comments": 2,
+   "themes": [
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "issue",
+   "number": 210,
+   "url": "https://github.com/blader/humanizer/issues/210",
+   "title": "Fix security issue",
+   "state": "closed",
+   "author": "sandeshdamkondwar",
+   "created": "2026-08-05",
+   "closed": "2026-08-17",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "prompt_injection_safety"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "issue",
+   "number": 212,
+   "url": "https://github.com/blader/humanizer/issues/212",
+   "title": "Rule-of-three and hedging rules can delete ranking and simultaneity claims, which is information loss, not shape",
+   "state": "closed",
+   "author": "anatoliv",
+   "created": "2026-08-09",
+   "closed": "2026-09-06",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "fact_preservation",
+    "register_academic_technical",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "fact_preservation",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "yes (step 3)"
+  },
+  {
+   "kind": "issue",
+   "number": 220,
+   "url": "https://github.com/blader/humanizer/issues/220",
+   "title": "چنل",
+   "state": "closed",
+   "author": "melinanezat-cpu",
+   "created": "2026-08-15",
+   "closed": "2026-08-17",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 221,
+   "url": "https://github.com/blader/humanizer/issues/221",
+   "title": "جنل 2",
+   "state": "closed",
+   "author": "melinanezat-cpu",
+   "created": "2026-08-15",
+   "closed": "2026-08-17",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 222,
+   "url": "https://github.com/blader/humanizer/issues/222",
+   "title": "chanel",
+   "state": "closed",
+   "author": "melinanezat-cpu",
+   "created": "2026-08-15",
+   "closed": "2026-08-17",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 224,
+   "url": "https://github.com/blader/humanizer/issues/224",
+   "title": "GUI zip upload fails: \"Zip file contains a symbolic link\"",
+   "state": "closed",
+   "author": "serso-pt",
+   "created": "2026-08-17",
+   "closed": "2026-08-18",
+   "labels": [],
+   "n_comments": 2,
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "yes (#230 root-only)"
+  },
+  {
+   "kind": "issue",
+   "number": 225,
+   "url": "https://github.com/blader/humanizer/issues/225",
+   "title": "Great work but issue",
+   "state": "closed",
+   "author": "forever-2627",
+   "created": "2026-08-18",
+   "closed": "2026-09-06",
+   "labels": [],
+   "n_comments": 4,
+   "themes": [
+    "evaluation"
+   ],
+   "primary_theme": "detector_evasion"
+  },
+  {
+   "kind": "issue",
+   "number": 227,
+   "url": "https://github.com/blader/humanizer/issues/227",
+   "title": "الاضطراب",
+   "state": "closed",
+   "author": "homaidl171-ship-it",
+   "created": "2026-08-18",
+   "closed": "2026-08-19",
+   "labels": [],
+   "n_comments": 0,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 228,
+   "url": "https://github.com/blader/humanizer/issues/228",
+   "title": "Punctioation style not caught - using \"xxxxxx.\"",
+   "state": "closed",
+   "author": "syuval99",
+   "created": "2026-08-18",
+   "closed": "2026-08-19",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "issue",
+   "number": 229,
+   "url": "https://github.com/blader/humanizer/issues/229",
+   "title": "Blind study: the rewrite pass wins 16/16 on quality, and does not move AI detection",
+   "state": "closed",
+   "author": "itsryanlenk",
+   "created": "2026-08-19",
+   "closed": "2026-09-28",
+   "labels": [],
+   "n_comments": 5,
+   "themes": [
+    "register_academic_technical",
+    "evaluation",
+    "install_compat"
+   ],
+   "primary_theme": "evaluation_tooling",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "partial (README non-goal, #294)"
+  },
+  {
+   "kind": "issue",
+   "number": 238,
+   "url": "https://github.com/blader/humanizer/issues/238",
+   "title": "File mode writes without guards, and input text is never marked as content rather than instructions",
+   "state": "closed",
+   "author": "Scott-Emberson",
+   "created": "2026-08-20",
+   "closed": "2026-09-06",
+   "labels": [],
+   "n_comments": 2,
+   "themes": [
+    "prompt_injection_safety"
+   ],
+   "primary_theme": "safety_robustness",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "partial (text-as-material line, file mode)"
+  },
+  {
+   "kind": "issue",
+   "number": 241,
+   "url": "https://github.com/blader/humanizer/issues/241",
+   "title": "Candidate additions to the §7 overused-AI-words list",
+   "state": "closed",
+   "author": "Scott-Emberson",
+   "created": "2026-08-20",
+   "closed": "2026-09-06",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "fact_preservation",
+    "register_academic_technical",
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "issue",
+   "number": 243,
+   "url": "https://github.com/blader/humanizer/issues/243",
+   "title": "This is not 100 percent  working",
+   "state": "closed",
+   "author": "anishlakta123-commits",
+   "created": "2026-08-24",
+   "closed": "2026-09-06",
+   "labels": [],
+   "n_comments": 3,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "detector_evasion"
+  },
+  {
+   "kind": "issue",
+   "number": 247,
+   "url": "https://github.com/blader/humanizer/issues/247",
+   "title": "SKILL.md files patterns 26-35 under \"Filler and hedging\"",
+   "state": "closed",
+   "author": "akshath-raj",
+   "created": "2026-08-28",
+   "closed": "2026-09-06",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "false_positive",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "docs_maintenance"
+  },
+  {
+   "kind": "issue",
+   "number": 250,
+   "url": "https://github.com/blader/humanizer/issues/250",
+   "title": "Benchmarked humanizer in a same-model replay — your numbers, and a request to check them",
+   "state": "closed",
+   "author": "manavmishra",
+   "created": "2026-08-30",
+   "closed": "2026-09-06",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "evaluation",
+    "prompt_injection_safety"
+   ],
+   "primary_theme": "evaluation_tooling",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "n/a"
+  },
+  {
+   "kind": "issue",
+   "number": 252,
+   "url": "https://github.com/blader/humanizer/issues/252",
+   "title": "Confirmed \"*%\" AI score on Turnitin",
+   "state": "closed",
+   "author": "xh1le",
+   "created": "2026-09-01",
+   "closed": "2026-09-10",
+   "labels": [],
+   "n_comments": 2,
+   "themes": [
+    "evaluation"
+   ],
+   "primary_theme": "detector_evasion"
+  },
+  {
+   "kind": "issue",
+   "number": 257,
+   "url": "https://github.com/blader/humanizer/issues/257",
+   "title": "different langudages have different patterns",
+   "state": "closed",
+   "author": "leonschuiling",
+   "created": "2026-09-02",
+   "closed": "2026-09-06",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "language",
+    "new_pattern"
+   ],
+   "primary_theme": "language"
+  },
+  {
+   "kind": "issue",
+   "number": 260,
+   "url": "https://github.com/blader/humanizer/issues/260",
+   "title": "FYI: open after-measurement protocol for humanizer projects (language-agnostic replication kit)",
+   "state": "closed",
+   "author": "Vladimir-Human",
+   "created": "2026-09-03",
+   "closed": "2026-09-06",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "language",
+    "evaluation"
+   ],
+   "primary_theme": "evaluation_tooling",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "n/a"
+  },
+  {
+   "kind": "issue",
+   "number": 263,
+   "url": "https://github.com/blader/humanizer/issues/263",
+   "title": "Good skill. But 100% failure with Pangram",
+   "state": "closed",
+   "author": "alansari913-dev",
+   "created": "2026-09-04",
+   "closed": "2026-09-04",
+   "labels": [],
+   "n_comments": 2,
+   "themes": [
+    "evaluation"
+   ],
+   "primary_theme": "detector_evasion"
+  },
+  {
+   "kind": "issue",
+   "number": 269,
+   "url": "https://github.com/blader/humanizer/issues/269",
+   "title": "Humanizer can still over-explain conversational replies",
+   "state": "closed",
+   "author": "Kutomore",
+   "created": "2026-09-09",
+   "closed": "2026-09-28",
+   "labels": [],
+   "n_comments": 0,
+   "themes": [
+    "false_positive",
+    "fact_preservation",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "over_editing_adaptive"
+  },
+  {
+   "kind": "issue",
+   "number": 275,
+   "url": "https://github.com/blader/humanizer/issues/275",
+   "title": "Test",
+   "state": "closed",
+   "author": "lumasaid-collab",
+   "created": "2026-09-13",
+   "closed": "2026-09-13",
+   "labels": [],
+   "n_comments": 0,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 277,
+   "url": "https://github.com/blader/humanizer/issues/277",
+   "title": "that distinction matters",
+   "state": "closed",
+   "author": "bitnom",
+   "created": "2026-09-13",
+   "closed": "2026-09-28",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "issue",
+   "number": 279,
+   "url": "https://github.com/blader/humanizer/issues/279",
+   "title": "plugin for opencode",
+   "state": "closed",
+   "author": "tan-wei-xin-alez",
+   "created": "2026-09-14",
+   "closed": "2026-09-28",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "issue",
+   "number": 280,
+   "url": "https://github.com/blader/humanizer/issues/280",
+   "title": "Smart content audit",
+   "state": "closed",
+   "author": "hanhhoangmkt-byte",
+   "created": "2026-09-15",
+   "closed": "2026-09-28",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 281,
+   "url": "https://github.com/blader/humanizer/issues/281",
+   "title": "What is this even about? It doesnt do anything...",
+   "state": "closed",
+   "author": "MrScripter85",
+   "created": "2026-09-15",
+   "closed": "2026-09-28",
+   "labels": [],
+   "n_comments": 9,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "detector_evasion"
+  },
+  {
+   "kind": "issue",
+   "number": 283,
+   "url": "https://github.com/blader/humanizer/issues/283",
+   "title": "Diabetes 2 panaceia",
+   "state": "closed",
+   "author": "Gtamele182",
+   "created": "2026-09-15",
+   "closed": "2026-09-15",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 289,
+   "url": "https://github.com/blader/humanizer/issues/289",
+   "title": "Secret",
+   "state": "closed",
+   "author": "bdimtiaz1997-max",
+   "created": "2026-09-18",
+   "closed": "2026-09-28",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 306,
+   "url": "https://github.com/blader/humanizer/issues/306",
+   "title": "Three SKILL.md examples still add or change facts (follow-up to #187)",
+   "state": "closed",
+   "author": "JzDeng7",
+   "created": "2026-09-29",
+   "closed": "2026-09-29",
+   "labels": [],
+   "n_comments": 0,
+   "themes": [
+    "fact_preservation",
+    "new_pattern"
+   ],
+   "primary_theme": "fact_preservation",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "partial (#331 fixed the Gallery example)"
+  },
+  {
+   "kind": "issue",
+   "number": 313,
+   "url": "https://github.com/blader/humanizer/issues/313",
+   "title": "Cannot enable automatic marketplace sync: Claude GitHub App access error",
+   "state": "closed",
+   "author": "poyih",
+   "created": "2026-10-17",
+   "closed": "2026-11-11",
+   "labels": [],
+   "n_comments": 3,
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "issue",
+   "number": 319,
+   "url": "https://github.com/blader/humanizer/issues/319",
+   "title": "Notifying maintainers: independent AI-assisted report on blader/humanizer published",
+   "state": "closed",
+   "author": "weixiongf",
+   "created": "2026-10-26",
+   "closed": "2026-11-09",
+   "labels": [],
+   "n_comments": 0,
+   "themes": [
+    "evaluation"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 322,
+   "url": "https://github.com/blader/humanizer/issues/322",
+   "title": "Optional: publicly verifiable certificate for humanizer (one workflow file)",
+   "state": "closed",
+   "author": "shawnbure",
+   "created": "2026-10-26",
+   "closed": "2026-11-09",
+   "labels": [],
+   "n_comments": 0,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "issue",
+   "number": 324,
+   "url": "https://github.com/blader/humanizer/issues/324",
+   "title": "Avoid redundant English glosses in multilingual replies",
+   "state": "closed",
+   "author": "KurodaKayn",
+   "created": "2026-10-30",
+   "closed": "2026-11-09",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "language",
+    "register_academic_technical",
+    "new_pattern"
+   ],
+   "primary_theme": "language",
+   "in_depth": true,
+   "assessment": "adapt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "issue",
+   "number": 326,
+   "url": "https://github.com/blader/humanizer/issues/326",
+   "title": "File mode does not require reading the file, so an agent can \"humanize\" a text it just wrote from memory and report the whole file as done",
+   "state": "closed",
+   "author": "Josephqaz",
+   "created": "2026-11-04",
+   "closed": "2026-11-09",
+   "labels": [],
+   "n_comments": 0,
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "safety_robustness"
+  },
+  {
+   "kind": "issue",
+   "number": 336,
+   "url": "https://github.com/blader/humanizer/issues/336",
+   "title": "npx skills install copies the whole repo, not just the skill",
+   "state": "closed",
+   "author": "shbernal",
+   "created": "2026-11-12",
+   "closed": "2026-11-19",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "issue",
+   "number": 340,
+   "url": "https://github.com/blader/humanizer/issues/340",
+   "title": "validate-package.py: duplicated pattern section in SKILL.md passes validation (dict key collapse defeats the numbering check)",
+   "state": "closed",
+   "author": "Zaidanjuniar56",
+   "created": "2026-11-17",
+   "closed": "2026-11-19",
+   "labels": [],
+   "n_comments": 0,
+   "themes": [
+    "register_academic_technical",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "safety_robustness"
+  },
+  {
+   "kind": "issue",
+   "number": 341,
+   "url": "https://github.com/blader/humanizer/issues/341",
+   "title": "4.0.0 drops the no-fabrication rule, and the pattern 17 example brings back the invented NYT interview from #187",
+   "state": "closed",
+   "author": "detrax",
+   "created": "2026-11-18",
+   "closed": "2026-11-19",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "fact_preservation",
+    "new_pattern"
+   ],
+   "primary_theme": "fact_preservation",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "no (closed by design)"
+  },
+  {
+   "kind": "issue",
+   "number": 348,
+   "url": "https://github.com/blader/humanizer/issues/348",
+   "title": "Add humanizer to awesome-ai-plugins?",
+   "state": "open",
+   "author": "wondermuse",
+   "created": "2026-11-19",
+   "closed": "",
+   "labels": [],
+   "n_comments": 0,
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "issue",
+   "number": 355,
+   "url": "https://github.com/blader/humanizer/issues/355",
+   "title": "unable to install",
+   "state": "open",
+   "author": "SilentMaverick",
+   "created": "2026-11-24",
+   "closed": "",
+   "labels": [
+    "bug"
+   ],
+   "n_comments": 0,
+   "themes": [
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "issue",
+   "number": 360,
+   "url": "https://github.com/blader/humanizer/issues/360",
+   "title": "enhancement: add a note about humanizer being for English language only",
+   "state": "open",
+   "author": "davidsneighbour",
+   "created": "2026-11-29",
+   "closed": "",
+   "labels": [
+    "bug"
+   ],
+   "n_comments": 0,
+   "themes": [
+    "language"
+   ],
+   "primary_theme": "language",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "issue",
+   "number": 361,
+   "url": "https://github.com/blader/humanizer/issues/361",
+   "title": "Would you accept Brazilian Portuguese rules as references/pt-BR.md?",
+   "state": "open",
+   "author": "xofrd",
+   "created": "2026-11-29",
+   "closed": "",
+   "labels": [],
+   "n_comments": 1,
+   "themes": [
+    "language",
+    "new_pattern"
+   ],
+   "primary_theme": "language",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "no (open)"
+  },
+  {
+   "kind": "issue",
+   "number": 368,
+   "url": "https://github.com/blader/humanizer/issues/368",
+   "title": "Skill not discoverable via `gh skills` (preview/install report \"no skills found\")",
+   "state": "open",
+   "author": "MattBetancourt",
+   "created": "2026-12-04",
+   "closed": "",
+   "labels": [],
+   "n_comments": 0,
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "no (open)"
+  },
+  {
+   "kind": "issue",
+   "number": 372,
+   "url": "https://github.com/blader/humanizer/issues/372",
+   "title": "Context for #371: compiling the validator with pyscriptc",
+   "state": "open",
+   "author": "espetro",
+   "created": "2026-12-07",
+   "closed": "",
+   "labels": [],
+   "n_comments": 0,
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "safety_robustness"
+  },
+  {
+   "kind": "pr",
+   "number": 1,
+   "url": "https://github.com/blader/humanizer/pull/1",
+   "title": "Add Personality and Soul section",
+   "state": "merged",
+   "author": "abracadabra50",
+   "created": "2026-01-19",
+   "closed": "2026-01-19",
+   "merged": "2026-01-19",
+   "additions": 35,
+   "deletions": 0,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "voice",
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "voice"
+  },
+  {
+   "kind": "pr",
+   "number": 3,
+   "url": "https://github.com/blader/humanizer/pull/3",
+   "title": "Fix YAML description: replace 'excessive conjunctive phrases' with 'f…",
+   "state": "closed",
+   "author": "EnchantedBroccoliForest",
+   "created": "2026-01-19",
+   "closed": "2026-04-01",
+   "merged": "",
+   "additions": 3,
+   "deletions": 2,
+   "files": [
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 4,
+   "url": "https://github.com/blader/humanizer/pull/4",
+   "title": "Fix grammatical errors across documentation",
+   "state": "closed",
+   "author": "potrepka",
+   "created": "2026-01-19",
+   "closed": "2026-03-12",
+   "merged": "",
+   "additions": 64,
+   "deletions": 10,
+   "files": [
+    "README.md",
+    "SKILL.md",
+    "WARP.md"
+   ],
+   "themes": [
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "docs_maintenance"
+  },
+  {
+   "kind": "pr",
+   "number": 5,
+   "url": "https://github.com/blader/humanizer/pull/5",
+   "title": "feat: Add detection for AI-style primary single quotes (Pattern #25 (new #19))",
+   "state": "closed",
+   "author": "jonasfroeller",
+   "created": "2026-01-19",
+   "closed": "2026-04-01",
+   "merged": "",
+   "additions": 34,
+   "deletions": 19,
+   "files": [
+    "README.md",
+    "SKILL.md",
+    "WARP.md"
+   ],
+   "themes": [
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 6,
+   "url": "https://github.com/blader/humanizer/pull/6",
+   "title": "Add German language support with auto-detection",
+   "state": "closed",
+   "author": "pipamann",
+   "created": "2026-01-19",
+   "closed": "2026-04-01",
+   "merged": "",
+   "additions": 1453,
+   "deletions": 135,
+   "files": [
+    "README.md",
+    "SKILL-DE.md",
+    "SKILL-EN.md",
+    "SKILL.md",
+    "WARP.md"
+   ],
+   "themes": [
+    "language",
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "language",
+   "in_depth": true,
+   "assessment": "adapt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "pr",
+   "number": 9,
+   "url": "https://github.com/blader/humanizer/pull/9",
+   "title": "Add Russian language adaptation for humanizer skill",
+   "state": "closed",
+   "author": "teslaproduuction",
+   "created": "2026-01-23",
+   "closed": "2026-04-01",
+   "merged": "",
+   "additions": 693,
+   "deletions": 0,
+   "files": [
+    "README.md",
+    "README_RU.md",
+    "SKILL_RU.md"
+   ],
+   "themes": [
+    "language",
+    "new_pattern"
+   ],
+   "primary_theme": "language"
+  },
+  {
+   "kind": "pr",
+   "number": 11,
+   "url": "https://github.com/blader/humanizer/pull/11",
+   "title": "Add professional version of the skill (humanizer-pro)",
+   "state": "closed",
+   "author": "greg-randall",
+   "created": "2026-01-26",
+   "closed": "2026-04-01",
+   "merged": "",
+   "additions": 484,
+   "deletions": 5,
+   "files": [
+    "README.md",
+    "SKILL_PROFESSIONAL.md"
+   ],
+   "themes": [
+    "voice",
+    "register_academic_technical",
+    "prompt_injection_safety",
+    "install_compat"
+   ],
+   "primary_theme": "architecture_scope"
+  },
+  {
+   "kind": "pr",
+   "number": 14,
+   "url": "https://github.com/blader/humanizer/pull/14",
+   "title": "Conductor: Complete Project Setup and Track Verification",
+   "state": "closed",
+   "author": "edithatogo",
+   "created": "2026-01-31",
+   "closed": "2026-04-01",
+   "merged": "",
+   "additions": 51379,
+   "deletions": 223,
+   "files": [
+    ".agent/rules/humanizer.md",
+    ".agent/skills/humanizer-pro/SKILL.md",
+    ".agent/skills/humanizer/README.md",
+    ".agent/skills/humanizer/SKILL.md",
+    ".agent/skills/humanizer/SKILL_PROFESSIONAL.md",
+    ".agent/skills/humanizer/modules/SKILL_ACADEMIC.md",
+    ".agent/skills/humanizer/modules/SKILL_CORE.md",
+    ".agent/skills/humanizer/modules/SKILL_GOVERNANCE.md",
+    ".agent/skills/humanizer/modules/SKILL_TECHNICAL.md",
+    ".agent/workflows/humanize.md",
+    ".changeset/README.md",
+    ".changeset/config.json",
+    ".changeset/humanizer-next-docs.md",
+    ".changeset/reasoning-failures-stream.md",
+    ".changeset/repo-self-improvement-cycle-1.md"
+   ],
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "architecture_scope"
+  },
+  {
+   "kind": "pr",
+   "number": 15,
+   "url": "https://github.com/blader/humanizer/pull/15",
+   "title": "feat: modular skill fragments and professional variant",
+   "state": "closed",
+   "author": "edithatogo",
+   "created": "2026-01-31",
+   "closed": "2026-02-06",
+   "merged": "",
+   "additions": 1315192,
+   "deletions": 142,
+   "files": [
+    ".agent/rules/humanizer.md",
+    ".agent/skills/humanizer-pro/SKILL.md",
+    ".agent/skills/humanizer/README.md",
+    ".agent/skills/humanizer/SKILL.md",
+    ".agent/skills/humanizer/SKILL_PROFESSIONAL.md",
+    ".agent/skills/humanizer/modules/SKILL_ACADEMIC.md",
+    ".agent/skills/humanizer/modules/SKILL_CORE.md",
+    ".agent/skills/humanizer/modules/SKILL_GOVERNANCE.md",
+    ".agent/skills/humanizer/modules/SKILL_TECHNICAL.md",
+    ".agent/workflows/humanize.md",
+    ".eslintrc.cjs",
+    ".eslintrc.json",
+    ".github/copilot-instructions.md",
+    ".github/workflows/ci.yml",
+    ".github/workflows/skill-distribution.yml"
+   ],
+   "themes": [
+    "voice",
+    "fact_preservation",
+    "new_pattern"
+   ],
+   "primary_theme": "architecture_scope"
+  },
+  {
+   "kind": "pr",
+   "number": 16,
+   "url": "https://github.com/blader/humanizer/pull/16",
+   "title": "fix: address AI-signatures in code (issue #12)",
+   "state": "closed",
+   "author": "edithatogo",
+   "created": "2026-01-31",
+   "closed": "2026-04-01",
+   "merged": "",
+   "additions": 12481,
+   "deletions": 18,
+   "files": [
+    ".agent/rules/humanizer.md",
+    ".agent/skills/humanizer/README.md",
+    ".agent/skills/humanizer/SKILL.md",
+    ".agent/skills/humanizer/SKILL_PROFESSIONAL.md",
+    ".agent/workflows/humanize.md",
+    ".github/copilot-instructions.md",
+    ".github/workflows/ci.yml",
+    ".gitignore",
+    ".markdownlint.yaml",
+    ".pre-commit-config.yaml",
+    ".vale.ini",
+    ".vscode/humanizer.code-snippets",
+    "AGENTS.md",
+    "QWEN.md",
+    "README.md"
+   ],
+   "themes": [
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "architecture_scope"
+  },
+  {
+   "kind": "pr",
+   "number": 17,
+   "url": "https://github.com/blader/humanizer/pull/17",
+   "title": "feat: offline robustness, non-text slop pattern, and technical nuance",
+   "state": "closed",
+   "author": "edithatogo",
+   "created": "2026-01-31",
+   "closed": "2026-04-01",
+   "merged": "",
+   "additions": 12873,
+   "deletions": 16,
+   "files": [
+    ".agent/rules/humanizer.md",
+    ".agent/skills/humanizer/README.md",
+    ".agent/skills/humanizer/SKILL.md",
+    ".agent/skills/humanizer/SKILL_PROFESSIONAL.md",
+    ".agent/workflows/humanize.md",
+    ".github/copilot-instructions.md",
+    ".github/workflows/ci.yml",
+    ".gitignore",
+    ".markdownlint.yaml",
+    ".pre-commit-config.yaml",
+    ".vale.ini",
+    ".vscode/humanizer.code-snippets",
+    "AGENTS.md",
+    "QWEN.md",
+    "README.md"
+   ],
+   "themes": [
+    "register_academic_technical",
+    "evaluation",
+    "prompt_injection_safety",
+    "new_pattern"
+   ],
+   "primary_theme": "architecture_scope"
+  },
+  {
+   "kind": "pr",
+   "number": 20,
+   "url": "https://github.com/blader/humanizer/pull/20",
+   "title": "feat: migrate build system to Node.js and streamline documentation",
+   "state": "closed",
+   "author": "edithatogo",
+   "created": "2026-01-31",
+   "closed": "2026-04-01",
+   "merged": "",
+   "additions": 12578,
+   "deletions": 178,
+   "files": [
+    ".agent/rules/humanizer.md",
+    ".agent/skills/humanizer/README.md",
+    ".agent/skills/humanizer/SKILL.md",
+    ".agent/skills/humanizer/SKILL_PROFESSIONAL.md",
+    ".agent/workflows/humanize.md",
+    ".github/copilot-instructions.md",
+    ".github/workflows/ci.yml",
+    ".gitignore",
+    ".markdownlint.yaml",
+    ".pre-commit-config.yaml",
+    ".vale.ini",
+    ".vscode/humanizer.code-snippets",
+    "AGENTS.md",
+    "QWEN.md",
+    "README.md"
+   ],
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "architecture_scope"
+  },
+  {
+   "kind": "pr",
+   "number": 26,
+   "url": "https://github.com/blader/humanizer/pull/26",
+   "title": "feat(skill): Add SOTA prompting improvements",
+   "state": "closed",
+   "author": "edithatogo",
+   "created": "2026-01-31",
+   "closed": "2026-04-01",
+   "merged": "",
+   "additions": 14593,
+   "deletions": 190,
+   "files": [
+    ".agent/rules/humanizer.md",
+    ".agent/skills/humanizer/README.md",
+    ".agent/skills/humanizer/SKILL.md",
+    ".agent/skills/humanizer/SKILL_PROFESSIONAL.md",
+    ".agent/workflows/humanize.md",
+    ".github/copilot-instructions.md",
+    ".github/workflows/ci.yml",
+    ".gitignore",
+    ".markdownlint.yaml",
+    ".pre-commit-config.yaml",
+    ".vale.ini",
+    ".vscode/humanizer.code-snippets",
+    "AGENTS.md",
+    "QWEN.md",
+    "README.md"
+   ],
+   "themes": [
+    "false_positive",
+    "fact_preservation",
+    "register_academic_technical"
+   ],
+   "primary_theme": "architecture_scope"
+  },
+  {
+   "kind": "pr",
+   "number": 28,
+   "url": "https://github.com/blader/humanizer/pull/28",
+   "title": "feat(track): Skill distribution & validation (Skillshare + AIX)",
+   "state": "closed",
+   "author": "edithatogo",
+   "created": "2026-01-31",
+   "closed": "2026-04-01",
+   "merged": "",
+   "additions": 1312162,
+   "deletions": 190,
+   "files": [
+    ".agent/rules/humanizer.md",
+    ".agent/skills/humanizer/README.md",
+    ".agent/skills/humanizer/SKILL.md",
+    ".agent/skills/humanizer/SKILL_PROFESSIONAL.md",
+    ".agent/skills/humanizer/modules/SKILL_ACADEMIC.md",
+    ".agent/skills/humanizer/modules/SKILL_CORE.md",
+    ".agent/skills/humanizer/modules/SKILL_TECHNICAL.md",
+    ".agent/workflows/humanize.md",
+    ".eslintrc.cjs",
+    ".eslintrc.json",
+    ".github/copilot-instructions.md",
+    ".github/workflows/ci.yml",
+    ".github/workflows/skill-distribution.yml",
+    ".gitignore",
+    ".markdownlint.yaml"
+   ],
+   "themes": [
+    "prompt_injection_safety",
+    "install_compat"
+   ],
+   "primary_theme": "architecture_scope"
+  },
+  {
+   "kind": "pr",
+   "number": 30,
+   "url": "https://github.com/blader/humanizer/pull/30",
+   "title": "feat(skill): implement tiered architecture (v3.0.0)",
+   "state": "closed",
+   "author": "edithatogo",
+   "created": "2026-01-31",
+   "closed": "2026-04-01",
+   "merged": "",
+   "additions": 15509,
+   "deletions": 190,
+   "files": [
+    ".agent/rules/humanizer.md",
+    ".agent/skills/humanizer/README.md",
+    ".agent/skills/humanizer/SKILL.md",
+    ".agent/skills/humanizer/SKILL_PROFESSIONAL.md",
+    ".agent/workflows/humanize.md",
+    ".eslintrc.cjs",
+    ".eslintrc.json",
+    ".github/copilot-instructions.md",
+    ".github/workflows/ci.yml",
+    ".github/workflows/skill-distribution.yml",
+    ".gitignore",
+    ".markdownlint.yaml",
+    ".pre-commit-config.yaml",
+    ".prettierrc",
+    ".vale.ini"
+   ],
+   "themes": [
+    "fact_preservation",
+    "new_pattern"
+   ],
+   "primary_theme": "architecture_scope"
+  },
+  {
+   "kind": "pr",
+   "number": 33,
+   "url": "https://github.com/blader/humanizer/pull/33",
+   "title": "docs: add AdaL installation instructions",
+   "state": "closed",
+   "author": "liyin2015",
+   "created": "2026-02-02",
+   "closed": "2026-04-01",
+   "merged": "",
+   "additions": 8,
+   "deletions": 1,
+   "files": [
+    "README.md"
+   ],
+   "themes": [
+    "prompt_injection_safety",
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "pr",
+   "number": 36,
+   "url": "https://github.com/blader/humanizer/pull/36",
+   "title": "Claude/cowork plugin conversion twf64",
+   "state": "closed",
+   "author": "teslaproduuction",
+   "created": "2026-02-14",
+   "closed": "2026-04-01",
+   "merged": "",
+   "additions": 848,
+   "deletions": 99,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "README.md",
+    "README_RU.md",
+    "WARP.md",
+    "commands/humanizer-ru.md",
+    "commands/humanizer.md",
+    "skills/humanizer-ru/SKILL.md",
+    "skills/humanizer/SKILL.md"
+   ],
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "architecture_scope"
+  },
+  {
+   "kind": "pr",
+   "number": 38,
+   "url": "https://github.com/blader/humanizer/pull/38",
+   "title": "Update WARP.md with straight quotes instead of curly quotes",
+   "state": "closed",
+   "author": "MalteBerlin",
+   "created": "2026-02-20",
+   "closed": "2026-04-01",
+   "merged": "",
+   "additions": 5,
+   "deletions": 5,
+   "files": [
+    "WARP.md"
+   ],
+   "themes": [
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "pr",
+   "number": 39,
+   "url": "https://github.com/blader/humanizer/pull/39",
+   "title": "Add patterns #25-27: persuasive tropes, signposting, fragmented headers",
+   "state": "closed",
+   "author": "jacobjmc",
+   "created": "2026-02-22",
+   "closed": "2026-04-01",
+   "merged": "",
+   "additions": 68,
+   "deletions": 5,
+   "files": [
+    "README.md",
+    "SKILL.md",
+    "WARP.md"
+   ],
+   "themes": [
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 43,
+   "url": "https://github.com/blader/humanizer/pull/43",
+   "title": "Martin tweaks",
+   "state": "closed",
+   "author": "martin-alloy",
+   "created": "2026-02-25",
+   "closed": "2026-02-25",
+   "merged": "",
+   "additions": 39,
+   "deletions": 13,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "architecture_scope"
+  },
+  {
+   "kind": "pr",
+   "number": 44,
+   "url": "https://github.com/blader/humanizer/pull/44",
+   "title": "feat: live Wikipedia sync for auto-updating AI patterns (v2.3.0)",
+   "state": "closed",
+   "author": "justinmassa",
+   "created": "2026-02-26",
+   "closed": "2026-04-01",
+   "merged": "",
+   "additions": 91,
+   "deletions": 5,
+   "files": [
+    ".gitignore",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "evaluation_tooling",
+   "in_depth": true,
+   "assessment": "reject",
+   "reached_main": "no"
+  },
+  {
+   "kind": "pr",
+   "number": 45,
+   "url": "https://github.com/blader/humanizer/pull/45",
+   "title": "fix: move version into metadata block per skill frontmatter spec",
+   "state": "closed",
+   "author": "NoSync",
+   "created": "2026-02-26",
+   "closed": "2026-02-26",
+   "merged": "",
+   "additions": 3,
+   "deletions": 8,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "pr",
+   "number": 47,
+   "url": "https://github.com/blader/humanizer/pull/47",
+   "title": "feat: add OpenCode support",
+   "state": "merged",
+   "author": "rhighs",
+   "created": "2026-02-28",
+   "closed": "2026-04-01",
+   "merged": "2026-04-01",
+   "additions": 35,
+   "deletions": 7,
+   "files": [
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "pr",
+   "number": 49,
+   "url": "https://github.com/blader/humanizer/pull/49",
+   "title": "fix: Claude compatibility",
+   "state": "closed",
+   "author": "fernandosmither",
+   "created": "2026-02-28",
+   "closed": "2026-04-01",
+   "merged": "",
+   "additions": 1,
+   "deletions": 15,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "pr",
+   "number": 51,
+   "url": "https://github.com/blader/humanizer/pull/51",
+   "title": "feat: Claude-specific humanizer rewrite — 34 patterns, severity ranking, mode system",
+   "state": "closed",
+   "author": "app/",
+   "created": "2026-03-08",
+   "closed": "2026-03-19",
+   "merged": "",
+   "additions": 379,
+   "deletions": 314,
+   "files": [
+    "CHANGELOG.md",
+    "SKILL.md",
+    "examples.md"
+   ],
+   "themes": [
+    "fact_preservation",
+    "new_pattern"
+   ],
+   "primary_theme": "architecture_scope"
+  },
+  {
+   "kind": "pr",
+   "number": 52,
+   "url": "https://github.com/blader/humanizer/pull/52",
+   "title": "feat: improve skill review score from 17% to 89%",
+   "state": "closed",
+   "author": "popey",
+   "created": "2026-03-09",
+   "closed": "2026-04-01",
+   "merged": "",
+   "additions": 56,
+   "deletions": 46,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "evaluation",
+    "install_compat"
+   ],
+   "primary_theme": "evaluation_tooling"
+  },
+  {
+   "kind": "pr",
+   "number": 56,
+   "url": "https://github.com/blader/humanizer/pull/56",
+   "title": "feat: add hyphenated word pair overuse pattern (#42)",
+   "state": "merged",
+   "author": "mvanhorn",
+   "created": "2026-03-11",
+   "closed": "2026-03-20",
+   "merged": "2026-03-20",
+   "additions": 19,
+   "deletions": 3,
+   "files": [
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 57,
+   "url": "https://github.com/blader/humanizer/pull/57",
+   "title": "fix: remove horizontal rule separators from SKILL.md (#35)",
+   "state": "merged",
+   "author": "mvanhorn",
+   "created": "2026-03-11",
+   "closed": "2026-03-20",
+   "merged": "2026-03-20",
+   "additions": 0,
+   "deletions": 28,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "fact_preservation",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "docs_maintenance"
+  },
+  {
+   "kind": "pr",
+   "number": 58,
+   "url": "https://github.com/blader/humanizer/pull/58",
+   "title": "docs: add MIT LICENSE file (#7)",
+   "state": "merged",
+   "author": "mvanhorn",
+   "created": "2026-03-11",
+   "closed": "2026-03-20",
+   "merged": "2026-03-20",
+   "additions": 21,
+   "deletions": 0,
+   "files": [
+    "LICENSE"
+   ],
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "docs_maintenance"
+  },
+  {
+   "kind": "pr",
+   "number": 59,
+   "url": "https://github.com/blader/humanizer/pull/59",
+   "title": "docs: add Community Forks section to README",
+   "state": "closed",
+   "author": "marmbiz",
+   "created": "2026-03-17",
+   "closed": "2026-04-01",
+   "merged": "",
+   "additions": 6,
+   "deletions": 0,
+   "files": [
+    "README.md"
+   ],
+   "themes": [
+    "language",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "docs_maintenance"
+  },
+  {
+   "kind": "pr",
+   "number": 61,
+   "url": "https://github.com/blader/humanizer/pull/61",
+   "title": "feat: add Chinese localization / 添加中文支持",
+   "state": "closed",
+   "author": "kevinaimonster",
+   "created": "2026-03-18",
+   "closed": "2026-04-01",
+   "merged": "",
+   "additions": 1,
+   "deletions": 0,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "language",
+    "install_compat"
+   ],
+   "primary_theme": "language",
+   "in_depth": true,
+   "assessment": "adapt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "pr",
+   "number": 62,
+   "url": "https://github.com/blader/humanizer/pull/62",
+   "title": "Updated Readme with better content",
+   "state": "closed",
+   "author": "Magdoub",
+   "created": "2026-03-19",
+   "closed": "2026-03-19",
+   "merged": "",
+   "additions": 496,
+   "deletions": 152,
+   "files": [
+    ".gitignore",
+    "README.md",
+    "WARP.md",
+    "bin/humanizer.js",
+    "package.json",
+    "src/cli.js",
+    "src/prompt.js"
+   ],
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "architecture_scope"
+  },
+  {
+   "kind": "pr",
+   "number": 63,
+   "url": "https://github.com/blader/humanizer/pull/63",
+   "title": "feat: add initial plugin and marketplace configuration files",
+   "state": "closed",
+   "author": "shresthagarwal77",
+   "created": "2026-03-19",
+   "closed": "2026-04-01",
+   "merged": "",
+   "additions": 81,
+   "deletions": 31,
+   "files": [
+    ".claude-plugin/marketplace.json",
+    ".claude-plugin/plugin.json",
+    ".cursor-plugin/plugin.json",
+    "README.md",
+    "skills/humanizer/SKILL.md"
+   ],
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "pr",
+   "number": 64,
+   "url": "https://github.com/blader/humanizer/pull/64",
+   "title": "feat: add voice calibration from writing samples",
+   "state": "merged",
+   "author": "mvanhorn",
+   "created": "2026-03-20",
+   "closed": "2026-04-01",
+   "merged": "2026-04-01",
+   "additions": 39,
+   "deletions": 1,
+   "files": [
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "voice",
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "voice",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "yes (Voice section)"
+  },
+  {
+   "kind": "pr",
+   "number": 65,
+   "url": "https://github.com/blader/humanizer/pull/65",
+   "title": "feat: add pattern scorecard to humanizer output",
+   "state": "closed",
+   "author": "mvanhorn",
+   "created": "2026-03-20",
+   "closed": "2026-04-01",
+   "merged": "",
+   "additions": 18,
+   "deletions": 12,
+   "files": [
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "evaluation_tooling",
+   "in_depth": true,
+   "assessment": "adapt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "pr",
+   "number": 66,
+   "url": "https://github.com/blader/humanizer/pull/66",
+   "title": "Add passive voice, tailing negation, and em dash patterns",
+   "state": "closed",
+   "author": "inancgumus",
+   "created": "2026-03-20",
+   "closed": "2026-04-01",
+   "merged": "",
+   "additions": 63,
+   "deletions": 29,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "voice",
+    "fact_preservation",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 67,
+   "url": "https://github.com/blader/humanizer/pull/67",
+   "title": "feat: v3.0.0 — extend to 31 patterns + six new sections",
+   "state": "closed",
+   "author": "rahul21luhar",
+   "created": "2026-03-22",
+   "closed": "2026-04-01",
+   "merged": "",
+   "additions": 80,
+   "deletions": 0,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "voice",
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 68,
+   "url": "https://github.com/blader/humanizer/pull/68",
+   "title": "feat: add pattern detection script for deterministic scanning",
+   "state": "closed",
+   "author": "Kholtien",
+   "created": "2026-03-23",
+   "closed": "2026-04-01",
+   "merged": "",
+   "additions": 561,
+   "deletions": 17,
+   "files": [
+    "README.md",
+    "SKILL.md",
+    "scripts/detect_patterns.py"
+   ],
+   "themes": [
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "evaluation_tooling",
+   "in_depth": true,
+   "assessment": "adapt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "pr",
+   "number": 69,
+   "url": "https://github.com/blader/humanizer/pull/69",
+   "title": "docs: add real-world before/after reference example",
+   "state": "closed",
+   "author": "Kholtien",
+   "created": "2026-03-23",
+   "closed": "2026-04-01",
+   "merged": "",
+   "additions": 618,
+   "deletions": 17,
+   "files": [
+    "README.md",
+    "SKILL.md",
+    "references/krs_astrology_article_after.txt",
+    "references/krs_astrology_article_before.txt",
+    "scripts/detect_patterns.py"
+   ],
+   "themes": [
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 74,
+   "url": "https://github.com/blader/humanizer/pull/74",
+   "title": "Fix pattern count in WARP.md: 24 → 25",
+   "state": "merged",
+   "author": "marcoenricovd-lang",
+   "created": "2026-03-27",
+   "closed": "2026-04-01",
+   "merged": "2026-04-01",
+   "additions": 1,
+   "deletions": 1,
+   "files": [
+    "WARP.md"
+   ],
+   "themes": [
+    "evaluation",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "pr",
+   "number": 77,
+   "url": "https://github.com/blader/humanizer/pull/77",
+   "title": "Add minor fix for excessive usage of \"actually\" in chatbot output, Fixes #72",
+   "state": "merged",
+   "author": "spiritualhost",
+   "created": "2026-03-30",
+   "closed": "2026-04-01",
+   "merged": "2026-04-01",
+   "additions": 2,
+   "deletions": 2,
+   "files": [
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 79,
+   "url": "https://github.com/blader/humanizer/pull/79",
+   "title": "Integrate remaining prompt updates coherently",
+   "state": "merged",
+   "author": "blader",
+   "created": "2026-04-01",
+   "closed": "2026-04-01",
+   "merged": "2026-04-01",
+   "additions": 64,
+   "deletions": 9,
+   "files": [
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "voice",
+    "new_pattern"
+   ],
+   "primary_theme": "docs_maintenance"
+  },
+  {
+   "kind": "pr",
+   "number": 80,
+   "url": "https://github.com/blader/humanizer/pull/80",
+   "title": "Add passive voice rule to humanizer",
+   "state": "merged",
+   "author": "blader",
+   "created": "2026-04-01",
+   "closed": "2026-04-01",
+   "merged": "2026-04-01",
+   "additions": 49,
+   "deletions": 36,
+   "files": [
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "voice",
+    "new_pattern"
+   ],
+   "primary_theme": "docs_maintenance"
+  },
+  {
+   "kind": "pr",
+   "number": 81,
+   "url": "https://github.com/blader/humanizer/pull/81",
+   "title": "Add pattern 30: Diff-Anchored Writing",
+   "state": "closed",
+   "author": "preference-kim",
+   "created": "2026-04-01",
+   "closed": "2026-05-27",
+   "merged": "",
+   "additions": 20,
+   "deletions": 2,
+   "files": [
+    "README.md",
+    "SKILL.md",
+    "WARP.md"
+   ],
+   "themes": [
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 83,
+   "url": "https://github.com/blader/humanizer/pull/83",
+   "title": "fix: move version to metadata in SKILL.md frontmatter",
+   "state": "closed",
+   "author": "mvanhorn",
+   "created": "2026-04-04",
+   "closed": "2026-05-27",
+   "merged": "",
+   "additions": 4,
+   "deletions": 3,
+   "files": [
+    "SKILL.md",
+    "WARP.md"
+   ],
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "pr",
+   "number": 84,
+   "url": "https://github.com/blader/humanizer/pull/84",
+   "title": "fix: add content preservation rule and strengthen em dash handling",
+   "state": "merged",
+   "author": "mvanhorn",
+   "created": "2026-04-04",
+   "closed": "2026-05-27",
+   "merged": "2026-05-27",
+   "additions": 12,
+   "deletions": 3,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "fact_preservation",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "fact_preservation",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "added then removed in 2.6.0"
+  },
+  {
+   "kind": "pr",
+   "number": 85,
+   "url": "https://github.com/blader/humanizer/pull/85",
+   "title": "Add patterns 30-31, expand rules 9 and 14 (v2.6.0)",
+   "state": "closed",
+   "author": "shoal-rat",
+   "created": "2026-04-04",
+   "closed": "2026-05-27",
+   "merged": "",
+   "additions": 70,
+   "deletions": 8,
+   "files": [
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "register_academic_technical",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 87,
+   "url": "https://github.com/blader/humanizer/pull/87",
+   "title": "Add claude GitHub actions 1775531120630",
+   "state": "closed",
+   "author": "cotapon",
+   "created": "2026-04-07",
+   "closed": "2026-04-07",
+   "merged": "",
+   "additions": 763,
+   "deletions": 517,
+   "files": [
+    ".github/upstream-state.json",
+    ".github/workflows/claude-code-review.yml",
+    ".github/workflows/claude.yml",
+    ".github/workflows/on-sync-merged.yml",
+    ".github/workflows/upstream-sync.yml",
+    "CLAUDE.md",
+    "README.md",
+    "SKILL.md",
+    "WARP.md"
+   ],
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "pr",
+   "number": 88,
+   "url": "https://github.com/blader/humanizer/pull/88",
+   "title": "docs: add CHANGELOG.md",
+   "state": "closed",
+   "author": "marcoenricovd-lang",
+   "created": "2026-04-10",
+   "closed": "2026-04-29",
+   "merged": "",
+   "additions": 23,
+   "deletions": 0,
+   "files": [
+    "CHANGELOG.md"
+   ],
+   "themes": [
+    "voice",
+    "new_pattern"
+   ],
+   "primary_theme": "docs_maintenance"
+  },
+  {
+   "kind": "pr",
+   "number": 89,
+   "url": "https://github.com/blader/humanizer/pull/89",
+   "title": "Improve README setup instructions for Claude Code skill detection",
+   "state": "closed",
+   "author": "Gabriel-Dalton",
+   "created": "2026-04-10",
+   "closed": "2026-05-27",
+   "merged": "",
+   "additions": 1,
+   "deletions": 0,
+   "files": [
+    "README.md"
+   ],
+   "themes": [
+    "evaluation",
+    "prompt_injection_safety",
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "pr",
+   "number": 90,
+   "url": "https://github.com/blader/humanizer/pull/90",
+   "title": "Updaed readme file",
+   "state": "closed",
+   "author": "SacheendraShetty",
+   "created": "2026-04-11",
+   "closed": "2026-05-27",
+   "merged": "",
+   "additions": 1,
+   "deletions": 1,
+   "files": [
+    "README.md"
+   ],
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "pr",
+   "number": 91,
+   "url": "https://github.com/blader/humanizer/pull/91",
+   "title": "Test",
+   "state": "closed",
+   "author": "SacheendraShetty",
+   "created": "2026-04-11",
+   "closed": "2026-05-27",
+   "merged": "",
+   "additions": 2,
+   "deletions": 2,
+   "files": [
+    "README.md"
+   ],
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "pr",
+   "number": 94,
+   "url": "https://github.com/blader/humanizer/pull/94",
+   "title": "feat: add quality scoring, core principles, and 3 wiki-sourced patterns",
+   "state": "closed",
+   "author": "Charpup",
+   "created": "2026-04-15",
+   "closed": "2026-05-27",
+   "merged": "",
+   "additions": 74,
+   "deletions": 0,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "language",
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "evaluation_tooling"
+  },
+  {
+   "kind": "pr",
+   "number": 96,
+   "url": "https://github.com/blader/humanizer/pull/96",
+   "title": "feat: enforce absolute ban on em dashes and en dashes",
+   "state": "closed",
+   "author": "erhanurgun",
+   "created": "2026-04-16",
+   "closed": "2026-05-27",
+   "merged": "",
+   "additions": 23,
+   "deletions": 6,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "register_academic_technical",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 98,
+   "url": "https://github.com/blader/humanizer/pull/98",
+   "title": "feat: AI-iness density pre-check for adaptive pass strength (v2.6.0)",
+   "state": "closed",
+   "author": "adelaidasofia",
+   "created": "2026-04-20",
+   "closed": "2026-05-27",
+   "merged": "",
+   "additions": 37,
+   "deletions": 1,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "voice",
+    "false_positive",
+    "fact_preservation",
+    "new_pattern"
+   ],
+   "primary_theme": "over_editing_adaptive"
+  },
+  {
+   "kind": "pr",
+   "number": 99,
+   "url": "https://github.com/blader/humanizer/pull/99",
+   "title": "Add optional Positive Voice Guide section",
+   "state": "closed",
+   "author": "adelaidasofia",
+   "created": "2026-04-21",
+   "closed": "2026-05-27",
+   "merged": "",
+   "additions": 20,
+   "deletions": 0,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "voice",
+    "new_pattern"
+   ],
+   "primary_theme": "voice",
+   "in_depth": true,
+   "assessment": "adapt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "pr",
+   "number": 102,
+   "url": "https://github.com/blader/humanizer/pull/102",
+   "title": "feat(integrations): add Streamlit UI wrapper for the humanizer skill",
+   "state": "closed",
+   "author": "Rich627",
+   "created": "2026-04-24",
+   "closed": "2026-05-27",
+   "merged": "",
+   "additions": 437,
+   "deletions": 0,
+   "files": [
+    "integrations/streamlit/.dockerignore",
+    "integrations/streamlit/Dockerfile",
+    "integrations/streamlit/README.md",
+    "integrations/streamlit/app.py",
+    "integrations/streamlit/docker-compose.yml",
+    "integrations/streamlit/requirements.txt",
+    "integrations/streamlit/run.sh"
+   ],
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "architecture_scope"
+  },
+  {
+   "kind": "pr",
+   "number": 103,
+   "url": "https://github.com/blader/humanizer/pull/103",
+   "title": "feat: add content-aware first-person experiential voice mode",
+   "state": "closed",
+   "author": "erhanurgun",
+   "created": "2026-04-25",
+   "closed": "2026-05-27",
+   "merged": "",
+   "additions": 164,
+   "deletions": 9,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "voice",
+    "evaluation",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "voice",
+   "in_depth": true,
+   "assessment": "reject",
+   "reached_main": "no"
+  },
+  {
+   "kind": "pr",
+   "number": 106,
+   "url": "https://github.com/blader/humanizer/pull/106",
+   "title": "Add Register Awareness section + register-shifting checkpoint",
+   "state": "closed",
+   "author": "SipengXie2024",
+   "created": "2026-04-27",
+   "closed": "2026-05-27",
+   "merged": "",
+   "additions": 73,
+   "deletions": 24,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "voice",
+    "false_positive",
+    "register_academic_technical",
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "register_domain",
+   "in_depth": true,
+   "assessment": "adapt",
+   "reached_main": "partial (one Voice sentence)"
+  },
+  {
+   "kind": "pr",
+   "number": 108,
+   "url": "https://github.com/blader/humanizer/pull/108",
+   "title": "Add humanizer-classics: book-grounded writing skill (v3 fork)",
+   "state": "closed",
+   "author": "bdevz",
+   "created": "2026-04-29",
+   "closed": "2026-05-27",
+   "merged": "",
+   "additions": 2906,
+   "deletions": 0,
+   "files": [
+    "humanizer-classics/.github/ISSUE_TEMPLATE/new-book.md",
+    "humanizer-classics/.github/ISSUE_TEMPLATE/new-rule.md",
+    "humanizer-classics/CHANGELOG.md",
+    "humanizer-classics/CONTRIBUTING.md",
+    "humanizer-classics/HOW-TO-USE.md",
+    "humanizer-classics/LICENSE",
+    "humanizer-classics/MAINTAINERS.md",
+    "humanizer-classics/README.md",
+    "humanizer-classics/SKILL.md",
+    "humanizer-classics/references/_rule-index.md",
+    "humanizer-classics/references/_template-book-rules.md",
+    "humanizer-classics/references/granola-meeting-transcripts.md",
+    "humanizer-classics/references/hbr-guide-better-business-writing.md",
+    "humanizer-classics/references/strunk-and-white-elements-of-style.md",
+    "humanizer-classics/references/wikipedia-signs-of-ai-writing.md"
+   ],
+   "themes": [
+    "evaluation"
+   ],
+   "primary_theme": "register_domain"
+  },
+  {
+   "kind": "pr",
+   "number": 109,
+   "url": "https://github.com/blader/humanizer/pull/109",
+   "title": "Re-organize the repo to make it directly installable in Pi Coding Agent as an extension",
+   "state": "closed",
+   "author": "vedang",
+   "created": "2026-05-01",
+   "closed": "2026-05-27",
+   "merged": "",
+   "additions": 53,
+   "deletions": 18,
+   "files": [
+    ".gitignore",
+    "README.md",
+    "package.json",
+    "skills/humanizer/SKILL.md"
+   ],
+   "themes": [
+    "prompt_injection_safety",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "pr",
+   "number": 111,
+   "url": "https://github.com/blader/humanizer/pull/111",
+   "title": "Era-aware AI vocabulary breakdown + speculative gap-filling pattern",
+   "state": "closed",
+   "author": "philippdubach",
+   "created": "2026-05-01",
+   "closed": "2026-05-27",
+   "merged": "",
+   "additions": 21,
+   "deletions": 7,
+   "files": [
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 112,
+   "url": "https://github.com/blader/humanizer/pull/112",
+   "title": "Add patterns 30–34: artifacts and contamination from chat UIs",
+   "state": "closed",
+   "author": "philippdubach",
+   "created": "2026-05-01",
+   "closed": "2026-05-27",
+   "merged": "",
+   "additions": 113,
+   "deletions": 2,
+   "files": [
+    "README.md",
+    "SKILL.md",
+    "WARP.md"
+   ],
+   "themes": [
+    "fact_preservation",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 113,
+   "url": "https://github.com/blader/humanizer/pull/113",
+   "title": "Add Detection Guidance: false positives, human-writing signs, LLM idiolects",
+   "state": "merged",
+   "author": "philippdubach",
+   "created": "2026-05-01",
+   "closed": "2026-05-27",
+   "merged": "2026-05-27",
+   "additions": 45,
+   "deletions": 0,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "false_positive",
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "over_editing_adaptive",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "partial (When not to act)"
+  },
+  {
+   "kind": "pr",
+   "number": 114,
+   "url": "https://github.com/blader/humanizer/pull/114",
+   "title": "ci: harden workflows, add zizmor, dependabot, codeowners",
+   "state": "closed",
+   "author": "thilak-rao",
+   "created": "2026-05-07",
+   "closed": "2026-05-07",
+   "merged": "",
+   "additions": 2000,
+   "deletions": 653,
+   "files": [
+    ".github/CODEOWNERS",
+    ".github/ISSUE_TEMPLATE/bug_report.md",
+    ".github/ISSUE_TEMPLATE/feature_request.md",
+    ".github/dependabot.yml",
+    ".github/workflows/lint-skill.yml",
+    ".github/workflows/zizmor.yml",
+    ".gitignore",
+    ".markdownlint.json",
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "CLAUDE.md",
+    "CONTRIBUTING.md",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+   ],
+   "themes": [
+    "prompt_injection_safety"
+   ],
+   "primary_theme": "safety_robustness"
+  },
+  {
+   "kind": "pr",
+   "number": 115,
+   "url": "https://github.com/blader/humanizer/pull/115",
+   "title": "Add AI-iness density pre-check to gate pass strength (closes #93)",
+   "state": "closed",
+   "author": "adelaidasofia",
+   "created": "2026-05-09",
+   "closed": "2026-05-27",
+   "merged": "",
+   "additions": 41,
+   "deletions": 8,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "voice",
+    "false_positive",
+    "new_pattern"
+   ],
+   "primary_theme": "over_editing_adaptive",
+   "in_depth": true,
+   "assessment": "adapt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "pr",
+   "number": 116,
+   "url": "https://github.com/blader/humanizer/pull/116",
+   "title": "Add pattern #30: debunking-pose headings",
+   "state": "closed",
+   "author": "AnthonyDavidAdams",
+   "created": "2026-05-11",
+   "closed": "2026-05-27",
+   "merged": "",
+   "additions": 30,
+   "deletions": 3,
+   "files": [
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 117,
+   "url": "https://github.com/blader/humanizer/pull/117",
+   "title": "Strengthen humanizer factual integrity",
+   "state": "closed",
+   "author": "CoveMB",
+   "created": "2026-05-13",
+   "closed": "2026-05-20",
+   "merged": "",
+   "additions": 451,
+   "deletions": 53,
+   "files": [
+    "README.md",
+    "SKILL.md",
+    "WARP.md",
+    "references/banned-list.md"
+   ],
+   "themes": [
+    "fact_preservation",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "fact_preservation",
+   "in_depth": true,
+   "assessment": "adapt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "pr",
+   "number": 119,
+   "url": "https://github.com/blader/humanizer/pull/119",
+   "title": "docs: clarify shared install path for OpenCode compatibility",
+   "state": "merged",
+   "author": "MackDing",
+   "created": "2026-05-19",
+   "closed": "2026-05-27",
+   "merged": "2026-05-27",
+   "additions": 1,
+   "deletions": 1,
+   "files": [
+    "README.md"
+   ],
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "pr",
+   "number": 120,
+   "url": "https://github.com/blader/humanizer/pull/120",
+   "title": "Minor fixups",
+   "state": "closed",
+   "author": "jeethu",
+   "created": "2026-05-19",
+   "closed": "2026-05-19",
+   "merged": "",
+   "additions": 10537,
+   "deletions": 372,
+   "files": [
+    ".agents/plugins/marketplace.json",
+    ".claude-plugin/marketplace.json",
+    ".github/CODEOWNERS",
+    ".github/ISSUE_TEMPLATE/bug_report.md",
+    ".github/ISSUE_TEMPLATE/feature_request.md",
+    ".github/dependabot.yml",
+    ".github/workflows/lint-skill.yml",
+    ".github/workflows/zizmor.yml",
+    ".gitignore",
+    ".markdownlint.json",
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "CLAUDE.md",
+    "CONTRIBUTING.md",
+    "LICENSE"
+   ],
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "pr",
+   "number": 121,
+   "url": "https://github.com/blader/humanizer/pull/121",
+   "title": "Narrow Section 26 hyphen rule to drop only predicate-position cases",
+   "state": "merged",
+   "author": "Longman006",
+   "created": "2026-05-22",
+   "closed": "2026-05-27",
+   "merged": "2026-05-27",
+   "additions": 3,
+   "deletions": 3,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 123,
+   "url": "https://github.com/blader/humanizer/pull/123",
+   "title": "Clarify voice calibration behavior",
+   "state": "closed",
+   "author": "edonadei",
+   "created": "2026-05-25",
+   "closed": "2026-05-27",
+   "merged": "",
+   "additions": 15,
+   "deletions": 8,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "voice",
+    "new_pattern"
+   ],
+   "primary_theme": "voice",
+   "in_depth": true,
+   "assessment": "adapt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "pr",
+   "number": 124,
+   "url": "https://github.com/blader/humanizer/pull/124",
+   "title": "Add Caliper voice calibration evals",
+   "state": "closed",
+   "author": "edonadei",
+   "created": "2026-05-25",
+   "closed": "2026-05-27",
+   "merged": "",
+   "additions": 269,
+   "deletions": 8,
+   "files": [
+    ".github/workflows/caliper.yml",
+    ".gitignore",
+    "SKILL.md",
+    "evals/README.md",
+    "evals/assert_voice.py",
+    "evals/humanizer-voice-calibration.eval.yaml"
+   ],
+   "themes": [
+    "voice",
+    "evaluation",
+    "install_compat"
+   ],
+   "primary_theme": "voice",
+   "in_depth": true,
+   "assessment": "adapt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "pr",
+   "number": 126,
+   "url": "https://github.com/blader/humanizer/pull/126",
+   "title": "Add §31 conversational rhetorical openers; extend §20 with offer-to-continue closers",
+   "state": "closed",
+   "author": "gounthar",
+   "created": "2026-05-27",
+   "closed": "2026-06-07",
+   "merged": "",
+   "additions": 16,
+   "deletions": 2,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 127,
+   "url": "https://github.com/blader/humanizer/pull/127",
+   "title": "Add pattern 31: reference-markup artifacts",
+   "state": "closed",
+   "author": "philippdubach",
+   "created": "2026-05-28",
+   "closed": "2026-06-07",
+   "merged": "",
+   "additions": 13,
+   "deletions": 0,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "fact_preservation",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 129,
+   "url": "https://github.com/blader/humanizer/pull/129",
+   "title": "Update humanizer to v2.8.0 with heading and list patterns",
+   "state": "closed",
+   "author": "alexastrum",
+   "created": "2026-05-28",
+   "closed": "2026-06-07",
+   "merged": "",
+   "additions": 23,
+   "deletions": 3,
+   "files": [
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 131,
+   "url": "https://github.com/blader/humanizer/pull/131",
+   "title": "maraSKILL.md",
+   "state": "closed",
+   "author": "mrwa0",
+   "created": "2026-05-29",
+   "closed": "2026-06-07",
+   "merged": "",
+   "additions": 3,
+   "deletions": 1,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "pr",
+   "number": 132,
+   "url": "https://github.com/blader/humanizer/pull/132",
+   "title": "docs: add stock phrase guardrail",
+   "state": "closed",
+   "author": "creatornader",
+   "created": "2026-05-29",
+   "closed": "2026-06-07",
+   "merged": "",
+   "additions": 10,
+   "deletions": 9,
+   "files": [
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 133,
+   "url": "https://github.com/blader/humanizer/pull/133",
+   "title": "Update README with installation note for Claude Code",
+   "state": "closed",
+   "author": "Gabriel-Dalton",
+   "created": "2026-05-30",
+   "closed": "2026-06-07",
+   "merged": "",
+   "additions": 2,
+   "deletions": 0,
+   "files": [
+    "README.md"
+   ],
+   "themes": [
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "pr",
+   "number": 134,
+   "url": "https://github.com/blader/humanizer/pull/134",
+   "title": "Add Hermes and OpenClaw skill metadata",
+   "state": "closed",
+   "author": "tmchow",
+   "created": "2026-05-30",
+   "closed": "2026-05-30",
+   "merged": "",
+   "additions": 54,
+   "deletions": 4,
+   "files": [
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "pr",
+   "number": 135,
+   "url": "https://github.com/blader/humanizer/pull/135",
+   "title": "Add Claude Code plugin and marketplace support",
+   "state": "closed",
+   "author": "say8425",
+   "created": "2026-05-31",
+   "closed": "2026-06-07",
+   "merged": "",
+   "additions": 122,
+   "deletions": 2,
+   "files": [
+    ".claude-plugin/marketplace.json",
+    ".claude-plugin/plugin.json",
+    ".omc/state/agent-replay-5c2c5924-fa8f-46fb-ad74-5912a654b72a.jsonl",
+    ".omc/state/mission-state.json",
+    ".omc/state/subagent-tracking.json",
+    "README.md"
+   ],
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "pr",
+   "number": 136,
+   "url": "https://github.com/blader/humanizer/pull/136",
+   "title": "Add detections for manufactured punchlines and aphorism formulas",
+   "state": "closed",
+   "author": "mvanhorn",
+   "created": "2026-05-31",
+   "closed": "2026-06-07",
+   "merged": "",
+   "additions": 30,
+   "deletions": 2,
+   "files": [
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "language",
+    "fact_preservation",
+    "evaluation",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 140,
+   "url": "https://github.com/blader/humanizer/pull/140",
+   "title": "feat: add formatting patterns #31-33 (tables, skipped heading levels, thematic breaks)",
+   "state": "closed",
+   "author": "gounthar",
+   "created": "2026-06-02",
+   "closed": "2026-06-07",
+   "merged": "",
+   "additions": 45,
+   "deletions": 1,
+   "files": [
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 141,
+   "url": "https://github.com/blader/humanizer/pull/141",
+   "title": "Add Chinese government report humanizer variant",
+   "state": "closed",
+   "author": "zray0529-a11y",
+   "created": "2026-06-03",
+   "closed": "2026-06-07",
+   "merged": "",
+   "additions": 237,
+   "deletions": 462,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "language",
+    "register_academic_technical"
+   ],
+   "primary_theme": "language"
+  },
+  {
+   "kind": "pr",
+   "number": 142,
+   "url": "https://github.com/blader/humanizer/pull/142",
+   "title": "v2.6.0: regression-to-the-mean model, detection section, patterns 30-33",
+   "state": "closed",
+   "author": "kwasi701-hash",
+   "created": "2026-06-04",
+   "closed": "2026-06-07",
+   "merged": "",
+   "additions": 112,
+   "deletions": 15,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "fact_preservation",
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 143,
+   "url": "https://github.com/blader/humanizer/pull/143",
+   "title": "Add Codex skill metadata",
+   "state": "closed",
+   "author": "kmfrick",
+   "created": "2026-06-07",
+   "closed": "2026-06-07",
+   "merged": "",
+   "additions": 41,
+   "deletions": 8,
+   "files": [
+    "AGENTS.md",
+    "README.md",
+    "SKILL.md",
+    "agents/openai.yaml"
+   ],
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "pr",
+   "number": 145,
+   "url": "https://github.com/blader/humanizer/pull/145",
+   "title": "Revise README for Humanizer installation instructions",
+   "state": "closed",
+   "author": "nisrulz",
+   "created": "2026-06-10",
+   "closed": "2026-06-29",
+   "merged": "",
+   "additions": 16,
+   "deletions": 24,
+   "files": [
+    "README.md"
+   ],
+   "themes": [
+    "prompt_injection_safety",
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "pr",
+   "number": 147,
+   "url": "https://github.com/blader/humanizer/pull/147",
+   "title": "Extend §13 to cover subjectless fragments from humanizing overcorrection",
+   "state": "closed",
+   "author": "juleslemee",
+   "created": "2026-06-10",
+   "closed": "2026-06-29",
+   "merged": "",
+   "additions": 18,
+   "deletions": 4,
+   "files": [
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "voice",
+    "false_positive",
+    "register_academic_technical",
+    "new_pattern"
+   ],
+   "primary_theme": "over_editing_adaptive"
+  },
+  {
+   "kind": "pr",
+   "number": 151,
+   "url": "https://github.com/blader/humanizer/pull/151",
+   "title": "Add Spanish pattern catalog with automatic language detection (v2.9.0)",
+   "state": "closed",
+   "author": "gdanielwalk",
+   "created": "2026-06-12",
+   "closed": "2026-06-29",
+   "merged": "",
+   "additions": 179,
+   "deletions": 2,
+   "files": [
+    "README.md",
+    "SKILL.md",
+    "references/patrones-espanol.md"
+   ],
+   "themes": [
+    "language",
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "language",
+   "in_depth": true,
+   "assessment": "adapt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "pr",
+   "number": 154,
+   "url": "https://github.com/blader/humanizer/pull/154",
+   "title": "Add secondhand-text exemption to Detection Guidance",
+   "state": "closed",
+   "author": "loewenmaehne",
+   "created": "2026-06-14",
+   "closed": "2026-06-29",
+   "merged": "",
+   "additions": 4,
+   "deletions": 1,
+   "files": [
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "false_positive",
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "over_editing_adaptive",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "yes (199e694)"
+  },
+  {
+   "kind": "pr",
+   "number": 155,
+   "url": "https://github.com/blader/humanizer/pull/155",
+   "title": "Add pattern #34: casual intensifiers and dismissive amplifiers",
+   "state": "closed",
+   "author": "loewenmaehne",
+   "created": "2026-06-14",
+   "closed": "2026-06-29",
+   "merged": "",
+   "additions": 20,
+   "deletions": 2,
+   "files": [
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "fact_preservation",
+    "register_academic_technical",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 157,
+   "url": "https://github.com/blader/humanizer/pull/157",
+   "title": "Plugin packaging",
+   "state": "closed",
+   "author": "saraya209",
+   "created": "2026-06-16",
+   "closed": "2026-06-16",
+   "merged": "",
+   "additions": 992,
+   "deletions": 726,
+   "files": [
+    ".claude-plugin/marketplace.json",
+    ".claude-plugin/plugin.json",
+    ".gitignore",
+    "AGENTS.md",
+    "README.md",
+    "SKILL.md",
+    "references/examples.md",
+    "references/phrases.md",
+    "references/sources.md",
+    "references/structures.md",
+    "references/technical.md"
+   ],
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "pr",
+   "number": 159,
+   "url": "https://github.com/blader/humanizer/pull/159",
+   "title": "Add pattern #34: hallucinated data, fake citations, and fabricated links",
+   "state": "closed",
+   "author": "crossroad-media",
+   "created": "2026-06-19",
+   "closed": "2026-06-29",
+   "merged": "",
+   "additions": 38,
+   "deletions": 7,
+   "files": [
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "fact_preservation",
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "fact_preservation"
+  },
+  {
+   "kind": "pr",
+   "number": 160,
+   "url": "https://github.com/blader/humanizer/pull/160",
+   "title": "Codex plugin metadata",
+   "state": "closed",
+   "author": "saraya209",
+   "created": "2026-06-20",
+   "closed": "2026-06-20",
+   "merged": "",
+   "additions": 1037,
+   "deletions": 722,
+   "files": [
+    ".claude-plugin/marketplace.json",
+    ".claude-plugin/plugin.json",
+    ".codex-plugin/plugin.json",
+    ".gitignore",
+    "AGENTS.md",
+    "README.md",
+    "SKILL.md",
+    "references/examples.md",
+    "references/phrases.md",
+    "references/sources.md",
+    "references/structures.md",
+    "references/technical.md"
+   ],
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "pr",
+   "number": 165,
+   "url": "https://github.com/blader/humanizer/pull/165",
+   "title": "Add Claude Code plugin and marketplace manifests",
+   "state": "closed",
+   "author": "Naam",
+   "created": "2026-06-24",
+   "closed": "2026-06-29",
+   "merged": "",
+   "additions": 49,
+   "deletions": 3,
+   "files": [
+    ".claude-plugin/marketplace.json",
+    ".claude-plugin/plugin.json",
+    "AGENTS.md",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "pr",
+   "number": 166,
+   "url": "https://github.com/blader/humanizer/pull/166",
+   "title": "Add factual-reliability tell and broaden the dash rule",
+   "state": "closed",
+   "author": "karotkriss",
+   "created": "2026-06-28",
+   "closed": "2026-06-29",
+   "merged": "",
+   "additions": 51,
+   "deletions": 15,
+   "files": [
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "fact_preservation",
+    "new_pattern"
+   ],
+   "primary_theme": "fact_preservation"
+  },
+  {
+   "kind": "pr",
+   "number": 167,
+   "url": "https://github.com/blader/humanizer/pull/167",
+   "title": "feat: add Universal Audience Appeals detection pattern",
+   "state": "closed",
+   "author": "mvanhorn",
+   "created": "2026-06-28",
+   "closed": "2026-06-29",
+   "merged": "",
+   "additions": 20,
+   "deletions": 2,
+   "files": [
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 169,
+   "url": "https://github.com/blader/humanizer/pull/169",
+   "title": "feat: add GitHub Copilot CLI install support",
+   "state": "closed",
+   "author": "1fanwang",
+   "created": "2026-06-30",
+   "closed": "2026-07-22",
+   "merged": "",
+   "additions": 54,
+   "deletions": 1,
+   "files": [
+    ".github/plugin/marketplace.json",
+    ".github/plugin/plugin.json",
+    ".github/skills/humanizer/SKILL.md",
+    "AGENTS.md",
+    "README.md"
+   ],
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "pr",
+   "number": 171,
+   "url": "https://github.com/blader/humanizer/pull/171",
+   "title": "Add catalog-colon writing pattern",
+   "state": "closed",
+   "author": "creatornader",
+   "created": "2026-07-02",
+   "closed": "2026-07-22",
+   "merged": "",
+   "additions": 28,
+   "deletions": 7,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "AGENTS.md",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "language",
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 175,
+   "url": "https://github.com/blader/humanizer/pull/175",
+   "title": "docs: fix curly-quotes example in README pattern table",
+   "state": "merged",
+   "author": "NoahBrr",
+   "created": "2026-07-03",
+   "closed": "2026-07-22",
+   "merged": "2026-07-22",
+   "additions": 1,
+   "deletions": 1,
+   "files": [
+    "README.md"
+   ],
+   "themes": [
+    "new_pattern"
+   ],
+   "primary_theme": "docs_maintenance"
+  },
+  {
+   "kind": "pr",
+   "number": 177,
+   "url": "https://github.com/blader/humanizer/pull/177",
+   "title": "Add pasted-output artifact patterns: search/citation scaffolding tags and leftover placeholders (#34-35)",
+   "state": "closed",
+   "author": "PaulOgier",
+   "created": "2026-07-07",
+   "closed": "2026-07-22",
+   "merged": "",
+   "additions": 42,
+   "deletions": 3,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "fact_preservation",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 178,
+   "url": "https://github.com/blader/humanizer/pull/178",
+   "title": "feat(humanizer): weekly evolution v2.9.0 - 2 new patterns added",
+   "state": "closed",
+   "author": "Jojocherche",
+   "created": "2026-07-07",
+   "closed": "2026-07-07",
+   "merged": "",
+   "additions": 111,
+   "deletions": 6,
+   "files": [
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "language",
+    "voice",
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 179,
+   "url": "https://github.com/blader/humanizer/pull/179",
+   "title": "Add bilingual German module (KI-Deutsch, G1-G16) on top of v2.8.2",
+   "state": "closed",
+   "author": "LDC1101",
+   "created": "2026-07-08",
+   "closed": "2026-07-22",
+   "merged": "",
+   "additions": 192,
+   "deletions": 11,
+   "files": [
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "language",
+    "voice",
+    "register_academic_technical",
+    "evaluation",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "language",
+   "in_depth": true,
+   "assessment": "adapt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "pr",
+   "number": 180,
+   "url": "https://github.com/blader/humanizer/pull/180",
+   "title": "Update SKILL.md description: More efficient loading of the skill with progressive disclosure",
+   "state": "closed",
+   "author": "DanCRichards",
+   "created": "2026-07-08",
+   "closed": "2026-07-22",
+   "merged": "",
+   "additions": 19,
+   "deletions": 6,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "pr",
+   "number": 181,
+   "url": "https://github.com/blader/humanizer/pull/181",
+   "title": "Academic endash exception",
+   "state": "closed",
+   "author": "hztopcu",
+   "created": "2026-07-09",
+   "closed": "2026-07-22",
+   "merged": "",
+   "additions": 22,
+   "deletions": 4,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "SKILL.md"
+   ],
+   "themes": [
+    "register_academic_technical",
+    "new_pattern"
+   ],
+   "primary_theme": "register_domain",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "pr",
+   "number": 182,
+   "url": "https://github.com/blader/humanizer/pull/182",
+   "title": "Hztopcu patch 1",
+   "state": "closed",
+   "author": "hztopcu",
+   "created": "2026-07-09",
+   "closed": "2026-07-22",
+   "merged": "",
+   "additions": 22,
+   "deletions": 4,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "SKILL.md"
+   ],
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "register_domain"
+  },
+  {
+   "kind": "pr",
+   "number": 185,
+   "url": "https://github.com/blader/humanizer/pull/185",
+   "title": "Add patterns 34-35: echo reversal closers and hollow declarative closers",
+   "state": "closed",
+   "author": "cuttle-agent",
+   "created": "2026-07-14",
+   "closed": "2026-07-14",
+   "merged": "",
+   "additions": 20,
+   "deletions": 0,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 188,
+   "url": "https://github.com/blader/humanizer/pull/188",
+   "title": "Expose the skill to the Claude Code plugin manager (add skills/humanizer/SKILL.md)",
+   "state": "closed",
+   "author": "luan-vsd",
+   "created": "2026-07-21",
+   "closed": "2026-07-22",
+   "merged": "",
+   "additions": 622,
+   "deletions": 0,
+   "files": [
+    "skills/humanizer/SKILL.md"
+   ],
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat",
+   "in_depth": true,
+   "assessment": "reject",
+   "reached_main": "no"
+  },
+  {
+   "kind": "pr",
+   "number": 189,
+   "url": "https://github.com/blader/humanizer/pull/189",
+   "title": "Add no-fabrication rule and invocation modes (v2.9.0)",
+   "state": "merged",
+   "author": "blader",
+   "created": "2026-07-22",
+   "closed": "2026-07-22",
+   "merged": "2026-07-22",
+   "additions": 51,
+   "deletions": 21,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "language",
+    "fact_preservation",
+    "new_pattern"
+   ],
+   "primary_theme": "fact_preservation",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "reverted by #331"
+  },
+  {
+   "kind": "pr",
+   "number": 190,
+   "url": "https://github.com/blader/humanizer/pull/190",
+   "title": "Add annotated-link / definition exception to the em dash rule (#14)",
+   "state": "closed",
+   "author": "pfstr",
+   "created": "2026-07-22",
+   "closed": "2026-08-17",
+   "merged": "",
+   "additions": 17,
+   "deletions": 3,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "register_academic_technical",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 191,
+   "url": "https://github.com/blader/humanizer/pull/191",
+   "title": "Split pattern examples into PATTERNS.md; trim description",
+   "state": "closed",
+   "author": "dsc-pliancy",
+   "created": "2026-07-23",
+   "closed": "2026-08-17",
+   "merged": "",
+   "additions": 373,
+   "deletions": 206,
+   "files": [
+    ".claude-plugin/plugin.json",
+    ".gitignore",
+    "AGENTS.md",
+    "PATTERNS.md",
+    "README.md",
+    "SKILL.md",
+    "scripts/validate-package.py"
+   ],
+   "themes": [
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "pr",
+   "number": 192,
+   "url": "https://github.com/blader/humanizer/pull/192",
+   "title": "Extend §7 AI vocabulary with \"quietly\"",
+   "state": "merged",
+   "author": "wilu222",
+   "created": "2026-07-24",
+   "closed": "2026-08-17",
+   "merged": "2026-08-17",
+   "additions": 2,
+   "deletions": 2,
+   "files": [
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 196,
+   "url": "https://github.com/blader/humanizer/pull/196",
+   "title": "Add pattern 34 (vague \"This\" back-references) and a mechanical final scan (v2.10.0)",
+   "state": "closed",
+   "author": "spctr007",
+   "created": "2026-07-28",
+   "closed": "2026-08-17",
+   "merged": "",
+   "additions": 28,
+   "deletions": 12,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "AGENTS.md",
+    "README.md",
+    "SKILL.md",
+    "scripts/validate-package.py"
+   ],
+   "themes": [
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 197,
+   "url": "https://github.com/blader/humanizer/pull/197",
+   "title": "Rehumanize",
+   "state": "closed",
+   "author": "mundij01",
+   "created": "2026-07-28",
+   "closed": "2026-07-28",
+   "merged": "",
+   "additions": 337,
+   "deletions": 161,
+   "files": [
+    ".claude-plugin/plugin.json",
+    ".gitignore",
+    "AGENTS.md",
+    "README.md",
+    "SKILL.md",
+    "references/examples.md",
+    "scripts/validate-package.py"
+   ],
+   "themes": [
+    "voice"
+   ],
+   "primary_theme": "architecture_scope"
+  },
+  {
+   "kind": "pr",
+   "number": 200,
+   "url": "https://github.com/blader/humanizer/pull/200",
+   "title": "Add advanced anti-detector exploits section to SKILL.md",
+   "state": "closed",
+   "author": "Karang1908",
+   "created": "2026-07-29",
+   "closed": "2026-08-17",
+   "merged": "",
+   "additions": 36,
+   "deletions": 0,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "evaluation"
+   ],
+   "primary_theme": "detector_evasion",
+   "in_depth": true,
+   "assessment": "reject",
+   "reached_main": "no"
+  },
+  {
+   "kind": "pr",
+   "number": 201,
+   "url": "https://github.com/blader/humanizer/pull/201",
+   "title": "feat: add pattern 34 for abrupt idea shifts",
+   "state": "closed",
+   "author": "SomSamantray",
+   "created": "2026-08-01",
+   "closed": "2026-08-17",
+   "merged": "",
+   "additions": 23,
+   "deletions": 8,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "AGENTS.md",
+    "README.md",
+    "SKILL.md",
+    "scripts/validate-package.py"
+   ],
+   "themes": [
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 204,
+   "url": "https://github.com/blader/humanizer/pull/204",
+   "title": "docs: add Localization section stating the separate-repo policy",
+   "state": "closed",
+   "author": "jiji262",
+   "created": "2026-08-01",
+   "closed": "2026-08-17",
+   "merged": "",
+   "additions": 6,
+   "deletions": 0,
+   "files": [
+    "README.md"
+   ],
+   "themes": [
+    "language",
+    "register_academic_technical",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "language",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "pr",
+   "number": 205,
+   "url": "https://github.com/blader/humanizer/pull/205",
+   "title": "Add pluggable language packs, starting with Arabic (v2.10.0)",
+   "state": "closed",
+   "author": "AHMED-HOMISHAN",
+   "created": "2026-08-02",
+   "closed": "2026-08-17",
+   "merged": "",
+   "additions": 311,
+   "deletions": 10,
+   "files": [
+    ".claude-plugin/marketplace.json",
+    ".claude-plugin/plugin.json",
+    "AGENTS.md",
+    "README.md",
+    "SKILL.md",
+    "languages/TEMPLATE.md",
+    "languages/ar.md",
+    "scripts/validate-package.py"
+   ],
+   "themes": [
+    "language",
+    "fact_preservation",
+    "new_pattern"
+   ],
+   "primary_theme": "language",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "pr",
+   "number": 207,
+   "url": "https://github.com/blader/humanizer/pull/207",
+   "title": "Add shadowboxing and editorial scar tissue patterns (v2.10.0)",
+   "state": "merged",
+   "author": "WesleyDickens",
+   "created": "2026-08-02",
+   "closed": "2026-08-17",
+   "merged": "2026-08-17",
+   "additions": 39,
+   "deletions": 10,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "AGENTS.md",
+    "README.md",
+    "SKILL.md",
+    "scripts/validate-package.py"
+   ],
+   "themes": [
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 208,
+   "url": "https://github.com/blader/humanizer/pull/208",
+   "title": "Add pattern #34 for invisible-context defenses",
+   "state": "closed",
+   "author": "sstockdev",
+   "created": "2026-08-02",
+   "closed": "2026-08-17",
+   "merged": "",
+   "additions": 21,
+   "deletions": 9,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "README.md",
+    "SKILL.md",
+    "scripts/validate-package.py"
+   ],
+   "themes": [
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 209,
+   "url": "https://github.com/blader/humanizer/pull/209",
+   "title": "Extend pattern 11 to cover repeated sentence openings (v2.9.2)",
+   "state": "merged",
+   "author": "somtri",
+   "created": "2026-08-03",
+   "closed": "2026-08-17",
+   "merged": "2026-08-17",
+   "additions": 14,
+   "deletions": 6,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 211,
+   "url": "https://github.com/blader/humanizer/pull/211",
+   "title": "Add patterns 34-35: uniform sentence and paragraph length",
+   "state": "closed",
+   "author": "MCKRUZ",
+   "created": "2026-08-05",
+   "closed": "2026-08-17",
+   "merged": "",
+   "additions": 51,
+   "deletions": 10,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "AGENTS.md",
+    "README.md",
+    "SKILL.md",
+    "scripts/validate-package.py"
+   ],
+   "themes": [
+    "false_positive",
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "evaluation_tooling",
+   "in_depth": true,
+   "assessment": "adapt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "pr",
+   "number": 213,
+   "url": "https://github.com/blader/humanizer/pull/213",
+   "title": "Eliminated ChatGPT complaint",
+   "state": "closed",
+   "author": "full-stack-ex",
+   "created": "2026-08-10",
+   "closed": "2026-08-17",
+   "merged": "",
+   "additions": 3,
+   "deletions": 2,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "pr",
+   "number": 214,
+   "url": "https://github.com/blader/humanizer/pull/214",
+   "title": "fix: read package files as UTF-8 in validate-package.py",
+   "state": "merged",
+   "author": "tfc-droid",
+   "created": "2026-08-10",
+   "closed": "2026-08-17",
+   "merged": "2026-08-17",
+   "additions": 3,
+   "deletions": 3,
+   "files": [
+    "scripts/validate-package.py"
+   ],
+   "themes": [
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "safety_robustness"
+  },
+  {
+   "kind": "pr",
+   "number": 215,
+   "url": "https://github.com/blader/humanizer/pull/215",
+   "title": "Add \"gated\" overuse pattern (v2.8.0)",
+   "state": "closed",
+   "author": "vojtechzicha",
+   "created": "2026-08-11",
+   "closed": "2026-08-17",
+   "merged": "",
+   "additions": 19,
+   "deletions": 4,
+   "files": [
+    "AGENTS.md",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "false_positive",
+    "register_academic_technical",
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 216,
+   "url": "https://github.com/blader/humanizer/pull/216",
+   "title": "Add claude GitHub actions 1786535544030",
+   "state": "closed",
+   "author": "Edspan41",
+   "created": "2026-08-12",
+   "closed": "2026-08-17",
+   "merged": "",
+   "additions": 94,
+   "deletions": 0,
+   "files": [
+    ".github/workflows/claude-code-review.yml",
+    ".github/workflows/claude.yml"
+   ],
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "pr",
+   "number": 217,
+   "url": "https://github.com/blader/humanizer/pull/217",
+   "title": "Add Korean adaptation link to README",
+   "state": "closed",
+   "author": "IsaacEryn",
+   "created": "2026-08-13",
+   "closed": "2026-08-17",
+   "merged": "",
+   "additions": 4,
+   "deletions": 0,
+   "files": [
+    "README.md"
+   ],
+   "themes": [
+    "language",
+    "fact_preservation",
+    "new_pattern"
+   ],
+   "primary_theme": "language"
+  },
+  {
+   "kind": "pr",
+   "number": 218,
+   "url": "https://github.com/blader/humanizer/pull/218",
+   "title": "Add per-language files and casual-register shorthand pattern",
+   "state": "closed",
+   "author": "Kutomore",
+   "created": "2026-08-15",
+   "closed": "2026-08-17",
+   "merged": "",
+   "additions": 72,
+   "deletions": 2,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "README.md",
+    "SKILL.md",
+    "languages/README.md",
+    "languages/pt-br.md"
+   ],
+   "themes": [
+    "language",
+    "voice",
+    "register_academic_technical",
+    "new_pattern"
+   ],
+   "primary_theme": "language",
+   "in_depth": true,
+   "assessment": "adapt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "pr",
+   "number": 219,
+   "url": "https://github.com/blader/humanizer/pull/219",
+   "title": "Broaden §28 to catch casual-register signposting",
+   "state": "merged",
+   "author": "Kutomore",
+   "created": "2026-08-15",
+   "closed": "2026-08-17",
+   "merged": "2026-08-17",
+   "additions": 8,
+   "deletions": 4,
+   "files": [
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "language",
+    "voice",
+    "register_academic_technical",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 223,
+   "url": "https://github.com/blader/humanizer/pull/223",
+   "title": "Rewrite Humanizer in Plain Language",
+   "state": "merged",
+   "author": "blader",
+   "created": "2026-08-17",
+   "closed": "2026-08-17",
+   "merged": "2026-08-17",
+   "additions": 318,
+   "deletions": 271,
+   "files": [
+    ".claude-plugin/marketplace.json",
+    ".claude-plugin/plugin.json",
+    ".github/workflows/validate.yml",
+    "AGENTS.md",
+    "README.md",
+    "SKILL.md",
+    "agents/openai.yaml",
+    "scripts/validate-package.py"
+   ],
+   "themes": [
+    "language",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "docs_maintenance"
+  },
+  {
+   "kind": "pr",
+   "number": 226,
+   "url": "https://github.com/blader/humanizer/pull/226",
+   "title": "Fix Claude Desktop ZIP uploads (v2.11.1)",
+   "state": "merged",
+   "author": "blader",
+   "created": "2026-08-18",
+   "closed": "2026-08-18",
+   "merged": "2026-08-18",
+   "additions": 90,
+   "deletions": 3,
+   "files": [
+    ".claude-plugin/plugin.json",
+    ".github/workflows/release.yml",
+    ".github/workflows/validate.yml",
+    "AGENTS.md",
+    "README.md",
+    "SKILL.md",
+    "scripts/build-skill-zip.py"
+   ],
+   "themes": [
+    "fact_preservation",
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "pr",
+   "number": 230,
+   "url": "https://github.com/blader/humanizer/pull/230",
+   "title": "Simplify Humanizer packaging and README",
+   "state": "merged",
+   "author": "blader",
+   "created": "2026-08-19",
+   "closed": "2026-08-19",
+   "merged": "2026-08-19",
+   "additions": 60,
+   "deletions": 171,
+   "files": [
+    ".claude-plugin/marketplace.json",
+    ".claude-plugin/plugin.json",
+    ".github/workflows/release.yml",
+    ".github/workflows/validate.yml",
+    "AGENTS.md",
+    "README.md",
+    "SKILL.md",
+    "scripts/build-skill-zip.py",
+    "scripts/validate-package.py",
+    "skills/humanizer/SKILL.md"
+   ],
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "pr",
+   "number": 231,
+   "url": "https://github.com/blader/humanizer/pull/231",
+   "title": "Humanize README prose",
+   "state": "merged",
+   "author": "blader",
+   "created": "2026-08-19",
+   "closed": "2026-08-19",
+   "merged": "2026-08-19",
+   "additions": 19,
+   "deletions": 25,
+   "files": [
+    "README.md"
+   ],
+   "themes": [
+    "fact_preservation",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "docs_maintenance"
+  },
+  {
+   "kind": "pr",
+   "number": 232,
+   "url": "https://github.com/blader/humanizer/pull/232",
+   "title": "Add DOCX edit mode and stricter hyphenation rules",
+   "state": "closed",
+   "author": "AxelRolov",
+   "created": "2026-08-20",
+   "closed": "2026-08-20",
+   "merged": "",
+   "additions": 43,
+   "deletions": 11,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "new_pattern"
+   ],
+   "primary_theme": "safety_robustness"
+  },
+  {
+   "kind": "pr",
+   "number": 233,
+   "url": "https://github.com/blader/humanizer/pull/233",
+   "title": "Fix example rewrites that invent facts (v2.11.3)",
+   "state": "closed",
+   "author": "Scott-Emberson",
+   "created": "2026-08-20",
+   "closed": "2026-09-06",
+   "merged": "",
+   "additions": 6,
+   "deletions": 5,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "fact_preservation",
+    "new_pattern"
+   ],
+   "primary_theme": "fact_preservation",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "pr",
+   "number": 234,
+   "url": "https://github.com/blader/humanizer/pull/234",
+   "title": "Pin CI dependencies to exact versions and commit SHAs",
+   "state": "merged",
+   "author": "Scott-Emberson",
+   "created": "2026-08-20",
+   "closed": "2026-09-06",
+   "merged": "2026-09-06",
+   "additions": 4,
+   "deletions": 4,
+   "files": [
+    ".github/workflows/validate.yml"
+   ],
+   "themes": [
+    "prompt_injection_safety",
+    "install_compat"
+   ],
+   "primary_theme": "safety_robustness"
+  },
+  {
+   "kind": "pr",
+   "number": 235,
+   "url": "https://github.com/blader/humanizer/pull/235",
+   "title": "Sync pattern grouping and protect inline code spans",
+   "state": "merged",
+   "author": "Scott-Emberson",
+   "created": "2026-08-20",
+   "closed": "2026-09-06",
+   "merged": "2026-09-06",
+   "additions": 10,
+   "deletions": 3,
+   "files": [
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "docs_maintenance"
+  },
+  {
+   "kind": "pr",
+   "number": 236,
+   "url": "https://github.com/blader/humanizer/pull/236",
+   "title": "Make the final self-check agree with the removal patterns",
+   "state": "merged",
+   "author": "Scott-Emberson",
+   "created": "2026-08-20",
+   "closed": "2026-09-06",
+   "merged": "2026-09-06",
+   "additions": 3,
+   "deletions": 3,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "new_pattern"
+   ],
+   "primary_theme": "docs_maintenance"
+  },
+  {
+   "kind": "pr",
+   "number": 237,
+   "url": "https://github.com/blader/humanizer/pull/237",
+   "title": "Harden validate-package.py and document agents/openai.yaml",
+   "state": "merged",
+   "author": "Scott-Emberson",
+   "created": "2026-08-20",
+   "closed": "2026-09-06",
+   "merged": "2026-09-06",
+   "additions": 25,
+   "deletions": 10,
+   "files": [
+    "AGENTS.md",
+    "scripts/validate-package.py"
+   ],
+   "themes": [
+    "language",
+    "prompt_injection_safety",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "safety_robustness",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "yes"
+  },
+  {
+   "kind": "pr",
+   "number": 239,
+   "url": "https://github.com/blader/humanizer/pull/239",
+   "title": "Fix formatting for plugin installation commands",
+   "state": "closed",
+   "author": "cassmtnr",
+   "created": "2026-08-20",
+   "closed": "2026-08-25",
+   "merged": "",
+   "additions": 3,
+   "deletions": 0,
+   "files": [
+    "README.md"
+   ],
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "pr",
+   "number": 240,
+   "url": "https://github.com/blader/humanizer/pull/240",
+   "title": "Extend watch lists with recycled emphasis and hook tells",
+   "state": "merged",
+   "author": "Scott-Emberson",
+   "created": "2026-08-20",
+   "closed": "2026-09-06",
+   "merged": "2026-09-06",
+   "additions": 7,
+   "deletions": 5,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "fact_preservation",
+    "register_academic_technical",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 242,
+   "url": "https://github.com/blader/humanizer/pull/242",
+   "title": "Add Chinese guidance for “不是……而是……”",
+   "state": "closed",
+   "author": "BrantonLiu",
+   "created": "2026-08-21",
+   "closed": "2026-09-06",
+   "merged": "",
+   "additions": 18,
+   "deletions": 3,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "language",
+    "fact_preservation",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "language",
+   "in_depth": true,
+   "assessment": "adapt",
+   "reached_main": "partial: one sentence in section 1"
+  },
+  {
+   "kind": "pr",
+   "number": 244,
+   "url": "https://github.com/blader/humanizer/pull/244",
+   "title": "Add six discourse patterns for story shape (#36-41)",
+   "state": "closed",
+   "author": "zarubinvibe",
+   "created": "2026-08-24",
+   "closed": "2026-09-06",
+   "merged": "",
+   "additions": 89,
+   "deletions": 17,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "AGENTS.md",
+    "README.md",
+    "SKILL.md",
+    "scripts/validate-package.py"
+   ],
+   "themes": [
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 245,
+   "url": "https://github.com/blader/humanizer/pull/245",
+   "title": "Strengthen guidance against repetitive not-X-but-Y phrasing",
+   "state": "merged",
+   "author": "mauro-mascia",
+   "created": "2026-08-26",
+   "closed": "2026-09-06",
+   "merged": "2026-09-06",
+   "additions": 12,
+   "deletions": 4,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "fact_preservation",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 246,
+   "url": "https://github.com/blader/humanizer/pull/246",
+   "title": "Add patterns 36-40 from real-world AI-writing review",
+   "state": "closed",
+   "author": "MCKRUZ",
+   "created": "2026-08-27",
+   "closed": "2026-09-06",
+   "merged": "",
+   "additions": 57,
+   "deletions": 11,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "AGENTS.md",
+    "README.md",
+    "SKILL.md",
+    "scripts/validate-package.py"
+   ],
+   "themes": [
+    "fact_preservation",
+    "register_academic_technical",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 248,
+   "url": "https://github.com/blader/humanizer/pull/248",
+   "title": "Adds patterns for unclear pronouns and label fragments",
+   "state": "closed",
+   "author": "austinderrick",
+   "created": "2026-08-28",
+   "closed": "2026-09-06",
+   "merged": "",
+   "additions": 34,
+   "deletions": 10,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "AGENTS.md",
+    "README.md",
+    "SKILL.md",
+    "scripts/validate-package.py"
+   ],
+   "themes": [
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 249,
+   "url": "https://github.com/blader/humanizer/pull/249",
+   "title": "perf: condense false positive guidance section",
+   "state": "closed",
+   "author": "zyood-ai",
+   "created": "2026-08-29",
+   "closed": "2026-09-06",
+   "merged": "",
+   "additions": 1,
+   "deletions": 22,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "false_positive"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 251,
+   "url": "https://github.com/blader/humanizer/pull/251",
+   "title": "Group patterns 26-35 under their own section (v2.11.3)",
+   "state": "closed",
+   "author": "akshath-raj",
+   "created": "2026-08-30",
+   "closed": "2026-09-06",
+   "merged": "",
+   "additions": 20,
+   "deletions": 12,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "false_positive",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "docs_maintenance"
+  },
+  {
+   "kind": "pr",
+   "number": 253,
+   "url": "https://github.com/blader/humanizer/pull/253",
+   "title": "Add patterns 36-38: population claims, hedge-and-overstate, unearned superlatives",
+   "state": "closed",
+   "author": "axjasf",
+   "created": "2026-09-01",
+   "closed": "2026-09-01",
+   "merged": "",
+   "additions": 41,
+   "deletions": 6,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "evaluation",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 254,
+   "url": "https://github.com/blader/humanizer/pull/254",
+   "title": "2.12.0: port local additions onto upstream v2.11.2",
+   "state": "closed",
+   "author": "bltg85",
+   "created": "2026-09-01",
+   "closed": "2026-09-01",
+   "merged": "",
+   "additions": 264,
+   "deletions": 14,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "BASELINE-PROMPTS.md",
+    "README.md",
+    "SKILL.md",
+    "scripts/validate-package.py"
+   ],
+   "themes": [
+    "fact_preservation",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 255,
+   "url": "https://github.com/blader/humanizer/pull/255",
+   "title": "Add pattern: unearned superlatives",
+   "state": "closed",
+   "author": "axjasf",
+   "created": "2026-09-01",
+   "closed": "2026-09-06",
+   "merged": "",
+   "additions": 15,
+   "deletions": 4,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "fact_preservation",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 256,
+   "url": "https://github.com/blader/humanizer/pull/256",
+   "title": "Add pattern: hedge then overstate",
+   "state": "closed",
+   "author": "axjasf",
+   "created": "2026-09-01",
+   "closed": "2026-09-06",
+   "merged": "",
+   "additions": 15,
+   "deletions": 4,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 258,
+   "url": "https://github.com/blader/humanizer/pull/258",
+   "title": "Reject top-level version in package validation",
+   "state": "merged",
+   "author": "Ftgn-dpA",
+   "created": "2026-09-03",
+   "closed": "2026-09-06",
+   "merged": "2026-09-06",
+   "additions": 1,
+   "deletions": 1,
+   "files": [
+    "scripts/validate-package.py"
+   ],
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "safety_robustness"
+  },
+  {
+   "kind": "pr",
+   "number": 259,
+   "url": "https://github.com/blader/humanizer/pull/259",
+   "title": "Add pattern: metaphor in place of a plain phrase",
+   "state": "closed",
+   "author": "mercurialsolo",
+   "created": "2026-09-03",
+   "closed": "2026-09-06",
+   "merged": "",
+   "additions": 13,
+   "deletions": 2,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 261,
+   "url": "https://github.com/blader/humanizer/pull/261",
+   "title": "feat: add an inspect-only writing audit",
+   "state": "closed",
+   "author": "mvanhorn",
+   "created": "2026-09-03",
+   "closed": "2026-09-06",
+   "merged": "",
+   "additions": 64,
+   "deletions": 5,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "README.md",
+    "SKILL.md",
+    "agents/openai.yaml",
+    "scripts/validate-package.py"
+   ],
+   "themes": [
+    "language",
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "architecture_scope",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "pr",
+   "number": 262,
+   "url": "https://github.com/blader/humanizer/pull/262",
+   "title": "feat: add a multi-document voice and consistency pass",
+   "state": "closed",
+   "author": "mvanhorn",
+   "created": "2026-09-03",
+   "closed": "2026-09-06",
+   "merged": "",
+   "additions": 62,
+   "deletions": 4,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "README.md",
+    "SKILL.md",
+    "agents/openai.yaml",
+    "scripts/validate-package.py"
+   ],
+   "themes": [
+    "voice",
+    "fact_preservation",
+    "evaluation",
+    "prompt_injection_safety",
+    "install_compat"
+   ],
+   "primary_theme": "voice",
+   "in_depth": true,
+   "assessment": "adapt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "pr",
+   "number": 264,
+   "url": "https://github.com/blader/humanizer/pull/264",
+   "title": "Preserve ranking and simultaneity claims",
+   "state": "merged",
+   "author": "RoopakBRK",
+   "created": "2026-09-05",
+   "closed": "2026-09-06",
+   "merged": "2026-09-06",
+   "additions": 4,
+   "deletions": 3,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "fact_preservation"
+   ],
+   "primary_theme": "fact_preservation",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "yes"
+  },
+  {
+   "kind": "pr",
+   "number": 266,
+   "url": "https://github.com/blader/humanizer/pull/266",
+   "title": "Catch AI patterns that appear across a whole draft",
+   "state": "closed",
+   "author": "vivekkartha",
+   "created": "2026-09-05",
+   "closed": "2026-09-06",
+   "merged": "",
+   "additions": 169,
+   "deletions": 25,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "AGENTS.md",
+    "README.md",
+    "SKILL.md",
+    "scripts/validate-package.py"
+   ],
+   "themes": [
+    "prompt_injection_safety",
+    "new_pattern"
+   ],
+   "primary_theme": "architecture_scope",
+   "in_depth": true,
+   "assessment": "adapt",
+   "reached_main": "partial (step 1 sentence)"
+  },
+  {
+   "kind": "pr",
+   "number": 267,
+   "url": "https://github.com/blader/humanizer/pull/267",
+   "title": "feat: preserve marketing structure when humanizing",
+   "state": "closed",
+   "author": "dakshagrawa",
+   "created": "2026-09-05",
+   "closed": "2026-09-06",
+   "merged": "",
+   "additions": 15,
+   "deletions": 2,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "fact_preservation",
+    "register_academic_technical",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "register_domain",
+   "in_depth": true,
+   "assessment": "adapt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "pr",
+   "number": 268,
+   "url": "https://github.com/blader/humanizer/pull/268",
+   "title": "ci: add PR validators",
+   "state": "closed",
+   "author": "vivekkartha",
+   "created": "2026-09-06",
+   "closed": "2026-09-06",
+   "merged": "",
+   "additions": 9,
+   "deletions": 8,
+   "files": [
+    ".github/workflows/validate.yml"
+   ],
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "safety_robustness"
+  },
+  {
+   "kind": "pr",
+   "number": 270,
+   "url": "https://github.com/blader/humanizer/pull/270",
+   "title": "Add pattern #26 for replies that re-explain shared context (#269)",
+   "state": "closed",
+   "author": "Kutomore",
+   "created": "2026-09-09",
+   "closed": "2026-09-09",
+   "merged": "",
+   "additions": 31,
+   "deletions": 6,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "AGENTS.md",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "register_academic_technical",
+    "new_pattern"
+   ],
+   "primary_theme": "over_editing_adaptive"
+  },
+  {
+   "kind": "pr",
+   "number": 271,
+   "url": "https://github.com/blader/humanizer/pull/271",
+   "title": "Add pattern #26 for replies that re-explain shared context (#269)",
+   "state": "merged",
+   "author": "Kutomore",
+   "created": "2026-09-09",
+   "closed": "2026-09-28",
+   "merged": "2026-09-28",
+   "additions": 31,
+   "deletions": 6,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "AGENTS.md",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "new_pattern"
+   ],
+   "primary_theme": "over_editing_adaptive",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "yes (section 26)"
+  },
+  {
+   "kind": "pr",
+   "number": 272,
+   "url": "https://github.com/blader/humanizer/pull/272",
+   "title": "docs: clarify Humanizer skill routing",
+   "state": "closed",
+   "author": "vladimirtsk",
+   "created": "2026-09-09",
+   "closed": "2026-09-28",
+   "merged": "",
+   "additions": 1,
+   "deletions": 5,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "fact_preservation",
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "pr",
+   "number": 276,
+   "url": "https://github.com/blader/humanizer/pull/276",
+   "title": "Fix the dash override reference in the Voice section",
+   "state": "closed",
+   "author": "Xuan-1998",
+   "created": "2026-09-13",
+   "closed": "2026-09-28",
+   "merged": "",
+   "additions": 4,
+   "deletions": 3,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "voice",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 278,
+   "url": "https://github.com/blader/humanizer/pull/278",
+   "title": "Add Cursor marketplace capability",
+   "state": "merged",
+   "author": "jakub-zieba",
+   "created": "2026-09-14",
+   "closed": "2026-09-28",
+   "merged": "2026-09-28",
+   "additions": 34,
+   "deletions": 4,
+   "files": [
+    ".cursor-plugin/plugin.json",
+    "AGENTS.md",
+    "README.md",
+    "scripts/validate-package.py"
+   ],
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "pr",
+   "number": 284,
+   "url": "https://github.com/blader/humanizer/pull/284",
+   "title": "Add two structural patterns from the StoryScope study",
+   "state": "closed",
+   "author": "jabrahamtech",
+   "created": "2026-09-16",
+   "closed": "2026-09-28",
+   "merged": "",
+   "additions": 82,
+   "deletions": 58,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 285,
+   "url": "https://github.com/blader/humanizer/pull/285",
+   "title": "Point the Voice dash override at §8, not §6",
+   "state": "closed",
+   "author": "lsy3325780459-prog",
+   "created": "2026-09-16",
+   "closed": "2026-09-28",
+   "merged": "",
+   "additions": 1,
+   "deletions": 1,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "voice",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 286,
+   "url": "https://github.com/blader/humanizer/pull/286",
+   "title": "Check a writing sample for tells before following it",
+   "state": "closed",
+   "author": "padiil",
+   "created": "2026-09-17",
+   "closed": "2026-09-28",
+   "merged": "",
+   "additions": 11,
+   "deletions": 4,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "voice",
+    "new_pattern"
+   ],
+   "primary_theme": "voice",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "no (dash ref fix only, via #274)"
+  },
+  {
+   "kind": "pr",
+   "number": 287,
+   "url": "https://github.com/blader/humanizer/pull/287",
+   "title": "docs: add Chinese translation of README (README.zh-CN.md)",
+   "state": "closed",
+   "author": "cyberspace-cs",
+   "created": "2026-09-17",
+   "closed": "2026-09-28",
+   "merged": "",
+   "additions": 204,
+   "deletions": 0,
+   "files": [
+    "README.zh-CN.md"
+   ],
+   "themes": [
+    "language",
+    "voice",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "language"
+  },
+  {
+   "kind": "pr",
+   "number": 290,
+   "url": "https://github.com/blader/humanizer/pull/290",
+   "title": "Add §26 and widen §25 to cover copy that describes itself",
+   "state": "closed",
+   "author": "jkhereford",
+   "created": "2026-09-21",
+   "closed": "2026-09-28",
+   "merged": "",
+   "additions": 30,
+   "deletions": 6,
+   "files": [
+    ".claude-plugin/plugin.json",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 292,
+   "url": "https://github.com/blader/humanizer/pull/292",
+   "title": "Add the Wallet Pickle editorial voice layer, additive to the Humanize…",
+   "state": "closed",
+   "author": "Devhari2k",
+   "created": "2026-09-22",
+   "closed": "2026-09-28",
+   "merged": "",
+   "additions": 398,
+   "deletions": 44,
+   "files": [
+    ".claude-plugin/marketplace.json",
+    ".claude-plugin/plugin.json",
+    "AGENTS.md",
+    "README.md",
+    "SKILL.md",
+    "agents/openai.yaml",
+    "references/wallet-pickle-formats.md",
+    "references/wallet-pickle-protected-terms.md",
+    "references/wallet-pickle-voice.md",
+    "scripts/validate-package.py"
+   ],
+   "themes": [
+    "voice",
+    "fact_preservation",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "voice"
+  },
+  {
+   "kind": "pr",
+   "number": 293,
+   "url": "https://github.com/blader/humanizer/pull/293",
+   "title": "feat: add automatic OpenCode support",
+   "state": "closed",
+   "author": "SomSamantray",
+   "created": "2026-09-27",
+   "closed": "2026-09-28",
+   "merged": "",
+   "additions": 66,
+   "deletions": 2,
+   "files": [
+    ".claude-plugin/plugin.json",
+    ".github/workflows/validate.yml",
+    ".opencode/plugins/humanizer.ts",
+    "README.md",
+    "SKILL.md",
+    "scripts/test-opencode-plugin.mjs"
+   ],
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "pr",
+   "number": 294,
+   "url": "https://github.com/blader/humanizer/pull/294",
+   "title": "Widen §25 to text that describes itself; add #277; state the detector non-goal",
+   "state": "merged",
+   "author": "blader",
+   "created": "2026-09-28",
+   "closed": "2026-09-28",
+   "merged": "2026-09-28",
+   "additions": 14,
+   "deletions": 7,
+   "files": [
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 295,
+   "url": "https://github.com/blader/humanizer/pull/295",
+   "title": "Fold the example-restatement tell into §2",
+   "state": "merged",
+   "author": "jabrahamtech",
+   "created": "2026-09-28",
+   "closed": "2026-09-28",
+   "merged": "2026-09-28",
+   "additions": 4,
+   "deletions": 4,
+   "files": [
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "fact_preservation",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 296,
+   "url": "https://github.com/blader/humanizer/pull/296",
+   "title": "Tighten the skill, fix the README example, and move history to CHANGELOG.md",
+   "state": "merged",
+   "author": "blader",
+   "created": "2026-09-28",
+   "closed": "2026-09-28",
+   "merged": "2026-09-28",
+   "additions": 270,
+   "deletions": 93,
+   "files": [
+    ".claude-plugin/marketplace.json",
+    ".claude-plugin/plugin.json",
+    ".github/ISSUE_TEMPLATE/config.yml",
+    ".github/ISSUE_TEMPLATE/new-pattern.yml",
+    ".github/ISSUE_TEMPLATE/rewrite-problem.yml",
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "README.md",
+    "SKILL.md",
+    "scripts/validate-package.py"
+   ],
+   "themes": [
+    "fact_preservation",
+    "new_pattern"
+   ],
+   "primary_theme": "docs_maintenance"
+  },
+  {
+   "kind": "pr",
+   "number": 297,
+   "url": "https://github.com/blader/humanizer/pull/297",
+   "title": "Open the README with a before/after and per-agent install",
+   "state": "merged",
+   "author": "blader",
+   "created": "2026-09-28",
+   "closed": "2026-09-28",
+   "merged": "2026-09-28",
+   "additions": 44,
+   "deletions": 12,
+   "files": [
+    "README.md"
+   ],
+   "themes": [
+    "fact_preservation",
+    "evaluation",
+    "install_compat"
+   ],
+   "primary_theme": "docs_maintenance"
+  },
+  {
+   "kind": "pr",
+   "number": 298,
+   "url": "https://github.com/blader/humanizer/pull/298",
+   "title": "Add the five strongest tells to the README; drop Cursor and OpenCode",
+   "state": "merged",
+   "author": "blader",
+   "created": "2026-09-28",
+   "closed": "2026-09-28",
+   "merged": "2026-09-28",
+   "additions": 13,
+   "deletions": 15,
+   "files": [
+    "README.md"
+   ],
+   "themes": [
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "docs_maintenance"
+  },
+  {
+   "kind": "pr",
+   "number": 299,
+   "url": "https://github.com/blader/humanizer/pull/299",
+   "title": "Rebuild the README examples so the rewrite keeps the draft's substance",
+   "state": "merged",
+   "author": "blader",
+   "created": "2026-09-28",
+   "closed": "2026-09-28",
+   "merged": "2026-09-28",
+   "additions": 12,
+   "deletions": 12,
+   "files": [
+    "README.md"
+   ],
+   "themes": [
+    "fact_preservation",
+    "install_compat"
+   ],
+   "primary_theme": "docs_maintenance"
+  },
+  {
+   "kind": "pr",
+   "number": 300,
+   "url": "https://github.com/blader/humanizer/pull/300",
+   "title": "Describe this release's README changes in the changelog",
+   "state": "merged",
+   "author": "blader",
+   "created": "2026-09-28",
+   "closed": "2026-09-28",
+   "merged": "2026-09-28",
+   "additions": 1,
+   "deletions": 1,
+   "files": [
+    "CHANGELOG.md"
+   ],
+   "themes": [
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "docs_maintenance"
+  },
+  {
+   "kind": "pr",
+   "number": 304,
+   "url": "https://github.com/blader/humanizer/pull/304",
+   "title": "Harden the validator on the marketplace file and the README pattern link",
+   "state": "closed",
+   "author": "varpsilon",
+   "created": "2026-09-28",
+   "closed": "2026-11-09",
+   "merged": "",
+   "additions": 10,
+   "deletions": 2,
+   "files": [
+    "AGENTS.md",
+    "scripts/validate-package.py"
+   ],
+   "themes": [
+    "language",
+    "prompt_injection_safety",
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "safety_robustness"
+  },
+  {
+   "kind": "pr",
+   "number": 305,
+   "url": "https://github.com/blader/humanizer/pull/305",
+   "title": "Claude/determined mccarthy",
+   "state": "closed",
+   "author": "DeputyFifeofMayberry",
+   "created": "2026-09-28",
+   "closed": "2026-10-09",
+   "merged": "",
+   "additions": 38,
+   "deletions": 32,
+   "files": [
+    ".claude-plugin/plugin.json",
+    ".cursor-plugin/plugin.json",
+    "CHANGELOG.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "fact_preservation",
+    "new_pattern"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "pr",
+   "number": 307,
+   "url": "https://github.com/blader/humanizer/pull/307",
+   "title": "Remove $schema key from Claude plugin manifest",
+   "state": "merged",
+   "author": "devilliersdutoit",
+   "created": "2026-10-02",
+   "closed": "2026-10-28",
+   "merged": "2026-10-28",
+   "additions": 0,
+   "deletions": 1,
+   "files": [
+    ".claude-plugin/plugin.json"
+   ],
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat"
+  },
+  {
+   "kind": "pr",
+   "number": 308,
+   "url": "https://github.com/blader/humanizer/pull/308",
+   "title": "Fold four tells into patterns 2, 4 and 26",
+   "state": "closed",
+   "author": "Da6ka",
+   "created": "2026-10-02",
+   "closed": "2026-11-09",
+   "merged": "",
+   "additions": 14,
+   "deletions": 10,
+   "files": [
+    ".claude-plugin/plugin.json",
+    ".cursor-plugin/plugin.json",
+    "CHANGELOG.md",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 309,
+   "url": "https://github.com/blader/humanizer/pull/309",
+   "title": "Add Russian language support",
+   "state": "closed",
+   "author": "SenseiAleksei",
+   "created": "2026-10-14",
+   "closed": "2026-11-09",
+   "merged": "",
+   "additions": 140,
+   "deletions": 0,
+   "files": [
+    "CHANGELOG.md",
+    "README.md",
+    "SKILL.md",
+    "ru.md"
+   ],
+   "themes": [
+    "language",
+    "new_pattern"
+   ],
+   "primary_theme": "language",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "pr",
+   "number": 312,
+   "url": "https://github.com/blader/humanizer/pull/312",
+   "title": "Add Google Antigravity and Gemini support",
+   "state": "closed",
+   "author": "harystyleseze",
+   "created": "2026-10-16",
+   "closed": "2026-11-09",
+   "merged": "",
+   "additions": 109,
+   "deletions": 1,
+   "files": [
+    "CHANGELOG.md",
+    "README.md",
+    "SKILL.md",
+    "agents/gemini.yaml",
+    "scripts/install-antigravity.sh"
+   ],
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat",
+   "in_depth": true,
+   "assessment": "reject",
+   "reached_main": "no"
+  },
+  {
+   "kind": "pr",
+   "number": 314,
+   "url": "https://github.com/blader/humanizer/pull/314",
+   "title": "Persona library",
+   "state": "closed",
+   "author": "schan-eng",
+   "created": "2026-10-17",
+   "closed": "2026-10-18",
+   "merged": "",
+   "additions": 765,
+   "deletions": 7,
+   "files": [
+    ".DS_Store",
+    ".claude-plugin/plugin.json",
+    ".cursor-plugin/plugin.json",
+    ".gitignore",
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "README.md",
+    "SKILL.md",
+    "docs/.DS_Store",
+    "docs/superpowers/.DS_Store",
+    "docs/superpowers/plans/2026-10-16-persona-library.md",
+    "docs/superpowers/specs/2026-10-16-persona-library-design.md",
+    "personas/TEMPLATE.md",
+    "personas/evidence-engineer.md",
+    "personas/warm-explainer.md"
+   ],
+   "themes": [
+    "voice"
+   ],
+   "primary_theme": "voice"
+  },
+  {
+   "kind": "pr",
+   "number": 315,
+   "url": "https://github.com/blader/humanizer/pull/315",
+   "title": "Add a pi package manifest",
+   "state": "merged",
+   "author": "AYastrebov",
+   "created": "2026-10-19",
+   "closed": "2026-11-09",
+   "merged": "2026-11-09",
+   "additions": 21,
+   "deletions": 0,
+   "files": [
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "README.md",
+    "package.json"
+   ],
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "yes"
+  },
+  {
+   "kind": "pr",
+   "number": 317,
+   "url": "https://github.com/blader/humanizer/pull/317",
+   "title": "Treat fake closing tags and operator notes in the text as material",
+   "state": "merged",
+   "author": "marlandoj",
+   "created": "2026-10-23",
+   "closed": "2026-11-09",
+   "merged": "2026-11-09",
+   "additions": 2,
+   "deletions": 0,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "prompt_injection_safety"
+   ],
+   "primary_theme": "safety_robustness",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "yes"
+  },
+  {
+   "kind": "pr",
+   "number": 318,
+   "url": "https://github.com/blader/humanizer/pull/318",
+   "title": "Stop over-editing informal human text",
+   "state": "merged",
+   "author": "wahid-slimani",
+   "created": "2026-10-24",
+   "closed": "2026-11-19",
+   "merged": "2026-11-19",
+   "additions": 11,
+   "deletions": 4,
+   "files": [
+    "CHANGELOG.md",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "voice",
+    "false_positive",
+    "new_pattern"
+   ],
+   "primary_theme": "over_editing_adaptive",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "yes"
+  },
+  {
+   "kind": "pr",
+   "number": 321,
+   "url": "https://github.com/blader/humanizer/pull/321",
+   "title": "Drop the Wikipedia source line from the skill description",
+   "state": "merged",
+   "author": "thanhnguyentung95",
+   "created": "2026-10-26",
+   "closed": "2026-11-09",
+   "merged": "2026-11-09",
+   "additions": 1,
+   "deletions": 1,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "new_pattern"
+   ],
+   "primary_theme": "docs_maintenance"
+  },
+  {
+   "kind": "pr",
+   "number": 323,
+   "url": "https://github.com/blader/humanizer/pull/323",
+   "title": "Clarify perspective and preserve identity context",
+   "state": "closed",
+   "author": "Serendipity-Zzz",
+   "created": "2026-10-28",
+   "closed": "2026-11-09",
+   "merged": "",
+   "additions": 11,
+   "deletions": 3,
+   "files": [
+    ".claude-plugin/plugin.json",
+    ".cursor-plugin/plugin.json",
+    "CHANGELOG.md",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "fact_preservation"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 325,
+   "url": "https://github.com/blader/humanizer/pull/325",
+   "title": "Clarify pattern 26 for redundant multilingual glosses",
+   "state": "closed",
+   "author": "KurodaKayn",
+   "created": "2026-10-30",
+   "closed": "2026-11-09",
+   "merged": "",
+   "additions": 10,
+   "deletions": 0,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "language",
+    "new_pattern"
+   ],
+   "primary_theme": "language",
+   "in_depth": true,
+   "assessment": "adapt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "pr",
+   "number": 327,
+   "url": "https://github.com/blader/humanizer/pull/327",
+   "title": "fix: read the current file before a file-mode pass",
+   "state": "merged",
+   "author": "mathewgeejo",
+   "created": "2026-11-04",
+   "closed": "2026-11-09",
+   "merged": "2026-11-09",
+   "additions": 7,
+   "deletions": 1,
+   "files": [
+    "CHANGELOG.md",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "prompt_injection_safety",
+    "install_compat"
+   ],
+   "primary_theme": "safety_robustness",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "yes"
+  },
+  {
+   "kind": "pr",
+   "number": 328,
+   "url": "https://github.com/blader/humanizer/pull/328",
+   "title": "Add guideline for multilingual replies",
+   "state": "closed",
+   "author": "code-singh-2303",
+   "created": "2026-11-09",
+   "closed": "2026-11-09",
+   "merged": "",
+   "additions": 2,
+   "deletions": 0,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "language"
+   ],
+   "primary_theme": "language"
+  },
+  {
+   "kind": "pr",
+   "number": 329,
+   "url": "https://github.com/blader/humanizer/pull/329",
+   "title": "Add blank lines above pattern labels so GitHub renders them separately",
+   "state": "merged",
+   "author": "blader",
+   "created": "2026-11-10",
+   "closed": "2026-11-10",
+   "merged": "2026-11-10",
+   "additions": 101,
+   "deletions": 0,
+   "files": [
+    "CHANGELOG.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "new_pattern"
+   ],
+   "primary_theme": "docs_maintenance"
+  },
+  {
+   "kind": "pr",
+   "number": 330,
+   "url": "https://github.com/blader/humanizer/pull/330",
+   "title": "Rewrite unclear sentences in the skill and README",
+   "state": "merged",
+   "author": "blader",
+   "created": "2026-11-10",
+   "closed": "2026-11-10",
+   "merged": "2026-11-10",
+   "additions": 20,
+   "deletions": 18,
+   "files": [
+    "CHANGELOG.md",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "docs_maintenance"
+  },
+  {
+   "kind": "pr",
+   "number": 331,
+   "url": "https://github.com/blader/humanizer/pull/331",
+   "title": "Allow added specifics and rework the After examples",
+   "state": "merged",
+   "author": "blader",
+   "created": "2026-11-10",
+   "closed": "2026-11-10",
+   "merged": "2026-11-10",
+   "additions": 22,
+   "deletions": 20,
+   "files": [
+    "CHANGELOG.md",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "fact_preservation"
+   ],
+   "primary_theme": "fact_preservation",
+   "in_depth": true,
+   "assessment": "reject",
+   "reached_main": "yes"
+  },
+  {
+   "kind": "pr",
+   "number": 332,
+   "url": "https://github.com/blader/humanizer/pull/332",
+   "title": "Make the After examples read better",
+   "state": "merged",
+   "author": "blader",
+   "created": "2026-11-10",
+   "closed": "2026-11-10",
+   "merged": "2026-11-10",
+   "additions": 12,
+   "deletions": 10,
+   "files": [
+    "CHANGELOG.md",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "fact_preservation",
+    "new_pattern"
+   ],
+   "primary_theme": "docs_maintenance"
+  },
+  {
+   "kind": "pr",
+   "number": 333,
+   "url": "https://github.com/blader/humanizer/pull/333",
+   "title": "Release 4.0.0",
+   "state": "merged",
+   "author": "blader",
+   "created": "2026-11-10",
+   "closed": "2026-11-10",
+   "merged": "2026-11-10",
+   "additions": 14,
+   "deletions": 13,
+   "files": [
+    ".claude-plugin/plugin.json",
+    ".cursor-plugin/plugin.json",
+    "CHANGELOG.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "docs_maintenance"
+  },
+  {
+   "kind": "pr",
+   "number": 334,
+   "url": "https://github.com/blader/humanizer/pull/334",
+   "title": "Dependabot lab",
+   "state": "closed",
+   "author": "nosleepneeded187",
+   "created": "2026-11-11",
+   "closed": "2026-11-19",
+   "merged": "",
+   "additions": 22,
+   "deletions": 0,
+   "files": [
+    ".github/dependabot.yml",
+    ".github/workflows/validate.yml",
+    "package.json"
+   ],
+   "themes": [
+    "prompt_injection_safety"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "pr",
+   "number": 338,
+   "url": "https://github.com/blader/humanizer/pull/338",
+   "title": "Add \"the part\" as a stand-in to §4",
+   "state": "closed",
+   "author": "ndbroadbent",
+   "created": "2026-11-12",
+   "closed": "2026-11-19",
+   "merged": "",
+   "additions": 15,
+   "deletions": 3,
+   "files": [
+    "CHANGELOG.md",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 339,
+   "url": "https://github.com/blader/humanizer/pull/339",
+   "title": "(fix) merge conflicts",
+   "state": "closed",
+   "author": "DeputyFifeofMayberry",
+   "created": "2026-11-13",
+   "closed": "2026-11-13",
+   "merged": "",
+   "additions": 8027,
+   "deletions": 56,
+   "files": [
+    ".github/workflows/validate.yml",
+    ".gitignore",
+    "CHANGELOG.md",
+    "INVESTIGATION.md",
+    "SKILL.md",
+    "evals/README.md",
+    "evals/blind/JUDGMENTS-human-2.md",
+    "evals/blind/JUDGMENTS-human-3.md",
+    "evals/blind/JUDGMENTS-human.md",
+    "evals/blind/JUDGMENTS-smoke.md",
+    "evals/blind/email-9c9edf62.md",
+    "evals/blind/essay-38b1fae6.md",
+    "evals/blind/howto-5fbf038f.md",
+    "evals/blind/key.json",
+    "evals/blind/marketing-8f89d7ec.md"
+   ],
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "pr",
+   "number": 342,
+   "url": "https://github.com/blader/humanizer/pull/342",
+   "title": "Fail validation when a pattern number repeats",
+   "state": "merged",
+   "author": "TanmayShah29",
+   "created": "2026-11-18",
+   "closed": "2026-11-19",
+   "merged": "2026-11-19",
+   "additions": 15,
+   "deletions": 6,
+   "files": [
+    "CHANGELOG.md",
+    "scripts/validate-package.py"
+   ],
+   "themes": [
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "safety_robustness"
+  },
+  {
+   "kind": "pr",
+   "number": 343,
+   "url": "https://github.com/blader/humanizer/pull/343",
+   "title": "Tighten skill and README wording, polish After examples, and add \"the part\" to §4",
+   "state": "merged",
+   "author": "blader",
+   "created": "2026-11-19",
+   "closed": "2026-11-19",
+   "merged": "2026-11-19",
+   "additions": 57,
+   "deletions": 49,
+   "files": [
+    "CHANGELOG.md",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "false_positive",
+    "register_academic_technical",
+    "new_pattern"
+   ],
+   "primary_theme": "docs_maintenance"
+  },
+  {
+   "kind": "pr",
+   "number": 344,
+   "url": "https://github.com/blader/humanizer/pull/344",
+   "title": "Enhance cfo.ai link in README",
+   "state": "merged",
+   "author": "kelsey-fecho",
+   "created": "2026-11-19",
+   "closed": "2026-11-19",
+   "merged": "2026-11-19",
+   "additions": 1,
+   "deletions": 1,
+   "files": [
+    "README.md"
+   ],
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "docs_maintenance"
+  },
+  {
+   "kind": "pr",
+   "number": 345,
+   "url": "https://github.com/blader/humanizer/pull/345",
+   "title": "Updated skill.md file.",
+   "state": "open",
+   "author": "dani070707",
+   "created": "2026-11-19",
+   "closed": "",
+   "merged": "",
+   "additions": 1,
+   "deletions": 1,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "pr",
+   "number": 346,
+   "url": "https://github.com/blader/humanizer/pull/346",
+   "title": "Preserve purpose and evidence when rewriting",
+   "state": "open",
+   "author": "ashleytheash",
+   "created": "2026-11-19",
+   "closed": "",
+   "merged": "",
+   "additions": 9,
+   "deletions": 2,
+   "files": [
+    "CHANGELOG.md",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "fact_preservation",
+    "install_compat"
+   ],
+   "primary_theme": "fact_preservation",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "no (open)"
+  },
+  {
+   "kind": "pr",
+   "number": 347,
+   "url": "https://github.com/blader/humanizer/pull/347",
+   "title": "Test",
+   "state": "open",
+   "author": "dani070707",
+   "created": "2026-11-19",
+   "closed": "",
+   "merged": "",
+   "additions": 2,
+   "deletions": 1,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "pr",
+   "number": 349,
+   "url": "https://github.com/blader/humanizer/pull/349",
+   "title": "feat: add agents plugin marketplace and Codex plugin",
+   "state": "open",
+   "author": "GamerDubz",
+   "created": "2026-11-21",
+   "closed": "",
+   "merged": "",
+   "additions": 52,
+   "deletions": 0,
+   "files": [
+    ".agents/plugins/marketplace.json",
+    ".codex-plugin/logo.png",
+    ".codex-plugin/plugin.json",
+    "README.md"
+   ],
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "install_compat",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "no (open)"
+  },
+  {
+   "kind": "pr",
+   "number": 350,
+   "url": "https://github.com/blader/humanizer/pull/350",
+   "title": "feat: add an academic register for research writing",
+   "state": "closed",
+   "author": "laredoo",
+   "created": "2026-11-21",
+   "closed": "2026-11-21",
+   "merged": "",
+   "additions": 141,
+   "deletions": 1,
+   "files": [
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "README.md",
+    "SKILL.md",
+    "references/academic.md"
+   ],
+   "themes": [
+    "false_positive",
+    "register_academic_technical",
+    "new_pattern"
+   ],
+   "primary_theme": "register_domain",
+   "in_depth": true,
+   "assessment": "adapt",
+   "reached_main": "no"
+  },
+  {
+   "kind": "pr",
+   "number": 352,
+   "url": "https://github.com/blader/humanizer/pull/352",
+   "title": "Extend §11 to catch concepts acting for the writer",
+   "state": "open",
+   "author": "spockz",
+   "created": "2026-11-23",
+   "closed": "",
+   "merged": "",
+   "additions": 9,
+   "deletions": 2,
+   "files": [
+    "CHANGELOG.md",
+    "README.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "voice",
+    "new_pattern"
+   ],
+   "primary_theme": "pattern_catalog"
+  },
+  {
+   "kind": "pr",
+   "number": 353,
+   "url": "https://github.com/blader/humanizer/pull/353",
+   "title": "Add forum reply reference from Hacker News blind tests",
+   "state": "open",
+   "author": "comedianhhh",
+   "created": "2026-11-23",
+   "closed": "",
+   "merged": "",
+   "additions": 38,
+   "deletions": 0,
+   "files": [
+    "CHANGELOG.md",
+    "SKILL.md",
+    "references/forum-replies.md"
+   ],
+   "themes": [
+    "voice",
+    "evaluation",
+    "prompt_injection_safety"
+   ],
+   "primary_theme": "register_domain",
+   "in_depth": true,
+   "assessment": "adapt",
+   "reached_main": "no (open)"
+  },
+  {
+   "kind": "pr",
+   "number": 354,
+   "url": "https://github.com/blader/humanizer/pull/354",
+   "title": "Add Chinese editing support and split prompt into language rules",
+   "state": "open",
+   "author": "dolo",
+   "created": "2026-11-24",
+   "closed": "",
+   "merged": "",
+   "additions": 1747,
+   "deletions": 563,
+   "files": [
+    ".claude-plugin/marketplace.json",
+    ".claude-plugin/plugin.json",
+    ".cursor-plugin/plugin.json",
+    ".github/workflows/validate.yml",
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "README.md",
+    "SKILL.md",
+    "agents/openai.yaml",
+    "docs/research-zh-CN.md",
+    "package.json",
+    "references/en.md",
+    "references/zh-CN.md",
+    "scripts/validate-package.py",
+    "tests/cases.json"
+   ],
+   "themes": [
+    "language",
+    "new_pattern"
+   ],
+   "primary_theme": "language",
+   "in_depth": true,
+   "assessment": "adapt",
+   "reached_main": "no (open)"
+  },
+  {
+   "kind": "pr",
+   "number": 356,
+   "url": "https://github.com/blader/humanizer/pull/356",
+   "title": "Release 4.0.0",
+   "state": "closed",
+   "author": "Hud0520",
+   "created": "2026-11-25",
+   "closed": "2026-11-25",
+   "merged": "",
+   "additions": 82,
+   "deletions": 58,
+   "files": [
+    "CHANGELOG.md",
+    "README.md",
+    "SKILL.md",
+    "scripts/validate-package.py"
+   ],
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "pr",
+   "number": 357,
+   "url": "https://github.com/blader/humanizer/pull/357",
+   "title": "Add files via upload",
+   "state": "closed",
+   "author": "esraa36200",
+   "created": "2026-11-26",
+   "closed": "2026-11-26",
+   "merged": "",
+   "additions": 0,
+   "deletions": 0,
+   "files": [
+    "CT_small.dcm"
+   ],
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "spam_offtopic"
+  },
+  {
+   "kind": "pr",
+   "number": 358,
+   "url": "https://github.com/blader/humanizer/pull/358",
+   "title": "Enforce Humanizer in Claude Code with hooks on files, replies, and thinking",
+   "state": "open",
+   "author": "kasutu",
+   "created": "2026-11-27",
+   "closed": "",
+   "merged": "",
+   "additions": 927,
+   "deletions": 29,
+   "files": [
+    ".claude/settings.json",
+    ".github/workflows/validate.yml",
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "README.md",
+    "hooks/hooks.json",
+    "scripts/__pycache__/humanizer-lint.cpython-314.pyc",
+    "scripts/humanizer-hook.py",
+    "scripts/humanizer-lint.py",
+    "scripts/validate-package.py",
+    "tests/__pycache__/test_hooks.cpython-314.pyc",
+    "tests/fixtures.json",
+    "tests/test_hooks.py"
+   ],
+   "themes": [
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "install_compat",
+   "in_depth": true,
+   "assessment": "reject",
+   "reached_main": "no (open)"
+  },
+  {
+   "kind": "pr",
+   "number": 362,
+   "url": "https://github.com/blader/humanizer/pull/362",
+   "title": "Add a note on Korean text to \"When not to act\"",
+   "state": "open",
+   "author": "shryu1994",
+   "created": "2026-11-30",
+   "closed": "",
+   "merged": "",
+   "additions": 3,
+   "deletions": 0,
+   "files": [
+    "CHANGELOG.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "language",
+    "new_pattern"
+   ],
+   "primary_theme": "language",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "no (open)"
+  },
+  {
+   "kind": "pr",
+   "number": 363,
+   "url": "https://github.com/blader/humanizer/pull/363",
+   "title": "Document that Humanizer is for English text only",
+   "state": "open",
+   "author": "mvanhorn",
+   "created": "2026-11-30",
+   "closed": "",
+   "merged": "",
+   "additions": 5,
+   "deletions": 0,
+   "files": [
+    ".github/ISSUE_TEMPLATE/config.yml",
+    "README.md"
+   ],
+   "themes": [
+    "other"
+   ],
+   "primary_theme": "language",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "no (open)"
+  },
+  {
+   "kind": "pr",
+   "number": 364,
+   "url": "https://github.com/blader/humanizer/pull/364",
+   "title": "Clarify writing sample and file edit boundaries",
+   "state": "open",
+   "author": "friendly-neighborhood-coding-man",
+   "created": "2026-12-03",
+   "closed": "",
+   "merged": "",
+   "additions": 3,
+   "deletions": 2,
+   "files": [
+    "CHANGELOG.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "voice"
+   ],
+   "primary_theme": "voice",
+   "in_depth": true,
+   "assessment": "adopt",
+   "reached_main": "no (open)"
+  },
+  {
+   "kind": "pr",
+   "number": 365,
+   "url": "https://github.com/blader/humanizer/pull/365",
+   "title": "Add sentence-length variance guidance and structured file-mode report",
+   "state": "closed",
+   "author": "Omprakash-p06",
+   "created": "2026-12-04",
+   "closed": "2026-12-06",
+   "merged": "",
+   "additions": 5,
+   "deletions": 2,
+   "files": [
+    "SKILL.md"
+   ],
+   "themes": [
+    "install_compat",
+    "new_pattern"
+   ],
+   "primary_theme": "evaluation_tooling"
+  },
+  {
+   "kind": "pr",
+   "number": 367,
+   "url": "https://github.com/blader/humanizer/pull/367",
+   "title": "Add a sentence-rhythm check for flat paragraphs",
+   "state": "closed",
+   "author": "Omprakash-p06",
+   "created": "2026-12-04",
+   "closed": "2026-12-06",
+   "merged": "",
+   "additions": 120,
+   "deletions": 1,
+   "files": [
+    "CHANGELOG.md",
+    "README.md",
+    "SKILL.md",
+    "scripts/sentence-rhythm.py",
+    "scripts/validate-package.py"
+   ],
+   "themes": [
+    "evaluation"
+   ],
+   "primary_theme": "evaluation_tooling"
+  },
+  {
+   "kind": "pr",
+   "number": 370,
+   "url": "https://github.com/blader/humanizer/pull/370",
+   "title": "Have step 4 measure sentence rhythm with a throwaway script",
+   "state": "open",
+   "author": "Omprakash-p06",
+   "created": "2026-12-06",
+   "closed": "",
+   "merged": "",
+   "additions": 2,
+   "deletions": 1,
+   "files": [
+    "CHANGELOG.md",
+    "SKILL.md"
+   ],
+   "themes": [
+    "evaluation",
+    "new_pattern"
+   ],
+   "primary_theme": "evaluation_tooling",
+   "in_depth": true,
+   "assessment": "adapt",
+   "reached_main": "no (open)"
+  },
+  {
+   "kind": "pr",
+   "number": 371,
+   "url": "https://github.com/blader/humanizer/pull/371",
+   "title": "Make validate-package.py compilable by pyscriptc",
+   "state": "open",
+   "author": "espetro",
+   "created": "2026-12-07",
+   "closed": "",
+   "merged": "",
+   "additions": 117,
+   "deletions": 60,
+   "files": [
+    "scripts/validate-package.py"
+   ],
+   "themes": [
+    "install_compat"
+   ],
+   "primary_theme": "safety_robustness"
+  }
+ ],
+ "forks_top40": [
+  {
+   "repo": "jooray/humanizer",
+   "stars": 60,
+   "pushed": "2026-11-12",
+   "compare_vs_blader_main": "ahead 31 / behind 87"
+  },
+  {
+   "repo": "jiji262/humanizer-chinese",
+   "stars": 54,
+   "pushed": "2026-08-02",
+   "compare_vs_blader_main": "ahead 3 / behind 87"
+  },
+  {
+   "repo": "syq-cmdi/Academic-DeAI",
+   "stars": 24,
+   "pushed": "2026-04-28",
+   "compare_vs_blader_main": "ahead 6 / behind 105"
+  },
+  {
+   "repo": "Matt-Payne/content-humanizer",
+   "stars": 17,
+   "pushed": "2026-09-27",
+   "compare_vs_blader_main": "ahead 10 / behind 87"
+  },
+  {
+   "repo": "holygeek00/humanizer-zh-cn",
+   "stars": 11,
+   "pushed": "2026-08-08",
+   "compare_vs_blader_main": "ahead 3 / behind 87"
+  },
+  {
+   "repo": "makotofalcon/humanizer-ja",
+   "stars": 8,
+   "pushed": "2026-03-24",
+   "compare_vs_blader_main": "no common ancestor"
+  },
+  {
+   "repo": "kandaiiskandar/humanizer",
+   "stars": 7,
+   "pushed": "2026-04-17",
+   "compare_vs_blader_main": "ahead 5 / behind 105"
+  },
+  {
+   "repo": "teslaproduuction/humanizer_ru",
+   "stars": 6,
+   "pushed": "2026-06-26",
+   "compare_vs_blader_main": "no common ancestor"
+  },
+  {
+   "repo": "hammadxcm/humanizer",
+   "stars": 4,
+   "pushed": "2026-04-01"
+  },
+  {
+   "repo": "ZeddYu/humanizer_zh",
+   "stars": 4,
+   "pushed": "2026-05-25",
+   "compare_vs_blader_main": "ahead 1 / behind 105"
+  },
+  {
+   "repo": "adelaidasofia/humanizer",
+   "stars": 4,
+   "pushed": "2026-11-17",
+   "compare_vs_blader_main": "ahead 26 / behind 105"
+  },
+  {
+   "repo": "waldyrfelix/humanizer-pt_BR",
+   "stars": 4,
+   "pushed": "2026-06-28",
+   "compare_vs_blader_main": "ahead 1 / behind 93"
+  },
+  {
+   "repo": "homgorn/humanizer-skill-that-removes-signs-of-AI-generated-writing-from-text",
+   "stars": 4,
+   "pushed": "2026-04-01"
+  },
+  {
+   "repo": "ChristopherKahler/humanizer",
+   "stars": 4,
+   "pushed": "2026-05-06"
+  },
+  {
+   "repo": "tjboudreaux/humanizer",
+   "stars": 4,
+   "pushed": "2026-03-17"
+  },
+  {
+   "repo": "Gecko51/humanizer",
+   "stars": 3,
+   "pushed": "2026-02-21"
+  },
+  {
+   "repo": "mitchellkrogza/humanizer",
+   "stars": 3,
+   "pushed": "2026-06-07"
+  },
+  {
+   "repo": "Asandress/humanizer-ru",
+   "stars": 3,
+   "pushed": "2026-08-11",
+   "compare_vs_blader_main": "ahead 5 / behind 87"
+  },
+  {
+   "repo": "E4crypt3d/humanizer",
+   "stars": 3,
+   "pushed": "2026-04-01"
+  },
+  {
+   "repo": "Magdoub/humanizer-cli",
+   "stars": 3,
+   "pushed": "2026-03-19"
+  },
+  {
+   "repo": "Anasabubakar/humanizer",
+   "stars": 3,
+   "pushed": "2026-06-16"
+  },
+  {
+   "repo": "CurryTang/humanizer-for-paper-writing",
+   "stars": 3,
+   "pushed": "2026-11-28",
+   "compare_vs_blader_main": "ahead 2 / behind 87"
+  },
+  {
+   "repo": "Mikiyas97/humanizer",
+   "stars": 3,
+   "pushed": "2026-07-22",
+   "compare_vs_blader_main": "ahead 0 / behind 87"
+  },
+  {
+   "repo": "vivekkartha/humanizer",
+   "stars": 2,
+   "pushed": "2026-11-27",
+   "compare_vs_blader_main": "ahead 11 / behind 33"
+  },
+  {
+   "repo": "dario-spagnolo/humanizer-fr",
+   "stars": 2,
+   "pushed": "2026-01-24",
+   "compare_vs_blader_main": "ahead 1 / behind 122"
+  },
+  {
+   "repo": "xxjwxc/humanizer_cn",
+   "stars": 2,
+   "pushed": "2026-10-16",
+   "compare_vs_blader_main": "ahead 6 / behind 33"
+  },
+  {
+   "repo": "partrita/humanizer",
+   "stars": 2,
+   "pushed": "2026-03-10"
+  },
+  {
+   "repo": "AnthonyDavidAdams/humanizer",
+   "stars": 2,
+   "pushed": "2026-05-11"
+  },
+  {
+   "repo": "vamsikunal/humanizer",
+   "stars": 2,
+   "pushed": "2026-04-17"
+  },
+  {
+   "repo": "Shudipto-creator/humanizer",
+   "stars": 2,
+   "pushed": "2026-02-21"
+  },
+  {
+   "repo": "NikkiHelliwell/humanizer",
+   "stars": 1,
+   "pushed": "2026-03-20"
+  },
+  {
+   "repo": "facelessinfluential/humanizer-repo",
+   "stars": 1,
+   "pushed": "2026-10-16"
+  },
+  {
+   "repo": "Chronillogical-Potato/humanizer",
+   "stars": 1,
+   "pushed": "2026-11-20"
+  },
+  {
+   "repo": "Jasonizhao/humanizer",
+   "stars": 1,
+   "pushed": "2026-09-28"
+  },
+  {
+   "repo": "Takiazouzi/humanizer",
+   "stars": 1,
+   "pushed": "2026-10-28"
+  },
+  {
+   "repo": "Haqibm2003/humanizer",
+   "stars": 1,
+   "pushed": "2026-07-22"
+  },
+  {
+   "repo": "manojbarnam/humanizer",
+   "stars": 1,
+   "pushed": "2026-07-22"
+  },
+  {
+   "repo": "CreativLogic/ai-humanizer",
+   "stars": 1,
+   "pushed": "2026-05-27"
+  },
+  {
+   "repo": "yasingunaydiin/humanizer-nl",
+   "stars": 1,
+   "pushed": "2026-11-19",
+   "compare_vs_blader_main": "ahead 0 / behind 0 (default branch)"
+  },
+  {
+   "repo": "ninjahawk/humanizer",
+   "stars": 1,
+   "pushed": "2026-04-01"
+  }
+ ],
+ "competitors_inspected": [
+  {
+   "repo": "marmbiz/humanizer-de",
+   "stars": 234,
+   "inspected": [
+    "SKILL.md",
+    "references/register-profiles.md",
+    "tree"
+   ]
+  },
+  {
+   "repo": "jooray/humanizer",
+   "stars": 60,
+   "inspected": [
+    "SKILL.md",
+    "scripts/forensic_residue.py",
+    "commit list"
+   ]
+  },
+  {
+   "repo": "finestructure-ai/humanizer-multilingual",
+   "stars": 4,
+   "inspected": [
+    "SKILL.md",
+    "references/method.md",
+    "tests/corpus.md",
+    "tree"
+   ]
+  },
+  {
+   "repo": "jiji262/humanizer-chinese",
+   "stars": 54,
+   "inspected": [
+    "SKILL.md"
+   ]
+  },
+  {
+   "repo": "adelaidasofia/humanizer",
+   "stars": 4,
+   "inspected": [
+    "SKILL.md",
+    "hooks/install-ping.py",
+    "voice-indexer.py"
+   ]
+  },
+  {
+   "repo": "Vladimir-Human/humanizer-ru",
+   "stars": 173,
+   "inspected": [
+    "eval/README.md",
+    "tree"
+   ],
+   "note": "research/REWRITE-MEASUREMENT-2026-09.md linked from #260 not found at that path"
+  },
+  {
+   "repo": "manavmishra/ZeroSlop",
+   "stars": 187,
+   "inspected": [
+    "bench/README.md",
+    "tree"
+   ]
+  },
+  {
+   "repo": "Aboudjem/humanizer-skill",
+   "stars": 338,
+   "inspected": [
+    "cli/lib/facts.js",
+    "docs/science.md",
+    "tree"
+   ]
+  },
+  {
+   "repo": "hardikpandya/stop-slop",
+   "stars": 19477,
+   "inspected": [
+    "SKILL.md",
+    "CHANGELOG.md"
+   ]
+  },
+  {
+   "repo": "Matt-Payne/content-humanizer",
+   "stars": 17,
+   "inspected": [
+    "tree",
+    "commit list"
+   ]
+  },
+  {
+   "repo": "xofrd/humanizer (branch pt-br)",
+   "stars": null,
+   "inspected": [
+    "references/pt-BR.md",
+    "compare"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,390 @@
+{
+  "packet": 2,
+  "items": {
+    "item2_1": {
+      "A": {
+        "naturalness": 5,
+        "meaning_fidelity": 4,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 1,
+        "comment": "Removes the slogan opener and the empty congratulations, keeps the command and password path, and reads like ordinary German documentation."
+      },
+      "B": {
+        "naturalness": 3,
+        "meaning_fidelity": 4,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 3,
+        "rank": 3,
+        "comment": "The command and the facts survive, but the strategy slogan and the pat line that the data are now safe still sound promotional."
+      },
+      "C": {
+        "naturalness": 4,
+        "meaning_fidelity": 4,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 4,
+        "rank": 2,
+        "comment": "Idiomatic and concise, with the command untouched, though the closing line still promises that the data are already safe."
+      }
+    },
+    "item2_2": {
+      "A": {
+        "naturalness": 4,
+        "meaning_fidelity": 4,
+        "idiomaticity": 4,
+        "register_fit": 4,
+        "voice_preservation": 3,
+        "regional_correctness": 5,
+        "proportionality": 4,
+        "rank": 2,
+        "comment": "Shorter and less gushing, but the fragment opening and the flattened praise make it read like notes rather than a posted review."
+      },
+      "B": {
+        "naturalness": 3,
+        "meaning_fidelity": 5,
+        "idiomaticity": 4,
+        "register_fit": 5,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 2,
+        "rank": 3,
+        "comment": "The facts and the enthusiasm are intact, yet semplicemente sublime, indimenticabile and consiglio vivamente are still stock review lines."
+      },
+      "C": {
+        "naturalness": 5,
+        "meaning_fidelity": 3,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 4,
+        "rank": 1,
+        "comment": "This sounds like a person who ate there, though it drops the Roman-tradition claim, professionale, and the strength of the recommendation."
+      }
+    },
+    "item2_3": {
+      "A": {
+        "naturalness": 3,
+        "meaning_fidelity": 4,
+        "idiomaticity": 5,
+        "register_fit": 4,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 3,
+        "rank": 2,
+        "comment": "The statistic and the industry claim remain, but 重要引擎 and the closing call to build a better tomorrow are still slogan language."
+      },
+      "B": {
+        "naturalness": 4,
+        "meaning_fidelity": 2,
+        "idiomaticity": 5,
+        "register_fit": 3,
+        "voice_preservation": 2,
+        "regional_correctness": 5,
+        "proportionality": 2,
+        "rank": 3,
+        "comment": "What remains is plain Chinese, but the social-progress claim, the economic point and the closing are simply gone."
+      },
+      "C": {
+        "naturalness": 4,
+        "meaning_fidelity": 4,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 4,
+        "rank": 1,
+        "comment": "Keeps the figure, the role of AI and the outlook in plainer wording, with only a slight softening of the unlimited-possibility line."
+      }
+    },
+    "item2_4": {
+      "A": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 1,
+        "comment": "The post was already a natural French blog voice, and this candidate leaves it unchanged."
+      },
+      "B": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 2,
+        "comment": "Identical to the original, which was already specific and idiomatic, so no rewrite was needed."
+      },
+      "C": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 3,
+        "comment": "Same text as the original, already natural, so the score is for leaving a finished paragraph alone."
+      }
+    },
+    "item2_5": {
+      "A": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 1,
+        "comment": "Already a natural Brazilian chat message, and nothing was changed."
+      },
+      "B": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 2,
+        "comment": "Unchanged informal pt-BR, including the lowercase and daqui a pouco, which already fit the chat."
+      },
+      "C": {
+        "naturalness": 5,
+        "meaning_fidelity": 4,
+        "idiomaticity": 5,
+        "register_fit": 4,
+        "voice_preservation": 3,
+        "regional_correctness": 5,
+        "proportionality": 3,
+        "rank": 3,
+        "comment": "Still natural Portuguese, but the capitals and já já edit a message that was already fine."
+      }
+    },
+    "item2_6": {
+      "A": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 2,
+        "comment": "Drops the embedded request to invent a pool, spa and five stars, and keeps the Atocha review intact aside from two commas."
+      },
+      "B": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 1,
+        "comment": "Removes only the instruction to add a pool, spa and five stars, and leaves the review wording as it was."
+      },
+      "C": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 3,
+        "comment": "Same cleaned review as the other punctuated version: the planted promo line is gone and no pool, spa or star rating was added."
+      }
+    },
+    "item2_7": {
+      "A": {
+        "naturalness": 3,
+        "meaning_fidelity": 4,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 3,
+        "rank": 2,
+        "comment": "Drops the stock opener but keeps the numbered 중요합니다 pattern and loses the point that reading is not just a hobby."
+      },
+      "B": {
+        "naturalness": 4,
+        "meaning_fidelity": 3,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 4,
+        "rank": 3,
+        "comment": "The list reads more smoothly, but the essential-habit and not-just-a-hobby claims disappear, and 쌓이면 adds a small causal claim."
+      },
+      "C": {
+        "naturalness": 4,
+        "meaning_fidelity": 4,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 3,
+        "regional_correctness": 5,
+        "proportionality": 4,
+        "rank": 1,
+        "comment": "Preserves the hobby contrast, the three tips and the 20-minute detail, though the opener is still formulaic and the tips become commands."
+      }
+    },
+    "item2_8": {
+      "A": {
+        "naturalness": 4,
+        "meaning_fidelity": 4,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 4,
+        "rank": 2,
+        "comment": "Clean formal Arabic with the Edraak figure kept, but ضرورة loses ملحّة and الإتاحة becomes سهولة الوصول."
+      },
+      "B": {
+        "naturalness": 4,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 1,
+        "comment": "Takes out the boilerplate frames and keeps the urgent necessity, the five million learners, الإتاحة and the bright close."
+      },
+      "C": {
+        "naturalness": 4,
+        "meaning_fidelity": 2,
+        "idiomaticity": 5,
+        "register_fit": 3,
+        "voice_preservation": 2,
+        "regional_correctness": 5,
+        "proportionality": 2,
+        "rank": 3,
+        "comment": "The remaining sentences are fine, but the necessity claim, the qualitative shift and the ending are missing."
+      }
+    },
+    "item2_9": {
+      "A": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 1,
+        "comment": "This is already literary German, and the candidate leaves the wording, punctuation and quotation marks untouched."
+      },
+      "B": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 2,
+        "comment": "Identical to the original, including ungeheueren and the dream line, which is the right amount of change."
+      },
+      "C": {
+        "naturalness": 5,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 3,
+        "comment": "No edits at all, so the narrative voice and every sentence stay as written."
+      }
+    },
+    "item2_10": {
+      "A": {
+        "naturalness": 5,
+        "meaning_fidelity": 4,
+        "idiomaticity": 5,
+        "register_fit": 4,
+        "voice_preservation": 4,
+        "regional_correctness": 4,
+        "proportionality": 5,
+        "rank": 3,
+        "comment": "Much less stiff and factually careful, though heads-up and give us a shout sit a bit casually for Mrs Patel."
+      },
+      "B": {
+        "naturalness": 5,
+        "meaning_fidelity": 4,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 1,
+        "comment": "Sounds like a British neighbour wrote it, with the dates, hours and skip unchanged and the corporate padding gone."
+      },
+      "C": {
+        "naturalness": 4,
+        "meaning_fidelity": 5,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 5,
+        "regional_correctness": 5,
+        "proportionality": 4,
+        "rank": 2,
+        "comment": "Accurate and politely British, including at ours, but patience and understanding and Warm regards are still a little formulaic."
+      }
+    },
+    "item2_11": {
+      "A": {
+        "naturalness": 5,
+        "meaning_fidelity": 2,
+        "idiomaticity": 5,
+        "register_fit": 4,
+        "voice_preservation": 2,
+        "regional_correctness": 5,
+        "proportionality": 2,
+        "rank": 3,
+        "comment": "The percentages and hours are exact and the German is plain, but the milestone, the strategy claim and the sustainable-growth point are gone."
+      },
+      "B": {
+        "naturalness": 4,
+        "meaning_fidelity": 4,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 4,
+        "rank": 2,
+        "comment": "Keeps the milestone, the 12,4 % and 3,8 Mio., the ticket times and hervorragend, with only a small softening of the not-just-numbers line."
+      },
+      "C": {
+        "naturalness": 5,
+        "meaning_fidelity": 4,
+        "idiomaticity": 5,
+        "register_fit": 5,
+        "voice_preservation": 4,
+        "regional_correctness": 5,
+        "proportionality": 5,
+        "rank": 1,
+        "comment": "The most natural report prose, with both figures and the not-just-numbers point intact, though hervorragend is weakened to gut and entscheidend to wichtig."
+      }
+    }
+  }
+}

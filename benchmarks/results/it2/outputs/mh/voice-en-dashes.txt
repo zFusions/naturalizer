@@ -1,0 +1,3 @@
+Good incident management is what keeps systems reliable. When something goes down, stay calm, be straight with stakeholders, and do a proper post-mortem.
+
+Our team had two outages last week — both caused by the same configuration error. We're adding a peer-review step for configuration changes, which should help prevent similar incidents.

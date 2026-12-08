@@ -1,0 +1,3 @@
+Le VPS Performance repose sur 4 vCPU et 8 Go de RAM, avec 160 Go de stockage NVMe et un réseau de 1 Gbit/s. Le NVMe réduit les temps de chargement, et le réseau 1 Gbit/s assure une bonne connectivité.
+
+Il s'adresse aux développeurs, aux entrepreneurs et aux passionnés qui veulent un serveur fiable et flexible pour leurs projets. Il coûte 12,99 € HT/mois.

@@ -1,0 +1,9 @@
+## Backup einrichten
+
+Ein zuverlässiges Backup gehört zu jeder IT-Strategie. Für ein tägliches Backup führen Sie diesen Befehl aus:
+
+```
+restic -r sftp:backup@10.0.4.2:/srv/restic backup /var/www --exclude-caches
+```
+
+Das Passwort muss in der Datei `/etc/restic/pass` hinterlegt sein.

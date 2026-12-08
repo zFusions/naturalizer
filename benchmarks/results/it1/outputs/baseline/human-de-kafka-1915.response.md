@@ -1,0 +1,5 @@
+Dieser Text klingt bereits sehr menschlich: Er hat einen eigenen Rhythmus, bewusst gewählte Bilder und keine typischen Floskeln. Jede Änderung würde ihn eher glätten als natürlicher machen. Deshalb lasse ich ihn unverändert.
+
+Als Gregor Samsa eines Morgens aus unruhigen Träumen erwachte, fand er sich in seinem Bett zu einem ungeheueren Ungeziefer verwandelt. Er lag auf seinem panzerartig harten Rücken und sah, wenn er den Kopf ein wenig hob, seinen gewölbten, braunen, von bogenförmigen Versteifungen geteilten Bauch, auf dessen Höhe sich die Bettdecke, zum gänzlichen Niedergleiten bereit, kaum noch erhalten konnte. Seine vielen, im Vergleich zu seinem sonstigen Umfang kläglich dünnen Beine flimmerten ihm hilflos vor den Augen.
+
+»Was ist mit mir geschehen?« dachte er. Es war kein Traum.
