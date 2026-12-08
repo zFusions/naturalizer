@@ -4,6 +4,7 @@ Newest first. Benchmark numbers refer to `docs/BENCHMARK_REPORT.md`.
 
 ## Unreleased
 
+- Full-corpus audit it5 (45 items, all contexts/languages, blind judges): mean 4.76/5, min 4.0, deterministic 43/45. Two patches from findings: ground rule 3 now protects the author's notation (time/date formats, quote punctuation, units, capitalisation); "echo closers" bullet now says a content-bearing closing sentence is rewritten, not deleted. Report: `benchmarks/results/it5/REPORT.md`.
 - SKILL.md simplified to direct mode (~70 lines): default output is a full naturalized rewrite; the condensed anti-slop checklist (em-dash abuse, "véritable/incontournable", triads, "in conclusion", chatbot residue, calques, "I'm thrilled to announce") lives in SKILL.md itself. Level system and genre table removed from the workflow; references still load on demand. "Human texture" guidance kept (uneven effort, concrete over abstract, honest moments at full strength, no fabricated texture).
 - Branding removed: all AzurHOSTS/AzurWare mentions stripped (SKILL.md author, README, LICENSE holder, AGENTS.md commit rule, script headers, docs). Fictional company in the test corpus renamed AzurHOSTS -> Novacore; corpus.jsonl, corpus texts and evals.json regenerated.
 - All Python comments and docstrings removed from `scripts/`, `tests/` and benchmark tooling.
