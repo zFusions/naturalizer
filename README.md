@@ -4,7 +4,7 @@ An Agent Skill that edits text so it reads as natural, idiomatic writing by a pe
 
 MIT licence.
 
-Give it text that sounds generated — `/naturalizer` + your text — and get back text that sounds like a person wrote it. Same language, same meaning, same facts.
+Give it text that sounds generated (`/naturalizer` + your text) and get back text that sounds like a person wrote it. Same language, same meaning, same facts.
 
 - Rewrites generated prose end to end: stock openers, staged contrasts ("not just X, but Y"), inflated words ("delve", "véritable", "incontournable"), rule-of-three lists, uniform rhythm, "In conclusion" closers, chatbot residue ("I hope this helps!"), English calques in other languages.
 - Knows when **not** to touch: already-natural text, informal chat, dialect, slang, typos and quirks come back unchanged or barely edited.
@@ -39,7 +39,7 @@ python scripts/install.py                 # copies runtime files to ~/.claude/sk
 Project-level instead: `python scripts/install.py --target .claude/skills` from your project root.
 On Windows, use `python -X utf8 scripts/install.py`.
 
-Only runtime files are installed: `SKILL.md`, `LICENSE`, `references/`, `scripts/protect.py`, `scripts/analyze.py`, `scripts/validate.py`, `scripts/data/`. Research, corpus and benchmark results stay in the repository.
+Only runtime files are installed: `SKILL.md`, `LICENSE`, `references/`, `scripts/protect.py`, `scripts/analyze.py`, `scripts/data/`. Research, corpus and benchmark results stay in the repository.
 
 ### Other Agent Skills clients
 

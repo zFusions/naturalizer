@@ -4,8 +4,8 @@ How to change the Naturalizer without breaking it.
 
 ## What is the product
 
-- `SKILL.md` + `references/` + runtime scripts (`scripts/protect.py`, `scripts/analyze.py`, `scripts/validate.py`, `scripts/data/`) are what users install (`scripts/install.py` copies exactly these).
-- `docs/`, `benchmarks/`, `evals/`, `tests/`, `WORKLOG.md` are development material. They are never loaded at run time.
+- `SKILL.md` + `references/` + runtime scripts (`scripts/protect.py`, `scripts/analyze.py`, `scripts/data/`) are what users install (`scripts/install.py` copies exactly these).
+- `scripts/validate.py`, `scripts/benchmark.py`, `scripts/report.py`, `docs/`, `benchmarks/`, `evals/`, `tests/`, `WORKLOG.md` are development material. They are never loaded at run time.
 
 ## Rules
 

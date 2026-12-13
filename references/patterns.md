@@ -8,7 +8,7 @@ Strength scale:
 - **moderate**: act when it recurs or when the genre makes it out of place.
 - **weak alone**: humans do this often; act only when several other signs are present in the same passage.
 
-Evidence tags (see `principles.md`): `[D]` documented in research, `[C]` community observation (e.g. Wikipedia editors), `[H]` hypothesis of this project. Sources are in `../docs/SOURCES.md`.
+Evidence tags (see `principles.md`): `[D]` documented in research, `[C]` community observation (e.g. Wikipedia editors), `[H]` hypothesis of this project. Full source lists live in the project repository (`docs/SOURCES.md`); they are not needed at run time.
 
 Contents: A. Staging (P01-P06) · B. Rhythm and shape (P07-P11) · C. Inflation (P12-P17) · D. Language fit (P18-P23) · E. Formatting (P24-P26) · F. Leftovers and reader (P27-P31) · G. Variety (P32)
 
@@ -241,7 +241,7 @@ Contents: A. Staging (P01-P06) · B. Rhythm and shape (P07-P11) · C. Inflation 
 
 ### P31 Empty personalisation - moderate `[H]`
 **Mechanism**: generic warmth or enthusiasm without content ("I'm thrilled to share", "Excited to announce" in every post; fr "Je suis ravi de partager"; es "Me complace compartir").
-**Keep when**: the author's own register on that platform — but keep the *news and the stance*, not necessarily the wrapper. On LinkedIn, "Nous sommes ravis d'annoncer" / "I'm thrilled to announce" is itself the pattern (P31); state the news directly and keep the author's enthusiasm in the content, not in the formula.
+**Keep when**: the author's own register on that platform, but keep the *news and the stance*, not necessarily the wrapper. On LinkedIn, "Nous sommes ravis d'annoncer" / "I'm thrilled to announce" is itself the pattern (P31); state the news directly and keep the author's enthusiasm in the content, not in the formula.
 **Fix**: lead with the news.
 
 **Example** (en): Before: "I'm thrilled to announce that we just crossed 1,000 users!" → After: "We crossed 1,000 users this week."

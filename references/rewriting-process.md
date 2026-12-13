@@ -1,5 +1,7 @@
 # Rewriting process: details and edge cases
 
+Contents: 1. Calibrating the level · 2. Diagnosis format · 3. Rewriting techniques by pattern family · 4. Long texts and files · 5. Output templates · 6. When to ask instead of edit · 7. Purpose kept, in plainer words · 8. Human texture · 9. Self-check list
+
 This file expands the workflow in `SKILL.md`. Read it when the level is hard to choose, the text is long, or the user wants a particular output mode.
 
 ## 1. Calibrating the level
@@ -101,14 +103,14 @@ The number, the address, both halves of the contrast and the invitation are stil
 
 ## 8. Human texture: what makes a rewrite read like a person
 
-Removing patterns is half the job. The other half is leaving — or restoring — the unevenness that machines iron out. In a level 2-3 rewrite, check each paragraph against these:
+Removing patterns is half the job. The other half is leaving (or restoring) the unevenness that machines iron out. In a level 2-3 rewrite, check each paragraph against these:
 
 - **Uneven effort.** Not every sentence deserves the best wording. If your rewrite gives a throwaway line the same care as the thesis, it reads generated. Let minor sentences stay plain.
-- **Concrete over abstract.** Prefer the noun the author could point at, the verb that does something, the number they gave. Abstract elevation ("plays a crucial role", "contributes significantly") is inflation even when grammatically fine — see P13/P16.
+- **Concrete over abstract.** Prefer the noun the author could point at, the verb that does something, the number they gave. Abstract elevation ("plays a crucial role", "contributes significantly") is inflation even when grammatically fine (see P13/P16).
 - **Keep odd-but-clear choices.** A repeated word that is not a pattern, an unusual but correct collocation, a sentence that starts mid-thought, a blunt short sentence after a long one: these are voice. Do not normalize them.
-- **Rhythm follows meaning.** A complicated point earns a longer sentence; a hard truth earns a short one. Uniform cadence is a tell (P08) — vary it where meaning allows, not mechanically.
+- **Rhythm follows meaning.** A complicated point earns a longer sentence; a hard truth earns a short one. Uniform cadence is a tell (P08): vary it where meaning allows, not mechanically.
 - **Honest moments stay honest.** A judgement, a complaint, an enthusiasm, a doubt: keep it at the author's strength. Balancing everything into polite neutrality is itself a generated register.
-- **No manufactured texture.** Never add errors, weird punctuation, fake slang or random informality to "seem human" — that is detector gaming and it makes writing worse. Texture comes from the author's own words and choices.
+- **No manufactured texture.** Never add errors, weird punctuation, fake slang or random informality to "seem human". That is detector gaming and it makes writing worse. Texture comes from the author's own words and choices.
 - **Without a sample**, infer the voice from the text's best sentences and keep those sentences as they are (see `voice-matching.md` §4). Do not import jokes, rhetorical questions or asides the author never used.
 
 ## 9. Self-check list (Step 6)

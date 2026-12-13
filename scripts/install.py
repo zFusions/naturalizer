@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 NAME = "naturalizer"
-RUNTIME = ["SKILL.md", "LICENSE", "references", "scripts/protect.py", "scripts/analyze.py", "scripts/validate.py", "scripts/data"]
+RUNTIME = ["SKILL.md", "LICENSE", "references", "scripts/protect.py", "scripts/analyze.py", "scripts/data"]
 
 def copy_runtime(dest: Path) -> list[str]:
     copied = []

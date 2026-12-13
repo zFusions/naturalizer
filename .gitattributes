@@ -1,0 +1,10 @@
+docs/ export-ignore
+benchmarks/ export-ignore
+evals/ export-ignore
+tests/ export-ignore
+WORKLOG.md export-ignore
+AGENTS.md export-ignore
+scripts/validate.py export-ignore
+scripts/benchmark.py export-ignore
+scripts/report.py export-ignore
+scripts/install.py export-ignore

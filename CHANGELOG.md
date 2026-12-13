@@ -2,7 +2,14 @@
 
 Newest first. Benchmark numbers refer to `docs/BENCHMARK_REPORT.md`.
 
-## Unreleased
+## 1.2.0
+
+- Spec and packaging audit. SKILL.md and references no longer use em dashes in their own instructions (examples and the voice-matching rule keep them on purpose), so the skill does not prime the habit it removes.
+- Fixed a dead link at run time: `references/patterns.md` pointed to `../docs/SOURCES.md`, which is not installed.
+- `scripts/validate.py` is no longer installed (development only). `.gitattributes` marks development material `export-ignore`, so release archives ship only the runtime files.
+- "Other modes" rewritten as a list with the phrases that trigger each mode. Step 1 now says when to run `scripts/analyze.py`. Table of contents added to `references/rewriting-process.md`.
+
+## 1.1.0 and earlier
 
 - Full-corpus audit it5 (45 items, all contexts/languages, blind judges): mean 4.76/5, min 4.0, deterministic 43/45. Two patches from findings: ground rule 3 now protects the author's notation (time/date formats, quote punctuation, units, capitalisation); "echo closers" bullet now says a content-bearing closing sentence is rewritten, not deleted. Report: `benchmarks/results/it5/REPORT.md`.
 - SKILL.md simplified to direct mode (~70 lines): default output is a full naturalized rewrite; the condensed anti-slop checklist (em-dash abuse, "véritable/incontournable", triads, "in conclusion", chatbot residue, calques, "I'm thrilled to announce") lives in SKILL.md itself. Level system and genre table removed from the workflow; references still load on demand. "Human texture" guidance kept (uneven effort, concrete over abstract, honest moments at full strength, no fabricated texture).
